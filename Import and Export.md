@@ -1,6 +1,3 @@
-Import and Export
-=================
-
 ## Importing a robot model
 
 ## Exporting a robot model
