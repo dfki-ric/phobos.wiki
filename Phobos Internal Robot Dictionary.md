@@ -1,5 +1,3 @@
-## Phobos' Robot Representation
-
 To facilitate simple im- and export of robot models in various formats, Phobos uses a file-format-independent Python dictionary representation to store robot data. This dictionary representation is loosely based on URDF/SDF, with some added MARS' and 'Blender's own naming conventions. It is layed out in the following in YAML-notation:
 
     model
