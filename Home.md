@@ -4,30 +4,9 @@ Welcome to Phobos! Check out what's [new](News) or familiarize yourself with our
 
 Phobos is an open-source Add-On for Blender which simplifies creating and editing robot models and environments to be used in the MARS simulation. Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
 
-Check out the Phobos [Roadmap](roadmap.md) if you're interested in its further development.
+Check out the Phobos [Roadmap](Roadmap) if you're interested in its further development.
 
 As of the current version of Phobos (0.5), this documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact as about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
-
-
-# Contents
-
-## Documentation 
-
-- [Overview](#overview)
-- [Installation](installation.md)
-- [Blender](blender.md)
-- [Structure of robot models in Phobos](robotmodels.md)
-- [Editing robot models](editmodels.md)
-- [Import and Export](importexport.md)
-
-### Operators
-
-- [Overview of operators](operators.md)
-
-## Tutorials
-
-- [Basic modelling](tutorial_basicmodelling.md)
-- [Editing masses and inertia](tutorial_massandinertia.md)
 
 # Conventions
 
