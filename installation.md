@@ -1,6 +1,3 @@
-Installing Phobos {#phobos_installation}
-===================
-
 This document aims to provide an instruction to set up Blender and install the Phobos Add-On.
 
 ## Blender installation
