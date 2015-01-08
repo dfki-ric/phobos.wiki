@@ -1,6 +1,3 @@
-Editing a model
-===============
-
 If you run into problems following the information provided here, maybe a look at the [operators documentation](operators.md) might help.
 
 ## Phobos toolbar
