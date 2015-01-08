@@ -13,7 +13,7 @@ This is our first ever release and will support all basic editing functions. Som
 
 | branch  | designated push date |
 | ------------- | ------------- |
-| next  | 29.10.2014  |
-| stable | 31.10.2014  |
+| next  | 26.01.2015  |
+| stable | 06.01.2015  |
 
-This release will have better support for sensors and controllers as well as allow for the import of MARS scene files.
+This release will have better support for sensors and controllers. Another important issue will be more useful feedback  as well as allow for the import of MARS scene files.
