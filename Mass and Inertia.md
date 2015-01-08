@@ -1,5 +1,4 @@
-Working with Masses and Inertias {#phobos/tut:mass_inertia}
-===================
+# Working with Masses and Inertia
 
 There are two types of inertial objects, big ones and small ones. Small ones represent the inertial information of a visual or collision object, while big ones represent the inertia information that is integrated over the visual and collision objects of every link.
 
