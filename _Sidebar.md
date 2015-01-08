@@ -3,9 +3,9 @@
 ## Documentation 
 
 - [Overview](#overview)
-- [Installation](Installation.md)
-- [Blender](Blender.md)
-- [Structure of robot models in Phobos](robotmodels.md)
+- [Installation](Installation)
+- [Blender](Blender)
+- [Structure of robot models in Phobos](Robot\ Models)
 - [Editing robot models](editmodels.md)
 - [Import and Export](importexport.md)
 
