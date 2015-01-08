@@ -1,13 +1,10 @@
-Getting started with a model
-============================
-
 In this tutorial we will take a look at how to get started with building a new model in Blender using the Phobos tools. We will of course need a working [installation](installation.md) of Blender and Phobos. Also, it certainly does not hurt if you've spend a bit of time before to get the general idea of the Blender user interface.
 
-## Blender overview
+# Blender overview
 
 When Blender starts up, it loads a default scene with a single cube, a camera and a light. We need none of these, so hit **A** and **del** to get rid of them. Besides the now empty scene in the middle, there are various toolbars (check the Blender tutorials of your fancy for details), but important is that there is an *object tree* on the top right, an *object property panel* on the bottom right and the tools panel on the left. **T** shows and hides this panel, which is essential, as all Phobos operators are found here. Newbie tip: To select an item in Blender, use the **RMB**, the **LMB** only moves the *world cursor*, which will come handy later.
 
-## Getting our visuals together
+# Getting our visuals together
 
 Once you get the idea of how everything works with Blender and Phobos, you will find that there are numerous approaches to putting together a robot. One of the simplest ones is to start with the visual objects, as these usually are the most precise representation of an actual robot system and thus get all the dimensions right.
 
@@ -39,7 +36,7 @@ For the purposes of this tutorial, we're not going to bother with a complex robo
 Our next step after the visuals are in place is to set the proper *phobostype* of our visuals. We can do this by selecting all visual objects and then using the *Set phobostype* operation from our Phobos toolbar. Choose *visual* for our visual objects. Make sure to "finish" the operator e.g. by hitting **A** again. Otherwise it will continue to be operating and undo the changes done before when you change your selection etc.
 
 
-## Adding Links and Joints
+# Adding Links and Joints
 
 Links and joints are handled as Blender armatures and bones in Phobos, as explained [elsewhere](editmodels.md). As stated before, it is entirely possible to position the 3D cursor at a specific location (**LMB** or 3D Cursor values displayed in the transform panel to the right of the 3D view), create a Blender armature and set the *phobostype* to 'link'. It's however easier to use Phobos' `Create Link(s)`  operator for that.
 
@@ -59,7 +56,7 @@ so that we can now mark both the `parenting` and `parent object(s)` options of t
 
 For the moment, we don't really want to have the 'link_' prefix, so we simply delete the field and get rid of that, but this of course depends on your own taste or needs for robot part nomenclature. Finish the operator by hitting **A**. As you will notice, all our newly-created bones are already set to *phobostype* 'link'.
 
-## Constraints
+# Constraints
 
 So we have a robot skeleton with attached visuals now, but we have not really defined how the robot can move. For this, we have to fully define the joints. We have already implicitly defined the joints via the orientation of the links: most joints rotate around (or slide along) the long axis of the associated bone. If you select a bone, switch to *Pose Mode* and hit **R** twice to enter local rotating mode around Y, you can turn your joint around its axis:
 
@@ -71,7 +68,7 @@ Note that the long axis of pose bones is always their local Y axis. That being s
 
 This will restrict the way *pose bone* can be rotated in Blender to the same degree as on the actual robot.
 
-## Collision objects
+# Collision objects
 
 After we've corrected the axis orientation on all the *edit bones* and set the joint constraints, we have completed the kinematic model of the robot. However, we also want to have objects representing collision in our model. Nothing simpler than that with the help of Phobos' `Create Collision Object(s)` operator. We start by selecting the *visual* of our robot's head, then execute the operator. Choosing the option 'box' for 'coll_type' and ending the operator will automatically place a box with the same dimensions as the visual on the layer for collision objects:
 
@@ -83,6 +80,4 @@ We can also select multiple objects and create automatically correctly oriented 
 
 though 'cylinder' would surely be a more appropriate type here. Anyway, we can add the collision objects as necessary for our purposes and directly visually check if they are appropriately sized with repspect to the visuals. Of course the operator only allows to automate the process for simple shapes; if you have more complicated visuals, you should consider approximating them with a number of collision objects that you can create yourself, rotate and scale at will and parent (`BONE_RELATIVE`!) to the link as you please. Just make sure to enter the `geometry/type` properly in the custom properties of your custom collision objects and change the *phobostype* to 'collision'.
 
-## Inertial objects
-
-to do
+# Inertial objects
