@@ -1,7 +1,6 @@
-## Importing a robot model
-# Test
+# Importing a robot model
 
-## Exporting a robot model
+# Exporting a robot model
 
 Model data can be exported with Phobos in a number of formats: YAML, URDF, SMURF.
 
