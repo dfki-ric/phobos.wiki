@@ -1,7 +1,4 @@
-Robot Model
-===========
-
-### Structure of robot models
+# Structure of robot models
 
 To understand how Phobos represents robots in Blender, it's informative to take a look at URDF first, the format to which the kinematic data of our Phobos models will ultimately be exported. URDF is a very well-documented format and wherever the information provided here may be missing something or not make intuitive sense, you can have a look at URDF's [documentation](http://wiki.ros.org/urdf/XML/model) to get a better idea of how it works.
 
@@ -31,7 +28,7 @@ Beyond the information contained in URDF that can be directly represented in Ble
 
 We conclude this section with a short note on armatures and bones. Blender's armatures are designed for building a skeleton of an animated character, consisting of multiple *bones* which can be linked to one another and constrained in their movement. Due to a number of technical details, we chose not to use one armature per model and one bone per "superlink" - as may be intuitive -, but instead one armature object per link, with each armature containing one single bone. This among other things simplifies copying and pasting of entire limbs with their attached visual and collision objects. However it also complicates certain tasks, such as encoding and switching between robot poses. Using multiple armatures was the most effective solution for the feature set wet implemented initially, but we may well change this design in the future.
 
-### Joint constraints
+# Joint constraints
 
 In URDF, there are a number of different joint types, listed as follows (taken from the URDF website on [joints](http://wiki.ros.org/urdf/XML/joint)):
 
@@ -44,7 +41,7 @@ In URDF, there are a number of different joint types, listed as follows (taken f
 
 All these different types of joints can be represented in blender using the constraint definitions available for bones of Blender's armatures. Remember that every link is defined using one armature. Each of these armatures contains exactly one bone, which is oriented along the axis that defines the joint. Along or around this axis (depending on the type of joint), constraints can be set to limit the movement of the joint both in Blender (so that it is not possible to set a joint position in Blender that the real robot is not capable of) and are later imported by MARS. To save you the tedious work of setting all different constraints by hand, Phobos provides a button for this that simply let's you choose the type of joint and type in the desired limits. As all constraints are defined in the local coordinate frames of the individual bones, it is entirely possible to set all constraints of identical joints (if, for instance, a robot possesses multiple identically-built legs) at once. Furthermore, the dynamic properties maximum effort and velocity can also be set using the same operator.
 
-### Mass and Inertia <a name="massandinertia"></a>
+# Mass and Inertia <a name="massandinertia"></a>
 
 It is important for simulation models to have a similar or preferably identical mass distribution as the original robot. Editing a complex model in Blender, this can at times become tricky, but Phobos helps you with that, too. The obvious and surely simplest method is to assign the masses to the visual objects of the robot as custom properties. In most setups, the visual objects will represent the actual parts of a real robot and thus it is straightforward to weigh those parts and set the masses in Blender accordingly.
 Now URDF, in which we want to export, does not support masses for visual objects. It does not even support masses for collision objects which are, after all, a representation of physical objects for simulation purposes. What URDF does is demand the specification of one mass value per link, specified in a separate *inertial* element, so that masses of several physical objects belonging to that link have to be combined. URDF further demands that if there is an inertial object in the link, it also needs to define the resulting inertia tensor (as well as optionally a shifted center of mass location). Phobos takes care of all this and saves you from calculating all the masses and inertias of your links by yourself. At least, a handfull of  different solutions to these issues are provided (beyond the obvious solution of not exporting mass and inertia information at all, which is of course possible).
