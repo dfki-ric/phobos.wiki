@@ -6,14 +6,14 @@
 - [Installation](Installation)
 - [Blender](Blender)
 - [Structure of robot models in Phobos](Robot\ Models)
-- [Editing robot models](editmodels.md)
-- [Import and Export](importexport.md)
+- [Editing robot models](Editing\ a\ model)
+- [Import and Export](Import\ and\ export)
 
 ### Operators
 
-- [Overview of operators](operators.md)
+- [Overview of operators](Operators)
 
 ## Tutorials
 
-- [Basic modelling](tutorial_basicmodelling.md)
-- [Editing masses and inertia](tutorial_massandinertia.md)
+- [Basic modelling](Basic\ Modelling)
+- [Editing masses and inertia](Mass\ and\ Inertia)
