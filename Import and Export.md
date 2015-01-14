@@ -33,4 +33,4 @@ It is perfectly acceptable in URDF to give a link, a joint and a sensor all the 
 
 ### Joint names
 
-Similar to the [Object prefixes](#objectprefixes), links and joints present a naming problem in the sense that they are two objects in URDF derived from one object in Blender. It is entirely possible to export them with the same name, however if you wish to have separate names created automatically, simply tick the 'typetags' option in the export operator. 
+Similar to the [Object prefixes](#objectprefixes), links and joints present a naming problem in the sense that they are two objects in URDF derived from one object in Blender. It is entirely possible to export them with the same name, however if you wish to have different names, you can explicitly specify them as type-specific custom properties, i.e. "joint/name" and "link/name".
