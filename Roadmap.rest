@@ -25,7 +25,7 @@ still need lots of bugfixing and changes based on user feedback.
 +==========+========================+
 | next     | 26.01.2015             |
 +----------+------------------------+
-| stable   | 06.01.2015             |
+| stable   | 06.02.2015             |
 +----------+------------------------+
 
 This release will have better support for sensors and controllers.
