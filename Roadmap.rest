@@ -1,6 +1,3 @@
-We've decided to put the version number 0.5 on our first ever versioned
-release. This is due to the feeling that we're "halfway there".
-
 0.6
 ===
 
@@ -18,6 +15,9 @@ for the import of MARS scene files.
 
 0.5
 ===
+
+We've decided to put the version number 0.5 on our first ever versioned
+release. This is due to the feeling that we're "halfway there".
 
 +----------+------------------------+
 | branch   | designated push date   |
