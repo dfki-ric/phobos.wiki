@@ -1,5 +1,6 @@
 Phobos
 ======
+-  `Home <Home>`__
 
 Development
 -----------
@@ -8,8 +9,6 @@ Development
 
 Documentation
 -------------
-
--  `Home <Home>`__
 -  `Installation <Installation>`__
 -  `Blender <Blender>`__
 -  `Structure of robot models in Phobos <Robot%20Models>`__
