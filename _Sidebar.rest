@@ -1,10 +1,15 @@
 Phobos
 ======
 
+Development
+-----------
+-  `News <News>`__
+-  `Roadmap <Roadmap>`__
+
 Documentation
 -------------
 
--  `Overview <Home#overview>`__
+-  `Home <Home>`__
 -  `Installation <Installation>`__
 -  `Blender <Blender>`__
 -  `Structure of robot models in Phobos <Robot%20Models>`__
