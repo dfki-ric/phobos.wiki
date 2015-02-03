@@ -132,13 +132,13 @@ When exporting a robot to YAML, the armature poses stored in the Blender scene a
 2. Select Pose mode.
 3. Go to the root's object data tab.
 
-.. figure:: /img/pose_data_tab.png
+.. figure:: img/pose_data_tab.png
    :alt: Object data tab
 
    Object data tab
 4. In the ``Pose Library`` menu select a pose library from the list or add a new one by clicking the |P| button if none exists yet.
 
-.. figure:: /img/pose_library_menu.png
+.. figure:: img/pose_library_menu.png
    :alt: Pose library menu
 
    Pose library menu
@@ -146,5 +146,5 @@ When exporting a robot to YAML, the armature poses stored in the Blender scene a
 
 Now, if you export the robot to YAML as usual, the new pose will be included in the export.
 
-.. |P| image::/img/plus_button.png
+.. |P| image:: img/plus_button.png
 
