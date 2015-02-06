@@ -7,7 +7,9 @@ well as SMURF robot descriptions in a visual, interactive user
 interface, providing a number of import and export options.
 
 Check out the Phobos `Roadmap <Roadmap>`__ if you're interested in its
-further development.
+further development. We try to keep the page up to date, but there may
+always be short-term changes. Currently we mainly develop Phobos to fit
+our own project needs, which sometimes arise on short notice.
 
 As of the current version of Phobos (0.5), this documentation is still
 far from extensive. There are probably a lot of difficulties for Blender
