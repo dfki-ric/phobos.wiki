@@ -24,5 +24,6 @@ Tutorials
 ---------
 
 -  `Basic modelling <Basic%20Modelling>`__
+-  `Advanced modelling <Advanced%20Modelling>`__
 -  `Editing masses and inertia <Mass%20and%20Inertia>`__
 
