@@ -1,8 +1,13 @@
 # Phobos
 
-## Documentation 
+- [Home](Home)
 
-- [Overview](#overview)
+## Development
+- [News](News)
+- [Roadmap](Roadmap)
+
+## Documentation
+
 - [Installation](Installation)
 - [Blender](Blender)
 - [Structure of robot models in Phobos](Robot\ Models)
@@ -16,4 +21,5 @@
 ## Tutorials
 
 - [Basic modelling](Basic\ Modelling)
+- [Advanced modelling](Advanced\ Modelling)
 - [Editing masses and inertia](Mass\ and\ Inertia)

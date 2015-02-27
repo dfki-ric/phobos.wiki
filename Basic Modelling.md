@@ -18,15 +18,15 @@ One of the nice features of most CAD software is that you can export a part cons
 
 The origins of the individual parts can then be moved to the individual objects' center of mass (COM), center of geometry etc.:
 
-![imported](img/tutorials/basicmodelling/origin_to_com.png)
+![origin_to_com](img/tutorials/basicmodelling/origin_to_com.png)
 
 *Moving the origins of the objects to their approximated COM.*
 
-![imported](img/tutorials/basicmodelling/spaceclimber_origin_reset.png)
+![origin_reset](img/tutorials/basicmodelling/spaceclimber_origin_reset.png)
 *Now every part has it's own origin, which will be important for adding collision objects etc.*
 
 Note that the COM thus calculated of course assumes a homogenous mass distribution throughout the volume of a mesh, which will rarely be the case for real robots. To obtain a precise model, you will therefore at some point have to adjust the COM of the robot's parts (for which there is an operator, of course).
-Another possibility is to export every part from CAD with the mesh's origin at the actual center of mass of that part (for which it is necessary to create coordinate systems in CAD residing at the COM). This however leads to the problem of then placing the individually exported parts correctly with respect to one another in blender. 
+Another possibility is to export every part from CAD with the mesh's origin at the actual center of mass of that part (for which it is necessary to create coordinate systems in CAD residing at the COM). This however leads to the problem of then placing the individually exported parts correctly with respect to one another in blender.
 Either way, you can import the meshes of your choice by clicking clicking File -> Import -> \*, with \* being stl, obj etc.
 
 For the purposes of this tutorial, we're not going to bother with a complex robot such as the [SpaceClimber](http://robotik.dfki-bremen.de/en/research/projects/spaceclimber-1.html), but instead a very simple walker we built from scratch:
@@ -50,7 +50,7 @@ Now we could proceed parenting the bones to one another and the visuals to the r
 
 ![addlinks_selected_objects](img/tutorials/basicmodelling/testwalker_object_tree.png)
 
-so that we can now mark both the `parenting` and `parent object(s)` options of the operator, set the indices (in the example, only one) of name parts that we would like to reuse to create names for our links and behold the robot structure unfold: 
+so that we can now mark both the `parenting` and `parent object(s)` options of the operator, set the indices (in the example, only one) of name parts that we would like to reuse to create names for our links and behold the robot structure unfold:
 
 ![addlinks_all_options](img/tutorials/basicmodelling/testwalker_create_links_full_options.png)
 
