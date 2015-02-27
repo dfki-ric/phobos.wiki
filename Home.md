@@ -1,14 +1,12 @@
 Welcome to Phobos!
 
-Phobos is an open-source Add-On for Blender which simplifies creating and editing robot models and environments to be used in the MARS simulation. Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
+Phobos is an open-source Add-On for Blender which simplifies creating and editing robot models and environments to be used in the [MARS simulation](https://github.com/rock-simulation/MARS). Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
 
-Check out the Phobos [Roadmap](Roadmap) if you're interested in its further development.
+Check out the Phobos [milestones](https://github.com/rock-simulation/phobos/milestones) if you're interested in its further development. We try to keep them up to date, but there may always be short-term changes. Currently we mainly develop Phobos to fit our own project needs, which sometimes arise on short notice.
 
-As of the current version of Phobos (0.5), this documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact as about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
+If you would like to contribute to Phobos, you can start by checking out which [issues](https://github.com/rock-simulation/phobos/issues) we work on at the moment. You can also have a look at our [code documentation](http://rock-simulation.github.io/phobos/).
 
-# Conventions
-
-Throughout this documentation, when referring to working with Phobos in Blender, we will use **this** format for buttons, e.g. **A** means hitting the 'A' key. Mouse buttons are referred to as **LMB** and **RMB** for left and right mouse buttons.
+This documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact as about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
 
 # Overview <a name="overview"></a>
 
@@ -16,7 +14,7 @@ Creating adequate simulation models of a robot is a difficult task that especial
 
 ## Phobos, MARS and SMURF
 
-Phobos was created to create models for MARS, a realtime physics simulation that has been developed at the German Research Center for Artificial Intelligence's Robotics Innovation Center (DFKI-RIC) in Bremen in collaboration with the University of Bremen. It uses the [Open Dynamics Engine (ODE)](http://www.ode.org/) to calculate rigid body physics and [OpenSceneGraph (OSG)](http://www.openscenegraph.org/) for visualization. MARS is very easily extendable through its plugin architecture and can be used within other applications, as it is by the [Rock robotics framework](http://rock-robotics.org/).
+Phobos was developed to create models for MARS, a realtime physics simulation that has been developed at the German Research Center for Artificial Intelligence's Robotics Innovation Center (DFKI-RIC) in Bremen in collaboration with the University of Bremen. It uses the [Open Dynamics Engine (ODE)](http://www.ode.org/) to calculate rigid body physics and [OpenSceneGraph (OSG)](http://www.openscenegraph.org/) for visualization. MARS is very easily extendable through its plugin architecture and can be used within other applications, as it is by the [Rock robotics framework](http://rock-robotics.org/).
 
 As Phobos, MARS is open-source and has its own [repository](https://github.com/rock-simulation/mars) on GitHub.
 

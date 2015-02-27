@@ -3,13 +3,13 @@ If you run into problems following the information provided here, maybe a look a
 ## Phobos toolbar
 
 The Phobos toolbar can be found on the *Tools* toolbar on the left of the 3D view. If it's not visible, hit **T** to make it appear. One of the tabs should print *Phobos*, which is the toolbar with Phobos' operators.
-It consists of five categories, holding operators with differrent focuses. You can find an overview on the [operators](operators.md) page. 
+It consists of five categories, holding operators with differrent focuses. You can find an overview on the [operators](operators.md) page.
 
 ## Layers
 
 A Phobos robot model in Blender is typically arranged on multiple layers, like so:
 
-![Complete model of SpaceClimber](img/tutorials/massandinertia/spaceclimber_model.png)
+![Complete model of SpaceClimber](img/phobos_elements.png)
 
 *Model of the DFKI's SpaceClimber robot in Blender.*
 
@@ -24,7 +24,7 @@ Layer  | Type
 4 | sensors / controllers
 
 and will determine on which layers objects are placed upon import or created by various operators. While you can arrange your model on layers as you wish, this might interfer with the function of some operators in a way hardly predictable. We are planning to give users more flexibility in their layer management in future versions.
-Nevertheless, if your model is nicely layered by types, it's possible to isolate certain types of objects by clicking on the layers below the viewing window (hold SHIFT down to select multiple layers). To move selected objects to a different layer, hit **M**. 
+Nevertheless, if your model is nicely layered by types, it's possible to isolate certain types of objects by clicking on the layers below the viewing window (hold down **SHIFT** to select multiple layers). To move selected objects to a different layer, hit **M**.
 
 ## Links & Joints
 
@@ -45,18 +45,15 @@ Note that the two types *Bone* and *Bone Relative* are not discriminated between
 ## Visual & collision objects
 
 Visual and [collision](collisions.md) objects are much simpler than links and joints. They are mere 3D-objects containing meshes. Like they were meant to in Blender, you can assign colored and textured materials to visual objects and essentially get a WYSIWYG experience with your model. You can also assign materials to collision objects if you wish, which often makes it easier to identify which visuals they relate to.
-There still remain some important details, though. While you can create cubes and spheres etc. in Blender, Blender only keeps track of their geometrical shape upon creation and then forgets about it: all such objects are essentially meshes built from vertices. In order to write the correct geometry type when exporting your robot, we need to assign custom properties to the objects defining their type. This is specified in the custom property `geometry/*`, where `*` stands for one of the geometric types defined in URDF ('box', 'sphere'...). 
-
+There still remain some important details, though. While you can create cubes and spheres etc. in Blender, Blender only keeps track of their geometrical shape upon creation and then forgets about it: all such objects are essentially meshes built from vertices. In order to write the correct geometry type to URDF when exporting your robot, we need to assign custom properties to the objects defining their type. This is specified in the custom property `geometry/type`, which holds strings naming the geometry types in URDF ('box', 'sphere'...).
 
 
 ## Inertial objects
 
-If an inertial has to be moved - this is the case if it is not created at the COM of a link - it can be moved simply as any other object in Blender would be moved, by selecting it, hitting **G** and then moving it around. Movement can be restricted to certain axes by hitting **X**, **Y** or **Z** after hitting **G** respectively. You can even type in a certain distance, like so: **G X 0.3** will move the object 0.3 units in X direction. If the axes keys are hit twice, Blender will choose the axes according to the object's local space rather than global space.
+If an inertial object has to be moved - this is the case if it is not created at the COM of a link - it can be moved simply as any other object in Blender would be moved, by selecting it, hitting **G** and then moving it around. Movement can be restricted to certain axes by hitting **X**, **Y** or **Z** after hitting **G** respectively. You can even type in a certain distance, like so: **G X 0.3** will move the object 0.3 units in X direction. If the axes keys are hit twice, Blender will choose the axes according to the object's local space rather than global space.
 
 ![Moving an inertial](img/tutorials/massandinertia/moving_inertials.png)
 
 ## Sensors
 
 Sensors are currently rudimentarily supported, allowing for legacy sensor types of the MARS scene format to be used. No sensor-related data is exported to URDF and there are hardly any pre-defined custom properties for the different sensor types. Thus it falls to the user to set the custom properties according to the requirements. This issue however is top of the list for future releases of Phobos.
-
-
