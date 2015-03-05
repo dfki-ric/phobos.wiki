@@ -89,6 +89,13 @@ We can also select multiple objects and create automatically correctly oriented 
 
 though 'cylinder' would surely be a more appropriate type here. Anyway, we can add the collision objects as necessary for our purposes and directly visually check if they are appropriately sized with repspect to the visuals. Of course the operator only allows to automate the process for simple shapes; if you have more complicated visuals, you should consider approximating them with a number of collision objects that you can create yourself, rotate and scale at will and parent (`BONE_RELATIVE`!) to the link as you please. Just make sure to enter the `geometry/type` properly in the custom properties of your custom collision objects (or use the aforementioned operator) and change the *phobostype* to 'collision'.
 
+# Sensor objects
+
+The next step is to give our robot some way to feel and recognize the world. Adding sensor objects to a robot model is essential and so it is also covered in phobos.
+If you want to add some sensors to your robot just use the *Add/Edit Sensor* Operator from the phobos toolbar. You will have a list to choose your
+sensor from. There are now some different ways to continue. Some sensors need you to select specific objects or to enter some information to work correctly.
+See [Sensor Types](SensorTypes) for all information about specific sensors and how to add them properly.
+
 # Inertial objects
 
 See [mass and inertia](Robot Models#mass-and-inertia) to learn how Phobos and URDF handle mass and inertia data in your model. After that, all you have to do is select your links and hit the *Create inertial object(s)* button.
