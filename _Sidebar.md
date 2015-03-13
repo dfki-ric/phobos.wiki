@@ -10,8 +10,8 @@
 - [Installation](Installation)
 - [Conventions](Conventions)
 - [Blender](Blender)
-- [Structure of robot models in Phobos](Robot\ Models)
-- [Editing robot models](Editing\ a\ model)
+- [Structure of Robot Models in Phobos](Robot\ Models)
+- [Editing Robot Models](Editing\ a\ model)
 - [Import and Export](Import\ and\ export)
 
 ### Operators
@@ -21,6 +21,7 @@
 ## Tutorials
 
 - [Overview](Tutorials Overview)
-- [Basic modelling](Basic\ Modelling)
-- [Advanced modelling](Advanced\ Modelling)
-- [Editing masses and inertia](Mass\ and\ Inertia)
+- [Basic Modelling](Basic\ Modelling)
+- [Advanced Modelling](Advanced\ Modelling)
+- [Editing Masses and Inertia](Mass\ and\ Inertia)
+- [Refining Collisions](Collisions)
