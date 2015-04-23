@@ -11,6 +11,7 @@
 - [Conventions](Conventions)
 - [Blender](Blender)
 - [Structure of Robot Models in Phobos](Robot\ Models)
+- [Model Checking in Phobos](modelChecking)
 - [Editing Robot Models](Editing\ a\ model)
 - [Import and Export](Import\ and\ export)
 
