@@ -1,3 +1,5 @@
+![phobos](img/phobos_logo.png)
+
 Welcome to Phobos!
 
 Phobos is an open-source Add-On for Blender which simplifies creating and editing robot models and environments to be used in the [MARS simulation](https://github.com/rock-simulation/MARS). Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
