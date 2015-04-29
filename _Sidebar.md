@@ -1,4 +1,4 @@
-# Phobos
+#![Phobos](img/phobos_logo_small.png)
 
 - [Home](Home)
 

@@ -1,4 +1,4 @@
-![phobos](img/phobos_logo.png)
+#![Phobos](img/phobos_logo_small.png)
 
 Welcome to Phobos!
 
