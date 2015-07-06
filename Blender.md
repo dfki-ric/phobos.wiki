@@ -73,4 +73,4 @@ The parent inverse matrix is set at the time of parenting and *never changes aft
 
 #### Utility function
 
-While Blender does not readily display all these matrices, Phobos has a function for doing so: `utility.printMatrices`, which you can run from Blender's terminal or in a script.
+While Blender does not readily display all these matrices, Phobos has a function for doing so: `utils.blender.printMatrices`, which you can run from Blender's terminal or in a script.
