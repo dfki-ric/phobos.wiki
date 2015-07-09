@@ -25,6 +25,21 @@
 #### Set Objects to Layers
 #### Edit Custom Property
 #### Share meshes
+**Effect**
+
+The selected objects will share the active objects mesh among each other. The overwritten meshes will be lost forever!
+
+**Parameters**
+
+*shared Meshes Name*
+
+This is the new name for the shared mesh to use when exporting it.
+
+**Context Requirements**
+* The active object must not have an already shared mesh
+* The active object has to be a visual or collision object
+* The number of selected visual/collision objects has to be >= 2
+
 #### Copy Custom Property
 #### Undo Share meshes
 #### Rename Custom Property
