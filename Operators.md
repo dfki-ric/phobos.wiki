@@ -25,7 +25,7 @@
 #### Set Objects to Layers
 #### Edit Custom Property
 #### Share meshes
-**Effect**
+**Purpose**
 
 The selected objects will share the active objects mesh among each other. The overwritten meshes will be lost forever!
 
@@ -42,6 +42,8 @@ This is the new name for the shared mesh to use when exporting it.
 
 #### Copy Custom Property
 #### Undo Share meshes
+Breaks the bond between the shared meshes. The objects will not get there old meshes back, but the meshes can now be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with the mesh export later on!**
+
 #### Rename Custom Property
 #### Smoothen Surface
 #### Edit Object Dictionary
