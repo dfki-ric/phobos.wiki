@@ -32,7 +32,7 @@
 #### Edit Object Dictionary
 
 ### Kinematics
-#### Creale Link(s)
+#### Create Link(s)
 #### Define Joint Constraints
 #### Create Inertial Object(s)
 #### Attach Motor
