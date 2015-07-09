@@ -23,6 +23,8 @@
 #### Set phobostype
 #### Partial Rename
 #### Set Objects to Layers
+This operator sorts the selected objects to their corresponding layers. See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers)
+for more information about layers in phobos.
 #### Edit Custom Property
 #### Share meshes
 **Purpose**
