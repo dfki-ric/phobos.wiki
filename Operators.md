@@ -21,11 +21,14 @@
 
 ## Object editing
 #### Set phobostype
+This operator sets the chosen phobostype for all selected objects.
 #### Partial Rename
 #### Set Objects to Layers
 This operator sorts the selected objects to their corresponding layers. See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers)
 for more information about layers in phobos.
 #### Edit Custom Property
+This operator edits the specified custom property for all selected objects. If the new value is '' it deletes the property. Otherwise
+it sets it to the new value and even creates it if necessary.
 #### Share meshes
 **Purpose**
 
@@ -43,11 +46,15 @@ This is the new name for the shared mesh to use when exporting it.
 * The number of selected visual/collision objects has to be >= 2
 
 #### Copy Custom Property
+This operator takes the active objects poperties and copies it to all other selected objects. You can choose to purge
+all other custom properties.
 #### Undo Share meshes
 Breaks the bond between the shared meshes. The objects will not get there old meshes back, but the meshes can now be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with the mesh export later on!**
 
 #### Rename Custom Property
+This operators takes all selected objects and renames a given custom property. You can choose whether you want to override existing properties or not.
 #### Smoothen Surface
+This operator takes all selected objects and applies the shade_smooth blender operator to them.
 #### Edit Object Dictionary
 
 ### Kinematics
@@ -57,6 +64,7 @@ Breaks the bond between the shared meshes. The objects will not get there old me
 #### Attach Motor
 #### Create Collision Object(s)
 #### Set Geometry Type(s)
+This operator takes all selected objects and sets their geometry types. It omits all objects that are no visual or collision objects.
 #### Set Origin to COM
 #### Set Collision Group
 #### Mimic Joint
@@ -65,7 +73,9 @@ Breaks the bond between the shared meshes. The objects will not get there old me
 #### Show Mass
 #### Sync Masses
 #### Set Mass
+This operator iterates over all selected objects and sets the mass specified in the parameters.
 #### Edit Inertia
+This operator takes all selected objects and sets their inertia data to the specified one. It omits non inertial objects 
 
 ## Sensors & Controllers
 #### Add/Edit Sensor
