@@ -54,3 +54,7 @@ When exporting a robot, the armature poses stored in the Blender scene are expor
 Now, if you export the robot to SMURF, the new pose will be included in the export.
 
 ![plus_button](img/plus_button.png)
+
+### Exporting capsules
+
+While not supported as a basic object type by URDF, capsules may be desired to be used as collision objects. During export, a capsule will be treated as a cylinder plus to spheres, named 'name_cylinder', 'name_sphere1' and 'name_sphere2'. Additionally, the capsule's data will be added to the *capsules* list inside the 'model_collision.yml' file. In this way, a program loading the URDF file can either treat the capsule as the three basic objects specified in the URDF file, or use the additional SMURF information to import a true capsule if it supports this.
