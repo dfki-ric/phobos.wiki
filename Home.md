@@ -8,7 +8,7 @@ Check out the Phobos [milestones](https://github.com/rock-simulation/phobos/mile
 
 If you would like to contribute to Phobos, you can start by checking out which [issues](https://github.com/rock-simulation/phobos/issues) we work on at the moment. You can also have a look at our [code documentation](http://rock-simulation.github.io/phobos/).
 
-This documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact as about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
+This documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact us about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
 
 # Overview <a name="overview"></a>
 
