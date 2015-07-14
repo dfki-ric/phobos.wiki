@@ -86,13 +86,17 @@ This operator takes all selected objects and sets their inertia data to the spec
 ## Export & Import
 ### Model Export Settings
 #### path
+This is were the model's destined export path is specified.
 #### relative path
+Selecting this check box will cause the specified export path to be interpreted as a relative path; otherwise the path will be interpreted as an absolute one.
 #### decimal places
 #### structural export
 #### Mesh export
 #### Robot data export
 #### Export Robot Model
+Exports the selected robot to the specified path using the export setting selections. Only those parts of the robot that are currently selected will be exported.
 #### Import Robot Model
+This operator allows for browsing for either a MARS scene or a URDF file and importing the model specified inside it.
 
 ### Baking
 #### Bake Robot Model
