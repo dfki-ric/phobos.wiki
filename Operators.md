@@ -15,9 +15,11 @@
 
 ### Selection(s)
 #### Select Root
+For each currently selected object, this operator selects the root link of the corresponding robot.
 #### Select by phobostype
+Selects all objects of a specified phobostype.
 #### Select Robot
-#### Select by name
+For each currently selected object, this operator selects all objects (including links, visuals, collisions, inertials, sensors and controllers) belonging to the robot the object is part of.
 
 ## Object editing
 #### Set phobostype
