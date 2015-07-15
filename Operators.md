@@ -87,7 +87,7 @@ This operator takes all selected objects and sets their inertia data to the spec
 ## Export & Import
 ### Model Export Settings
 #### path
-This is were the model's destined export path is specified.
+This is where the model's destined export path is specified.
 #### relative path
 Selecting this check box will cause the specified export path to be interpreted as a relative path; otherwise the path will be interpreted as an absolute one.
 #### decimal places
