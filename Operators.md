@@ -91,9 +91,27 @@ This is were the model's destined export path is specified.
 #### relative path
 Selecting this check box will cause the specified export path to be interpreted as a relative path; otherwise the path will be interpreted as an absolute one.
 #### decimal places
+This value sets the number of decimal places used for representing floating point values inside the export files.
 #### structural export
+Selecting this option will sort the files generated during export into according subdirectories of the export directory. This may provide a better overview.
 #### Mesh export
+##### export meshes
+If this check box is selected, the selected model's mesh objects will be exported into a separate *meshes* subdirectory. The files' format is set accordingly to which option was selected (see below). The selected format is displayed below the option check boxes.
+##### use .bobj format
+Selecting this check box causes the model's mesh objects to be exported in .bobj format, if the *export meshes* option was selected as well.
+##### use .obj format
+Selecting this check box causes the model's mesh objects to be exported in .obj format, if the *export meshes* option was selected as well.
+##### use .stl format
+Selecting this check box causes the model's mesh objects to be exported in .stl format, if the *export meshes* option was selected as well.
+##### use .dae format
+Selecting this check box causes the model's mesh objects to be exported in .dae format, if the *export meshes* option was selected as well.
 #### Robot data export
+##### as SMURF
+##### as URDF
+##### with SRDF
+##### as YAML dump
+##### export textures
+##### export custom data
 #### Export Robot Model
 Exports the selected robot to the specified path using the export setting selections. Only those parts of the robot that are currently selected will be exported.
 #### Import Robot Model
