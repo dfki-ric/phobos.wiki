@@ -68,6 +68,7 @@ This operator takes all selected objects and applies the shade_smooth blender op
 #### Set Geometry Type(s)
 This operator takes all selected objects and sets their geometry types. It omits all objects that are no visual or collision objects.
 #### Set Origin to COM
+This operator sets all selected objects origins to their center of mass.
 #### Set Collision Group
 #### Mimic Joint
 
