@@ -71,7 +71,9 @@ This operator takes all selected objects and applies the shade_smooth blender op
 #### Create Link(s)
 This operator creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
 #### Define Joint Constraints
+This operator takes all selected links and applied the defined joint constraints to them. All URDF joint types are supported.
 #### Create Inertial Object(s)
+This operator takes all selected links and creates their inertial objects. You can choose to calculate them automatically or manually.
 #### Attach Motor
 #### Create Collision Object(s)
 #### Set Geometry Type(s)
