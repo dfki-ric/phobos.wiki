@@ -3,15 +3,22 @@
 ## Model editing
 ### Robot Model
 #### Update Robot Model
+This operator is deprecated and will be deleted soon. Please do not use it anymore.
 #### Name Robot
+This operator names a robot. You have to select at least one object parented to the robots root link.
 #### Define kinematic chain
+This operator defines a kinematic chain containing all selected object. The active object will be the chains end.
 #### Toggle Namespaces
-
+This operator toggles the selected objects namespaces. If complete is checked the whole selected robot will be toggled.
 ### Inspect Robot
 #### Measure distance
+This operator calculates the distance between the 
 #### X-Ray view
+This operator enables or disables the X-Ray view for a specified set of objects.
 #### Check robot dictionary
+This operator checks a robot against a set of rules and saves all suspicious objects into a list.
 #### Select error containing objects
+With this operator you can select objects detected by the Check robot dictionary operator and inspect it.
 
 ### Selection(s)
 #### Select Root
@@ -25,6 +32,7 @@ For each currently selected object, this operator selects all objects (including
 #### Set phobostype
 This operator sets the chosen phobostype for all selected objects.
 #### Partial Rename
+This operator is a simple way to do find&replace operations on your objects names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
 #### Set Objects to Layers
 This operator sorts the selected objects to their corresponding layers. See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers)
 for more information about layers in phobos.
@@ -61,6 +69,7 @@ This operator takes all selected objects and applies the shade_smooth blender op
 
 ### Kinematics
 #### Create Link(s)
+This operator creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
 #### Define Joint Constraints
 #### Create Inertial Object(s)
 #### Attach Motor
@@ -68,7 +77,7 @@ This operator takes all selected objects and applies the shade_smooth blender op
 #### Set Geometry Type(s)
 This operator takes all selected objects and sets their geometry types. It omits all objects that are no visual or collision objects.
 #### Set Origin to COM
-This operator sets all selected objects origins to their center of mass.
+This operator sets all selected objects origins to their centre of mass.
 #### Set Collision Group
 #### Mimic Joint
 
