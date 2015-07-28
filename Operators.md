@@ -129,8 +129,11 @@ This operator allows for browsing for either a MARS scene or a URDF file and imp
 
 ### Baking
 #### Bake Robot Model
+This operator bakes the currently selected robot. It takes all visuals, simplifies their meshes and exports a single stl file to the export folder. It also creates a info.bake containing some information for the Import Robot Bake operator.
 #### Create Robot Lib Instance
+This operator creates an instance of a previous imported robot bake at the 3D-Cursors location.
 #### Import Robot Bake
+This operator imports a robot bake into blender. You have to choose the bake.info in the file selector window. From now on you can create an instance of this robot in every blender project unless you delete or move the original robot files. You can find a RobotLib.txt in your phobos installation path if you want to change the filepath manually.
 
 ### Export Scene
 #### Export SMURF Scene
