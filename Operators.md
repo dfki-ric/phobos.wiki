@@ -66,6 +66,7 @@ This operators takes all selected objects and renames a given custom property. Y
 #### Smoothen Surface
 This operator takes all selected objects and applies the shade_smooth blender operator to them.
 #### Edit Object Dictionary
+This operator allows you to edit the active objects custom properties in the blender text editor. You can change the values as you want and even add or delete key-value pairs. If you hit the run script button the custom properties of the **currently** active object will be overwritten. So make sure you have selected the right one!
 
 ### Kinematics
 #### Create Link(s)
@@ -121,12 +122,6 @@ Selecting this check box causes the model's mesh objects to be exported in .stl 
 ##### use .dae format
 Selecting this check box causes the model's mesh objects to be exported in .dae format, if the *export meshes* option was selected as well.
 #### Robot data export
-##### as SMURF
-##### as URDF
-##### with SRDF
-##### as YAML dump
-##### export textures
-##### export custom data
 #### Export Robot Model
 Exports the selected robot to the specified path using the export setting selections. Only those parts of the robot that are currently selected will be exported.
 #### Import Robot Model
@@ -138,7 +133,6 @@ This operator allows for browsing for either a MARS scene or a URDF file and imp
 #### Import Robot Bake
 
 ### Export Scene
-#### name
 #### Export SMURF Scene
 
 ## Settings
