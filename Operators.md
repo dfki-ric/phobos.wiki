@@ -75,16 +75,20 @@ This operator takes all selected links and applied the defined joint constraints
 #### Create Inertial Object(s)
 This operator takes all selected links and creates their inertial objects. You can choose to calculate them automatically or manually.
 #### Attach Motor
+This operator attaches the specified motor to all selected links. PID and DC motors are supported.
 #### Create Collision Object(s)
+This operator creates collision objects for all selected visuals. You can choose from a set of different primitives or to use visuals mesh. If you use the mesh option you can either copy the mesh for further editing or use the shared mesh option.
 #### Set Geometry Type(s)
 This operator takes all selected objects and sets their geometry types. It omits all objects that are no visual or collision objects.
 #### Set Origin to COM
 This operator sets all selected objects origins to their centre of mass.
 #### Set Collision Group
+This operator sets the collision groups for all selected collision objects. You can change the groups by just changing the bitmask visible in the operators properties menu.
 #### Mimic Joint
 
 ### Masses & Inertia
 #### Show Mass
+This operator shows you the mass of your selected objects
 #### Sync Masses
 #### Set Mass
 This operator iterates over all selected objects and sets the mass specified in the parameters.
