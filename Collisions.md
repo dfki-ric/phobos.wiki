@@ -4,6 +4,7 @@ In URDF, any collision object will collide with any other collision object - the
 For this reason, it is in most cases necessary to define which collision objects of a model can collide with which other collision objects. In the ROS community, the solution for this problem comes in the form of [SRDF](http://wiki.ros.org/srdf) and Phobos does support export of this format (even though it remains as of early 2015). However the MARS simulation does not currently read SRDF and therefore the same information is by default exported to SMURF.
 > **Important Note:** As a default, Phobos (and MARS, for that matter) assumes that no collision objects of a link can collide with collision objects of its parent link or child link. If you need such close collisions, consider using additional joints.
 
+
 ## Collision Groups
 
 MARS internally uses *collision bitmasks* to efficiently exclude collisions between objects. This makes it easy to assign multiple objects to the same "group" of collision behaviour, For instance, this can be used if all limbs on the left side of a robot should be able to collide with all limbs on the right side of the robot, but not with the main body. This feature is also helpful to exclude such parts of the robot from collision which can kinematically never collide in the first place, thereby speeding up the simulation by avoiding unnecessary collision checks.

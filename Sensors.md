@@ -1,6 +1,6 @@
-# Sensor Types
+## Sensor Types
 
-## RaySensor
+### RaySensor
 - **Selection requirements:**
 The link you want to attach the RaySensor to.  
 - **Information:** You have the option to attach the sensor to the selected link directly or to create a new sub link for the
@@ -11,7 +11,7 @@ sensor to adjust its position relative to the former selected link. You also hav
     - opening_height
     - maxDistance
 
-## RotatingRaySensor
+### RotatingRaySensor
 - **Selection requirements:**
 The link you want to attach the RotatingRaySensor to.  
 - **Information:** You have the option to attach the sensor to the selected link directly or to create a new sub link for the
@@ -24,7 +24,7 @@ sensor to adjust its position relative to the former selected link. You also hav
     - horizontal_offset
     - vertical_offset
 
-## CameraSensor
+### CameraSensor
 - **Selection requirements:**
 The link you want to attach the CameraSensor to.  
 - **Information:** You have the option to attach the sensor to the selected link directly or to create a new sub link for the
@@ -39,7 +39,7 @@ sensor to adjust its position relative to the former selected link. You also hav
      - hud_height
      - depthImage
 
-## ScanningSonar
+### ScanningSonar
 - **Selection requirements:**
 The link you want to attach the ScanningSonar to.  
 - **Information:** You have the option to attach the sensor to the selected link directly or to create a new sub link for the
@@ -58,7 +58,7 @@ sensor to adjust its position relative to the former selected link. You also hav
      - right_limit
      - ping_pong_mode
 
-## MultiLevelLaserRangeFinder
+### MultiLevelLaserRangeFinder
 - **Selection requirements:**
 The link you want to attach the MultiLevelLaserRangeFinder to.  
 - **Information:** You have the option to attach the sensor to the selected link directly or to create a new sub link for the
@@ -71,85 +71,85 @@ sensor to adjust its position relative to the former selected link. You also hav
      - horizontalOpeningAngle
      - maxDistance
 
-## JointPosition
+### JointPosition
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## JointVelocity
+### JointVelocity
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## JointLoad
+### JointLoad
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## JointTorque
+### JointTorque
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## JointAVGTorque
+### JointAVGTorque
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## Joint6DOF
+### Joint6DOF
 - **Selection requirements:**
 The joints (link in phobos) you want to attach this sensor to.
 - **Information:** This sensor will be parented by the former selected link and positioned at the links position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeContact
+### NodeContact
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodePosition
+### NodePosition
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeRotation
+### NodeRotation
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeContactForce
+### NodeContactForce
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeCOM
+### NodeCOM
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeVelocity
+### NodeVelocity
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## NodeAngularVelocity
+### NodeAngularVelocity
 - **Selection requirements:**
 The nodes (collision objects in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.
 There will be no changes in functionality, if you alter this sensors position.
 
-## MotorCurrent
+### MotorCurrent
 - **Selection requirements:**
 The joints (links in phobos) you want to monitor with this sensor.
 - **Information:** This sensor will be parented by the root link of your robot and positioned at the 3D-Cursors position.

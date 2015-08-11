@@ -1,4 +1,4 @@
-# Model Checking
+# Model Validation
 
 The internal dictionary Phobos creates to process a Blender model can become quite large, just as the models themselves
 can become quite complicated. To avoid errors and simplify building models, we have introduced a way to check models for validy
@@ -58,7 +58,7 @@ DictConstraints:
             default: [0.0, 0.0, 0.0]
         rotation_quaternion:
             required: true
-            default: [0.0, 0.0, 0.0] 
+            default: [0.0, 0.0, 0.0]
         translation:
             required: true
             default: [0.0, 0.0, 0.0]

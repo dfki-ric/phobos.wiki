@@ -1,8 +1,8 @@
-#![Phobos](img/phobos_logo_small.png)
+    Please note: We are currently re-writing the entire wiki, thus some links to pages will likely be broken.
 
 Welcome to Phobos!
 
-Phobos is an open-source Add-On for Blender which simplifies creating and editing robot models and environments to be used in the [MARS simulation](https://github.com/rock-simulation/MARS). Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
+Phobos is an open-source add-on for Blender which simplifies creating and editing robot models and environments to be used in the [MARS simulation](https://github.com/rock-simulation/MARS). Specifically, Phobos allows the user to create URDF files as well as SMURF robot descriptions in a visual, interactive user interface, providing a number of import and export options.
 
 Check out the Phobos [milestones](https://github.com/rock-simulation/phobos/milestones) if you're interested in its further development. We try to keep them up to date, but there may always be short-term changes. Currently we mainly develop Phobos to fit our own project needs, which sometimes arise on short notice.
 
@@ -10,7 +10,7 @@ If you would like to contribute to Phobos, you can start by checking out which [
 
 This documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact us about issues you have with Phobos. Either we have not explained it well enough or you have stumbled upon a bug - both cases are something we would like to know.
 
-# Overview <a name="overview"></a>
+## Overview <a name="overview"></a>
 
 Creating adequate simulation models of a robot is a difficult task that especially in the world of open source and research oftentimes comes down to editing complex custom data (XML) files by hand. This is not only error-prone and slow, it also forces the robotics researcher or enthusiast to give up any visual context and painstakingly re-iterate construction using a text editor. While there are some remedies for this problem such as macro languages (e.g. XACRO) for robot definition or plugins for CAD-software allowing to export the structure of a robot, none of these allow the user to intuitively create robot models from scratch or customize the models used for construction for use in simulation with ease. This is a gap that Phobos is supposed to fill and we hope that many users out there will find it useful for their needs.
 
@@ -22,7 +22,7 @@ As Phobos, MARS is open-source and has its own [repository](https://github.com/r
 
 MARS is compatible with two different representations of robot models: its classic "MARS scene" and the newly-developed (S)upplementable, (M)ostly (U)niversal (R)obot (F)ormat (SMURF). While MARS scene files as described in the MARS documentation are still valid and will continue to function in the future, the future development of MARS will focus on SMURF as its preferred format and thus Phobos is being developed mainly for editing of SMURF-models. For this reason, no future feature implementations related to MARS scenes are planned. However, a lot of the functionality provided by Phobos (such as batch-editing) can be used for editing old blender files of MARS scenes as well.
 
-### URDF
+## URDF
 
 The SMURF format uses at its heart [URDF](http://wiki.ros.org/urdf) (the Unified Robot Description Format) for defining the kinematic model of a robot. This format was created in the ROS world and contains only sparse information beyond the "mechanical skeleton" of a robot. Thus, the SMURF format encompasses additional files adding all information that is needed by MARS and in fact any custom-defined data one wants to assign to arbitrary parts of the robot. Thus Phobos is designed to assist the user in building a viable URDF robot model in Blender and annotate all additional information in SMURF that enables to simulate the robot in MARS or use any custom-tailored tools.
 Notably, as URDF serves as the format for kinematic data, it is entirely possible to use Phobos for creating and editing only URDF and ignore the additional functionality provided by SMURF. We therefore hope that many people working with ROS will find Phobos interesting as well.
