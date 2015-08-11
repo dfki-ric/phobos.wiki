@@ -1,4 +1,4 @@
-    Please note: We are currently re-writing the entire wiki, thus some links to pages will likely be broken.
+> Please note: We are currently re-writing the entire wiki, thus some links to pages will likely be broken.
 
 Welcome to Phobos!
 
