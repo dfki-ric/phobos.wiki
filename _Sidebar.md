@@ -5,12 +5,12 @@
 ## Getting Started
 - [Installation](Installation)
 - [FAQ](FAQ)
-- [Conventions](Conventions)
 
 ## Concepts & Reference
 - [Structure of Robot Models in Phobos](Structure\ of\ Robot\ Models)
 - [Internal Robot Representation](Robot\ Dictionary)
 - [Blender Basics](Blender\ Basics)
+- [Phobos GUI](Phobos\ GUI)
 - [List of Operators](Operators)
 
 ## Modeling
@@ -39,14 +39,13 @@
 - [Importing from CAD](Import#CAD)
 - [Importing URDF](Import#URDF)
 - [Importing MARS Scenes](Import#MARS\ Scenes)
-- [Exporting URDF](Exporting\ Models#URDF)
-- [Exporting SRDF](Exporting\ Models#SRDF)
-- [Exporting SMURF](Exporting\ Models#SMURF)
-- [Exporting SMURF Scenes](Exporting\ Models#SMURFs)
+- [Exporting URDF](Export#URDF)
+- [Exporting SRDF](Export#SRDF)
+- [Exporting SMURF](Export#SMURF)
+- [Exporting SMURF Scenes](Export#SMURFs)
 
 ## Scripting
-- [Overview: Scripting in Blender](Scripting\ in\ Blender)
-- [Overview: Scripting with Phobos](Scripting\ in\ Phobos)
+- [Overview: Scripting in Blender/Phobos](Scripting)
 
 ## Development
 - [Contributing to Phobos](Contributing)
