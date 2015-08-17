@@ -33,25 +33,6 @@ It is perfectly acceptable in URDF to give a link, a joint and a sensor all the 
 
 Similar to the [Object prefixes](#objectprefixes), links and joints present a naming problem in the sense that they are two objects in URDF derived from one object in Blender. It is entirely possible to export them with the same name, however if you wish to have different names, you can explicitly specify them as type-specific custom properties, i.e. "joint/name" and "link/name".
 
-### Exporting poses
-
-When exporting a robot, the armature poses stored in the Blender scene are exported at the files top level under *poses*. In order to store the robot's current pose to the Blender scene, just follow these steps:
-
-1. Select the robot's root node.
-2. Select Pose mode.
-3. Go to the root's object data tab.
-
-![pose_data](img/pose_data_tab.png)
-
-4. In the *Pose Library* menu select a pose library from the list or add a new one by clicking the **P** button if none exists yet.
-
-![pose_library](img/pose_library_menu.png)
-
-5. Add a new pose to the library by clicking the *P* button.
-
-Now, if you export the robot to SMURF, the new pose will be included in the export.
-
-![plus_button](img/plus_button.png)
 
 ### Exporting capsules
 
