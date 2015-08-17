@@ -1,10 +1,13 @@
-## Tutorials and Documentation
+## General
 
 ### Where do I get started?
 We recommend first reading up on [Blender](Blender\ Basics) and then follow our [walkthrough of the modelling process](Modelling\ Walkthrough) with Phobos. You can read up on topics in depth when you're confronted with them along the way.
 
 ### Reading tutorials is sometimes difficult to follow, don't you guys have video tutorials?
 We once created one only to find that it was outdated a month later since we were changing a lot of things both in the implementation and the user interface. We feel like Phobos 0.8 may be a good base to build video tutorials on, but this is still open to discussion. So unfortunately there won't be any videos for a while to come.
+
+### Why Phobos?
+Phobos is mainly developed as a tool accompanying the [MARS simulation](https://github.com/rock-simulation/mars) software. While 'MARS' itself is an acronym, Phobos was named after one of the moons of planet Mars, shamelessly exploiting the ambiguity of the name.
 
 
 ## ROS & Gazebo
@@ -16,7 +19,7 @@ We have started to implement features mitigating this issue, but we currently re
 
 ### Can I create models for use with Gazebo?
 
-Currently (Phobos 0.7) we are not supporting [SDF](http://sdformat.org) as an output format. We do however export URDF, which can be converted into SDF. We would like to add SDF export functionality later on - including the possibility to export entire scenes with multiple robots an environment -, and hope to get help from the community to make it happen sooner.
+Currently (Phobos 0.7) we are not supporting [SDF](http://sdformat.org) as an output format. We do however export URDF, which can be converted into SDF. We would like to add SDF export functionality later on - including the possibility to export entire scenes with multiple robots and environment elements such as heightmaps or gravity git-, and hope to get help from the community to make it happen sooner.
 
 
 ## Phobos Development
