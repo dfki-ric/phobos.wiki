@@ -9,6 +9,17 @@ We once created one only to find that it was outdated a month later since we wer
 ### Why Phobos?
 Phobos is mainly developed as a tool accompanying the [MARS simulation](https://github.com/rock-simulation/mars) software. While 'MARS' itself is an acronym, Phobos was named after one of the moons of planet Mars, shamelessly exploiting the ambiguity of the name.
 
+## Model Formats
+
+### Why can't I import SMURF?
+Currently, the only way to create SMURF models except for writing them by hand is Phobos. Thus there should always be a Blender (.blend) file available from which a SMURF model was exported and there hasn't been a need yet for importing SMURF. If a collaborator gives you a SMURF model but you need to change essential features, you should really request changes in the original Blender model or get the .blend-file to modify it yourself. Note that Blender files are binary, thus there is no such thing as merging in tools such as git.
+
+### Why is SDF not supported?
+The original target application for models created with Phobos is the MARS simulation, not Gazebo. We would definitely like to support SDF, but have had other priorities for development.
+
+### Why didn't you guys simply use SDF instead of creating a new format?
+SDF ist mostly used in Gazebo, while a number of tools and libraries out there use URDF for their kinematics definition. Thus we wanted a format that contains URDF but is easily extensible and well-readable for humans, which YAML is much more than XML. From these considerations, SMURF was born.
+
 
 ## ROS & Gazebo
 
@@ -19,7 +30,7 @@ We have started to implement features mitigating this issue, but we currently re
 
 ### Can I create models for use with Gazebo?
 
-Currently (Phobos 0.7) we are not supporting [SDF](http://sdformat.org) as an output format. We do however export URDF, which can be converted into SDF. We would like to add SDF export functionality later on - including the possibility to export entire scenes with multiple robots and environment elements such as heightmaps or gravity git-, and hope to get help from the community to make it happen sooner.
+Currently (Phobos 0.7) we are not supporting [SDF](http://sdformat.org) as an output format. We do however export URDF, which can be converted into SDF. We would like to add SDF export functionality later on - including the possibility to export entire scenes with multiple robots and environment elements such as heightmaps or gravity - and hope to get help from the community to make it happen sooner.
 
 
 ## Phobos Development
