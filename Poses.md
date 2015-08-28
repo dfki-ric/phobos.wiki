@@ -10,6 +10,6 @@ In order to define a pose, follow these steps:
 
 To set a previously defined pose, do the following:
  1. Click the *Load Pose* button in the *Model editing* panel.
-![Load pose button in the Blender GUI.](img/store_poses.png)
+![Load pose button in the Blender GUI.](img/load_pose.png)
  2. Select your robot in the *Robot* drop-down menu.
  3. Select the pose you want to set from the *Pose Name* drop-down menu.
