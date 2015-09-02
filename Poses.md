@@ -4,7 +4,7 @@ In order to define a pose, follow these steps:
  1. Modify a robot's joints into the desired positions.
  2. Select the joints whose positions you want to include in the pose.
  3. Click the *Store Current Pose* button in the *Model editing* panel.
-![Store pose button in the Blender GUI.](img/store_poses.png =250x)
+<img src="img/store_poses.png" alt="Store pose button in the Blender GUI." style="width: 250px;"/>
  4. Select your robot in the *Robot* drop-down menu.
 ![Select pose drop-down menu](img/pose_select_robot.png =250x)
  5. Specify a name for the pose in the *Pose Name* text field.
