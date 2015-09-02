@@ -1,7 +1,7 @@
 ## Collision in URDF, MARS, SMURF and Phobos
 
 In URDF, any collision object will collide with any other collision object - there is no inherent collision avoidance between links. This poses a problem if collision geometries are approximations and might sometimes collide even though the real robot wouldn't. A classic case may be box geometries used for limbs of a robot that will collide at the joint if turned.
-For this reason, it is in most cases necessary to define which collision objects of a model can collide with which other collision objects. In the ROS community, the solution for this problem comes in the form of [SRDF](http://wiki.ros.org/srdf) and Phobos does support export of this format (even though it remains as of early 2015). However the MARS simulation does not currently read SRDF and therefore the same information is by default exported to SMURF.
+For this reason, it is in most cases necessary to define which collision objects of a model can collide with which other collision objects. In the ROS community, the solution for this problem comes in the form of [SRDF](http://wiki.ros.org/srdf) and Phobos does support export of this format (even though it remains experimental as of mid-2015). However the MARS simulation does not currently read SRDF and therefore the same information is by default exported to SMURF.
 > **Important Note:** As a default, Phobos (and MARS, for that matter) assumes that no collision objects of a link can collide with collision objects of its parent link or child link. If you need such close collisions, consider using additional joints.
 
 
