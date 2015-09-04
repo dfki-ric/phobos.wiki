@@ -35,9 +35,9 @@ So let's assume we have assigned and synchronized all masses, leaving the proble
 #### Option 2: Automatic Calculation of Inertia
 
 Phobos can calculate inertia for visual and collision objects using their mass and geometry information and integrate this data for a link. To do this, select the links for which you want the inertia data to be calculated and execute **Create Inertial Object(s)**, which will delete existing inertial objects and create new ones based on the objects of a link.  
-Inertial objects thus created follow a similar naming convention as visual and collision objects, i.e. an inertial derived from object *collision_foot_front_left* will be named *inertial_collsion_foot_front_left*. Explicitly creating these objects in Blender lets the user review the inertia tensors resulting from the collision geometry. Note that the inertia tensors are calculated in local coordinate space for each individual object and then integrated for the coordinate space of the link. The *link inertial object* created last is named "inertial_*linkname*" and contains the data that will be exported to URDF.
+Inertial objects thus created follow a similar naming convention as visual and collision objects, i.e. an inertial derived from object *collision_foot_front_left* will be named *inertial_collision_foot_front_left*. Explicitly creating these objects in Blender lets the user review the inertia tensors resulting from the collision geometry. Note that the inertia tensors are calculated in local coordinate space for each individual object and then integrated for the coordinate space of the link. The *link inertial object* created last is named "inertial_*linkname*" and contains the data that will be exported to URDF.
 
-> **Important Note**: Currently (Phobos 0.7) Phobos does **not** support calculating inertia tensors for mesh geometries, but instead assumes mesh objects to behave like spheres. This is planned to be changed in the future.
+> **Important Note**: Currently (Phobos 0.7) Phobos does **not** support calculating inertia tensors for mesh geometries, but instead assumes mesh objects to behave like ellipsoids. The current version on the *master* branch changes this to actual mesh inertia calculation which will likely be included in the next release.
 
 #### Option 3: Manual Editing of Inertia
 
