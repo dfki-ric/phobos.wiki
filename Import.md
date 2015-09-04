@@ -1,6 +1,6 @@
 ## CAD
 
-Most CAD software allows to export meshes of parts as individual files in a common coordinate system. This means that the origin of all objects rests at a common origin and only the vertices of the meshes are placed such that when all objects are overlayed at their common origin, the original CAD part is assembled. This allows to simply import all such exported meshes in Blender and end up with correctly placed objects.
+Most CAD software allows to export meshes of parts as individual files in a common coordinate system. This means that the origin of all objects rests at a common origin and only the vertices of the meshes are placed such that when all objects are overlaid at their common origin, the original CAD part is assembled. This allows to simply import all such exported meshes in Blender and end up with correctly placed objects.
 
 ![imported](img/tutorials/basicmodelling/spaceclimber_imported.png)
 
@@ -21,8 +21,13 @@ Another possibility is to export every part from CAD with the mesh's origin at t
 
 There are some solutions for exporting a robot from CAD not only in meshes, but as a URDF or different kinematic description. If such an export is available to you, it may be far more useful than importing raw mesh data.
 
-Either way, you can import the meshes of your choice by clicking *File -> Import -> format*, with 'format' being whatever mesh format you chose for export (we recommend *stl*.
+Either way, you can import the meshes of your choice by clicking *File -> Import -> format*, with 'format' being whatever mesh format you chose for export (We recommend *stl*).
 
 ## URDF
 
 ## MARS scenes
+The *scene* format employed by MARS can be imported into Phobos as well. During import, the *nodes* which are the elements a model consists of in this format are combined into Phobos *links*, so that as usual elements that have no joint between them form a single link (with perhaps multiple visual, collision and inertia objects attached to them). The information from the specified *joints* is taken up in the Phobos links as well. The remaining information that a MARS scene can provide is represented similarly in Phobos as it was in the source scene.
+
+The 'scn' format, consisting of a zipped folder containing a scene file and the associated object files, can also be imported without prior unzipping.
+
+An export possibility for MARS scenes is currently neither available nor planned.
