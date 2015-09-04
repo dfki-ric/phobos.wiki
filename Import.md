@@ -26,7 +26,7 @@ Either way, you can import the meshes of your choice by clicking *File -> Import
 ## URDF
 
 ## MARS scenes
-The *scene* format employed by MARS can be imported into Phobos as well. During import, the *nodes* which are the elements a model consists of in this format are combined into Phobos *links*, so that as usual elements that have no joint between them form a single link (with perhaps multiple visual, collision and inertia objects attached to them). The information from the specified *joints* is taken up in the Phobos links as well. The remaining information that a MARS scene can provide is represented similarly in Phobos as it was in the source scene.
+The *scene* format employed by MARS can be imported into Phobos as well, though imported scenes may need subsequent manual corrections as this is still in experimental stage. During import, the *nodes* which are the elements a model consists of in this format are combined into Phobos *links*, so that as usual elements that have no joint between them form a single link (with perhaps multiple visual, collision and inertia objects attached to them). The information from the specified *joints* is taken up in the Phobos links as well. The remaining information that a MARS scene can provide is represented similarly in Phobos as it was in the source scene.
 
 The 'scn' format, consisting of a zipped folder containing a scene file and the associated object files, can also be imported without prior unzipping.
 
