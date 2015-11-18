@@ -34,6 +34,7 @@
 - [Structure of Scenes](Scenes)
 - [Robot Poses](Poses)
 - [Robot Baking](Baking)
+- [Heightmaps](Heightmap)
 
 ## Import and Export
 - [Overview: Import and Export](Import\ and\ Export)
