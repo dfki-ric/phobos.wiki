@@ -1,4 +1,4 @@
-In this walkthrough we will take a look at how to build a complete robot model with Phobos, all the way from creating the kinematic and visual layout, over adding collision bodies and motors to finalize the model by adding sensors and optimizing memory consumption. We will of course need a working [installation](Installation) of Blender and Phobos. Also, if you are completely new to Blender, make sure to have a look at the [Blender Basics](Blender\ Basics) so you don't get lost along the way.
+In this walkthrough we will take a look at how to build a complete robot model with Phobos, all the way from creating the kinematic and visual layout, over adding collision bodies and motors to finalize the model by adding sensors and optimizing memory consumption. We will of course need a working [installation](Installation) of Blender and Phobos. Also, if you are completely new to Blender, make sure to have a look at the [Blender Basics](Blender%20Basics) so you don't get lost along the way.
 
 Once you get the idea of how everything works with Blender and Phobos, you will find that there are numerous approaches to putting together a robot. It depends on what you start working from. If your intent is to model a non-existant robot for use in simulation only, starting out with creating the visuals of it may be reasonable, whereas if you're working with blueprints starting with the kinematic skeleton may be the better way. Even more so, there is no necessity for a visual robot representation, so if you only need a URDF for e.g. motion planning and intend to work with simplified collision bodies only, you may choose to entirely skip this step.
 
@@ -26,7 +26,7 @@ We will not cover working with Blender to create and arrange objects or even edi
 
 ### Importing a Robot from CAD
 
-One of the nice features of virtually all CAD software is that you can export a part consisting of a number of smaller parts into an equal number of 3D files, for instance STL. We can make use of this and import these files to put together our robot. See [Importing from CAD](Importing\ from\ CAD).
+One of the nice features of virtually all CAD software is that you can export a part consisting of a number of smaller parts into an equal number of 3D files, for instance STL. We can make use of this and import these files to put together our robot. See [Importing from CAD](Importing%20from%20CAD).
 
 ### Finalizing visuals
 
@@ -47,7 +47,7 @@ To set the URDF geometry type for visuals, you can use the *Set Geometry Type* o
 
 ## Creating a Kinematic Skeleton
 
-See [Kinematic Skeleton](Kinematic\ Skeleton).
+See [Kinematic Skeleton](Kinematic%20Skeleton).
 
 ## Collision objects
 

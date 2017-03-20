@@ -1,7 +1,7 @@
 ## General
 
 ### Where do I get started?
-We recommend first reading up on [Blender](Blender\ Basics) and then follow our [walkthrough of the modelling process](Modelling\ Walkthrough) with Phobos. You can read up on topics in depth when you're confronted with them along the way.
+We recommend first reading up on [Blender](Blender%20Basics) and then follow our [walkthrough of the modelling process](Modelling%20Walkthrough) with Phobos. You can read up on topics in depth when you're confronted with them along the way.
 
 ### Reading tutorials is sometimes difficult to follow, don't you guys have video tutorials?
 We once created one only to find that it was outdated a month later since we were changing a lot of things both in the implementation and the user interface. We feel like Phobos 0.8 may be a good base to build video tutorials on, but this is still open to discussion. So unfortunately there won't be any videos for a while to come.

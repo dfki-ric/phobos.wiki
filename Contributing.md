@@ -1,4 +1,4 @@
-If you would like to contribute to Phobos, it's best if you first familiarize yourself with [Blender](Blender\ Basics) in general, as we rely on its functionality a lot in our code. For instance, some operations such as importing or creating new meshes use the same operators that a user can access from Blender's GUI.
+If you would like to contribute to Phobos, it's best if you first familiarize yourself with [Blender](Blender%20Basics) in general, as we rely on its functionality a lot in our code. For instance, some operations such as importing or creating new meshes use the same operators that a user can access from Blender's GUI.
 
 It's also important that you have a fairly good understanding of both [URDF](http://wiki.ros.org/urdf) and [SMURF](https://github.com/rock-simulation/smurf_parser), which are the data formats we use as input and output. You can play around with Phobos a bit and check out the code of the operators you use to get an idea of how we handle the related data in Blender.
 
