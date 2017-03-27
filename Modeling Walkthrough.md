@@ -6,17 +6,17 @@ For the purpose of this walkthrough, we will however start with the visual objec
 
 We will walk you through the following steps of model editing:
 
-- [Creating a Visual Robot Representation](#Creating a Visual Robot Representation)
-- [Creating a Kinematic Skeleton](#Creating a Kinematic Skeleton)
-- [Adding Collision Objects](#Adding Collision Objects)
-- [Defining Masses and Inertia](#Defining Masses and Inertia)
-- [Specifying Motors](#Specifying Motors)
-- [Adding Sensors](#Adding Sensors)
-- [Compiling Materials](#Compiling Materials)
-- [Adding Lights](#Adding Lights)
-- [Defining Groups and Kinematic Chains](#Defining Groups and Kinematic Chains)
-- [Optimizing a Model](#Optimizing a Model)
-- [Validating a Model](#Validating a Model)
+- [Creating a Visual Robot Representation](#creating-a-visual-robot-representation)
+- [Creating a Kinematic Skeleton](#creating-a-kinematic-skeleton)
+- [Adding Collision Objects](#adding-collision-objects)
+- [Defining Masses and Inertia](#defining-masses-and-inertia)
+- [Specifying Motors](#specifying-motors)
+- [Adding Sensors](#adding-sensors)
+- [Compiling Materials](#compiling-materials)
+- [Adding Lights](#adding-lights)
+- [Defining Groups and Kinematic Chains](#defining-groups-and-kinematic-chains)
+- [Optimizing a Model](#optimizing-a-model)
+- [Validating a Model](#validating-a-model)
 
 ## Creating a Visual Robot Representation
 

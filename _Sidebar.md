@@ -26,7 +26,7 @@
 - [Motors](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
-- [Groups and Chains](Groups%20and%20Chains))
+- [Groups and Chains](Groups%20and%20Chains)
 - [Model Optimization](Model%20Optimization)
 - [Model Validation](Model%20Validation)
 
