@@ -8,15 +8,15 @@ We will walk you through the following steps of model editing:
 
 - [Creating a Visual Robot Representation](#creating-a-visual-robot-representation)
 - [Creating a Kinematic Skeleton](#creating-a-kinematic-skeleton)
-- [Adding Collision Objects](#adding-collision-objects)
-- [Defining Masses and Inertia](#defining-masses-and-inertia)
-- [Specifying Motors](#specifying-motors)
-- [Adding Sensors](#adding-sensors)
-- [Compiling Materials](#compiling-materials)
-- [Adding Lights](#adding-lights)
-- [Defining Groups and Kinematic Chains](#defining-groups-and-kinematic-chains)
-- [Optimizing a Model](#optimizing-a-model)
-- [Validating a Model](#validating-a-model)
+- [Adding Collision Objects](#collision-objects)
+- [Defining Masses and Inertia](Mass%20and%20Inertia)
+- [Specifying Motors](motors)
+- [Adding Sensors](#sensor-objects)
+- [Compiling Materials](Visuals%20and%20Materials)
+- [Adding Lights](Lights)
+- [Defining Groups and Kinematic Chains](Groups%20and%20Chains)
+- [Optimizing a Model](Model%20Optimization)
+- [Validating a Model](Model%20Validation)
 
 ## Creating a Visual Robot Representation
 
@@ -66,8 +66,8 @@ though 'cylinder' would surely be a more appropriate type here. Anyway, we can a
 The next step is to give our robot some way to feel and recognize the world. Adding sensor objects to a robot model is essential and so it is also covered in phobos.
 If you want to add some sensors to your robot just use the *Add/Edit Sensor* Operator from the phobos toolbar. You will have a list to choose your
 sensor from. There are now some different ways to continue. Some sensors need you to select specific objects or to enter some information to work correctly.
-See [Sensor Types](SensorTypes) for all information about specific sensors and how to add them properly.
+See [Sensor Types](Sensors) for all information about specific sensors and how to add them properly.
 
 ## Inertial objects
 
-See [mass and inertia](Robot Models#mass-and-inertia) to learn how Phobos and URDF handle mass and inertia data in your model. After that, all you have to do is select your links and hit the *Create inertial object(s)* button.
+See [mass and inertia](Mass%20and%20Inertia) to learn how Phobos and URDF handle mass and inertia data in your model. After that, all you have to do is select your links and hit the *Create inertial object(s)* button.
