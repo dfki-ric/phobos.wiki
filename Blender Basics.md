@@ -1,18 +1,18 @@
 ## Getting Started
 
-### Existing Documentation
+### Blender Documentation
 
-It is way beyond the scope of this documentation to give you an introduction to Blender, especially since more knowledgeable people have done so in other places, such as the [manual on Blender wiki](http://wiki.blender.org/index.php/Doc:2.6/Manual). First, try to [get started with Blender's GUI](http://wiki.blender.org/index.php/Doc:2.6/Manual#Starting) and then have a look at how to [work with objects](http://wiki.blender.org/index.php/Doc:2.6/Manual#Modeling). Don't worry, Blender is a really powerful piece of software and can seem daunting for a beginner, but the functions you really need to know to use it for your robot modelling purposes are comparably limited.
+It is way beyond the scope of this documentation to give you an introduction to Blender, especially since more knowledgeable people have done so in other places, such as the [manual on Blender wiki](https://docs.blender.org/manual/en/dev/). First, try to [get started with Blender's GUI](https://docs.blender.org/manual/en/dev/interface/window_system/introduction.html) and then have a look at how to [work with objects](https://docs.blender.org/manual/en/dev/modeling/meshes/introduction.html). Don't worry, Blender is a really powerful piece of software and can seem daunting for a beginner, but the functions you really need to know to use it for your robot modelling purposes are comparably limited.
 
 
 ### Blender's Startup Scene
 
-When Blender starts up, it loads a default scene with a single cube, a camera and a light. We need none of these, so hit **A** and **DEL** to get rid of them. Besides the now empty scene in the middle, there are various toolbars, but important is that there is an *object tree* on the top right, an *object property panel* on the bottom right and the tools panel on the left. **T** shows and hides this panel, which is essential, as all Phobos operators are found here. Newbie tip: To select an item in Blender, use the **RMB**, the **LMB** only moves the *world cursor*, which will come in handy later.
+When Blender starts up, it loads a default scene with a single cube, a camera and a light. We need none of these, so hit **A** and **DEL** to get rid of them. Besides the now empty scene in the middle, there are various toolbars, but important is that there is an *object tree* on the top right, an *object property panel* on the bottom right and the *tools panel* on the left. **T** shows and hides this panel, which is essential, as all Phobos operators are found here. Newbie tip: To select an item in Blender, use the **RMB**, the **LMB** only moves the *world cursor*, which will come in handy later.
 
 
 ### Context Menu Documentation
 
-The best piece of advice we can give you as a Blender beginner: **RMB** on anything you don't understand. Chances are there will be a pop-up menu with links to both the user manual and the API documentation (not in the 3D editing window, though, there **RMB** is what you would normally expect **LMB** to be).
+The best piece of advice we can give you as a Blender beginner: **RMB** on anything you don't understand. Chances are there will be a pop-up menu with links to both the user manual and the API documentation (not in the 3D editing window though, there **RMB** is used to select objects).
 
 ![linktodocs](img/blender/linktodocs.png)
 
@@ -23,24 +23,28 @@ The best piece of advice we can give you as a Blender beginner: **RMB** on anyth
 
 In Blender, every object possesses four different transformation matrices to save its current location, rotation and scale in space. These are:
 
-- matrix_basis
-- matrix_local
-- matrix_world
-- matrix_parent_inverse
+- *matrix_basis*
+- *matrix_local*
+- *matrix_world*
+- *matrix_parent_inverse*
 
-These matrices make the parent-child relationships possible that objects can be structurally ordered with in Blender. Thus very different behavior can be observed for these matrices depending on whether they belong to a *global* or *child* object. Global objects are objects which do not have a parent, and their location, rotation and scale are fully defined in relation to the world, thus their matrix_basis, matrix_local and matrix_world are all equal. As they possess no parent, the parent inverse matrix is the identity transform (or the last matrix_parent_inverse they had before they were un-parented from some object, however the matrix is ignored). In objects which are children of other objects, i.e., which have a parent, the three matrices serve different functions, as outlined below.
+These matrices allow the objects to be structured hierarchically in parent-child relationships within Blender. Thus, a different behavior can be observed for these matrices depending on whether they belong to a *global* or *child* object.
+
+Global objects are objects which do not have a parent, and their location, rotation and scale are fully defined in relation to the world. Thus, their *matrix_basis*, *matrix_local* and *matrix_world* are all equal. As they possess no parent, the *matrix_parent_inverse* is the identity transform (or the last *matrix_parent_inverse* they had before they were un-parented from some object, however it is ignored).
+
+In objects which are children of other objects, i.e. which have a parent, the three matrices serve different functions, as outlined below.
 
 ### matrix_basis
 
-matrix_basis is the transformation of an object *in its own coordinate space*. It represents the transform that is displayed in Blender's "Transform" values in the sidebar and object properties. These values are often a point of confusion, because the matrix_basis does *not* necessarily refer to the object's actual position and orientation in space (the exception being global objects, where it always does). Instead, this is the global transform the object would possess *if it was NOT parented* to another object. For instance, if you move an object in X direction by 1.0 units, the vector (X:1, Y:0, Z:0) will be displayed in the sidebar even if you afterwards parent that object to another object and move that parent object around in your Blender scene.
+*matrix_basis* is the transformation of an object in **its own coordinate space**. It represents the transform that is displayed in Blender's *Transform* values in the sidebar and object properties. These values are often a point of confusion, because the *matrix_basis* does not necessarily refer to the object's actual position and orientation in space (the exception being global objects, where it always does). Instead, this is the global transform the object would possess **if it was NOT parented** to another object. For instance, if you move an object in X direction by 1.0 units, the vector (X:1, Y:0, Z:0) will be displayed in the sidebar even if you afterwards parent that object to another object and move that parent object around in your Blender scene.
 
 ### matrix_local
 
-The local matrix defines the transformation from the parent world transform to the child world transform. This means that if the local matrix of a child is applied to its basis, it would reside at its parent's origin. Likewise, if you move an object in relation to its parent, this matrix will get updated.
+The local matrix defines the transformation from the parent world transform to the child world transform. Consequently, if the local matrix of a child is applied to its basis, it would reside at its parent's origin **TODO apply = remove transformation?**. Likewise, if you move an object in relation to its parent, this matrix will get updated.
 
 ### matrix_world
 
-This matrix is the absolute transform of the object in the world (and sometimes you wish this was the one displayed in the sidebar instead of the matrix_basis). This is the location, orientation and scale at which the object is displayed in blender.
+This matrix is the **absolute transform** of the object in the world (and sometimes you wish this was the one displayed in the sidebar instead of the matrix_basis). This is the location, orientation and scale at which the object is displayed in blender.
 
 ### matrix_parent_inverse
 
@@ -48,12 +52,12 @@ The parent inverse matrix is set at the time of parenting and *never changes aft
 
 ### Summary
 
-- matrix_basis: the object's "own" transform in its own coordinate system
-- matrix_local: the transform which brings an object from its parent's origin to its position in the world
-- matrix_world: the absolute transform of the object with respect to the world
-- matrix_parent_inverse: the inverse of the parent's world transform at time of parenting
+- *matrix_basis*: the object's "own" transform in its own coordinate system
+- *matrix_local*: the transform which brings an object from its parent's origin to its position in the world
+- *matrix_world*: the absolute transform of the object with respect to the world
+- *matrix_parent_inverse*: the inverse of the parent's world transform at time of parenting
 
 
 ### Utility function
 
-While Blender does not readily display all these matrices, Phobos has a function for doing so: `utils.blender.printMatrices`, which you can run from Blender's terminal or in a script.
+While Blender does not readily display all these matrices, Phobos has a function for doing so: `utils.blender.printMatrices` **TODO check if still existing and make a note in code to update wiki**, which you can run from Blender's terminal or in a script.
