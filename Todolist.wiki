@@ -1,0 +1,50 @@
+= Files =
+* [.] check filelist
+ * [o] Baking.md
+    * [X] Corrected file
+    * [ ] Write text (currently incomplete)
+ * [o] Blender Basics.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [X] Check links
+ * [o] Collisions.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [X] Check links
+ * [ ] Contributing.md
+    * [ ] Corrected file
+    * [ ] Check links
+ * [ ] Export.md
+    * [ ] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+ * [ ] FAQ.md
+ * [ ] Formats.md
+ * [ ] Heightmap.md
+ * [.] Home.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Move Introduction stuff to own file (About Phobos)
+    * [ ] Check links
+ * [ ] Import and Export.md
+ * [ ] Import.md
+ * [ ] Installation.md
+ * [ ] Kinematic Skeleton.md
+ * [ ] Lights.md
+ * [ ] Mass-and-Inertia.md
+ * [ ] Modeling Troubleshooting.md
+ * [ ] Modeling Walkthrough.md
+ * [ ] Model Optimization.md
+ * [ ] Model Validation.md
+ * [ ] Motors.md
+ * [ ] Operators.md
+ * [ ] Phobos GUI.md
+ * [ ] Poses.md
+ * [ ] Robot Dictionary.md
+ * [ ] Scenes.md
+ * [ ] Scripting.md
+ * [ ] Sensors.md
+ * [ ] _Sidebar.md
+ * [ ] SMURF Scenes.md
+ * [ ] Structure of Robot Models.md
+ * [ ] Visuals and Materials.md
