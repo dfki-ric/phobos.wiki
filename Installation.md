@@ -1,5 +1,3 @@
-This document aims to provide an instruction to set up Blender and install the Phobos add-on.
-
 ## Blender installation
 
 ### Linux
@@ -56,11 +54,16 @@ After downloading (and eventually uncompressing the archive file) to a local fol
 Under Windows you need to make sure that you run Python version 3. `py -3 setup.py` should work. Otherwise, check this [ressource](https://docs.python.org/3.3/using/windows.html#getting-started).
 The installation file will automatically check the required `yaml` installation and configure the Phobos installation.
 
-Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting said file.
+Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting this file.
+
+### Installation via zip file (any platform)
+Blender allows to directly install add-ons from zip files, however the zip file you can download from GitHub has all its contents in a subfolder called 'phobos' while Blender expects no such subfolder. You can therefore download the zip, extract it and zip everything within the extracted 'phobos' folder and use this new file for installation. We may provide a zip file with a stable version for download in the future. **TODO make this come true**
+
+To install the add-on in Blender, open *File->User Preferences->Addons* and hit *Install from zip file*.
 
 ### Activating Phobos in Blender
 
-To activate Phobos in Blender, go to *Files->User Preferences->Addons* and search for 'Phobos' (it's in the 'Development' category). Then tick its checkbox to activate Phobos and save your user settings in the lower left corner - if you don't next time Blender starts, Phobos won't be loaded. If Blender displays any errors at this point, you might want to check if you got the above steps right.
+To activate Phobos in Blender, go to *Files -> User Preferences -> Addons* and search for 'Phobos' (it should be in the 'Development' category). Then tick its checkbox to activate Phobos and save your user settings in the lower left corner - if you don't next time Blender starts, Phobos won't be loaded. If Blender displays any errors at this point, you might want to check if you got the above steps right.
 
 ![Phobos activation](img/installation/userPrefs.png)
 

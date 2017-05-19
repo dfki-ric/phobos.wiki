@@ -11,29 +11,57 @@
     * [X] Corrected file
     * [ ] Open TODOs
     * [X] Check links
- * [ ] Contributing.md
-    * [ ] Corrected file
+ * [o] Contributing.md
+    * [X] Corrected file
     * [ ] Check links
- * [ ] Export.md
-    * [ ] Corrected file
+ * [.] Export.md
+    * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Check links
- * [ ] FAQ.md
- * [ ] Formats.md
- * [ ] Heightmap.md
+ * [.] FAQ.md
+    * [X] Corrected file
+    * [ ] Additional topics:
+       * [ ] Report issues.
+       * [ ] Question not listed? Ask us at...
+       * [ ] How to install phobos?
+    * [ ] Open TODOs
+    * [ ] Check links
+ * [o] Formats.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+ * [o] Heightmap.md
+    * [X] Corrected file
+    * [ ] Open TODOs
  * [.] Home.md
     * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Move Introduction stuff to own file (About Phobos)
     * [ ] Check links
- * [ ] Import and Export.md
+ * [.] Import and Export.md
+    * [ ] Why is this on its own page? Move stuff.
+    * [ ] Check links
  * [ ] Import.md
- * [ ] Installation.md
- * [ ] Kinematic Skeleton.md
- * [ ] Lights.md
- * [ ] Mass-and-Inertia.md
- * [ ] Modeling Troubleshooting.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+ * [.] Installation.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+ * [.] Kinematic Skeleton.md
+    * [X] Corrected file
+    * [ ] Update images with new robot
+    * [ ] Open TODOs
+    * [ ] Check links
+ * [o] Lights.md
+    * [X] Corrected file
+    * [ ] Empty wiki file... More information needed.
+ * [o] Mass-and-Inertia.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+ * [X] Modeling Troubleshooting.md
+    * [X] Empty... Delete it.
  * [ ] Modeling Walkthrough.md
+    * [ ] 
  * [ ] Model Optimization.md
  * [ ] Model Validation.md
  * [ ] Motors.md
