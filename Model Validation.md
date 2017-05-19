@@ -133,18 +133,13 @@ The document's overall structure is that of a YAML dictionary, just as the inter
 to be ModelConstraints to tell Phobos this is part of the model constraints when parsing the yml files. The given key-value structure is the
 same as the model dictionary in Phoboy, with a few exceptions:
 
-- $forElem: Whenever you are at a point in your structure where you have a collection of similar objects, you use this keyword to tell Phobos that
-all following definitions are valid for all elements in this node. You can find a number of examples in the example file above.
+- $forElem: Whenever you are at a point in your structure where you have a collection of similar objects, you use this keyword to tell Phobos that all following definitions are valid for all elements in this node. You can find a number of examples in the example file above.
 
 
-- $reference and isReference: true: In some cases structures are reused in other parts of the dictionary. To do so you can create
-another top level substructure with a isReference:true tag in it. At the points you want to insert this substructure just use the $reference tag and
-the substructures name as its value.
+- $reference and isReference: true: In some cases structures are reused in other parts of the dictionary. To do so you can create another top level substructure with an isReference:true tag in it. At the point you want to insert this substructure just use the $reference tag and the substructures name as its value.
 
 
-- $selection__NAME: This tag is mostly the same as a switch statement in other languages. If you want to change the substructure depending of the
-value of a specific node just use this tag with the nodes name as NAME. The subnodes of this tag should be the possible values you want to decide between.
-The node you want to depend on has to be in the same level as the tag.
+- $selection__NAME: This tag is mostly the same as a switch statement in other languages. If you want to change the substructure depending of the value of a specific node just use this tag with the nodes name as NAME. The subnodes of this tag should be the possible values you want to decide between. The node you want to depend on has to be in the same level as the tag.
 
 
 - leaves: If you reach a leaf in your structure (so a single variable), two tags are used: *required* and *default*, defining whether a variable is

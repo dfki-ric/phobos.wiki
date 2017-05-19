@@ -35,3 +35,5 @@ This will restrict the way the *pose bone* can be rotated in Blender to the same
 ## Finalize Kinematic Skeleton
 
 Finally, after all armatures are placed correct and all *edit bones* are correctly oriented to match the joint axes, we have completed the kinematic model of the robot.
+
+**TODO add link back to walkthrough**
