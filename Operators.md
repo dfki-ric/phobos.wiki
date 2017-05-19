@@ -1,44 +1,52 @@
-*Operators* are constructs in Blender that can be called from the GUI, thus whenever you click a button or menu item, you execute an operator. Thus while you can use lots of Phobos' functions when scripting in Blender, most of the time you will work with the set of operators it provides.
+*Operators* are constructs in Blender that can be called from the GUI, thus whenever you click a button or menu item, you execute an operator. While you can use lots of Phobos' functions when scripting in Blender, most of the time you will work with the set of operators it provides.
 
 ## Model editing
 ### Robot Model
 #### Update Robot Model
 This operator is deprecated and will be deleted soon. Please do not use it anymore.
 #### Name Robot
-This operator names a robot. You have to select at least one object parented to the robots root link.
+assign a name to a robot. You have to select at least one object parented to the robots root link.
 #### Define kinematic chain
-This operator defines a kinematic chain containing all selected object. The active object will be the chains end.
+define a kinematic chain containing all selected objects. The active object will be the end of the chain.
 #### Toggle Namespaces
-This operator toggles the selected objects namespaces. If complete is checked the whole selected robot will be toggled.
+toggle the selected objects namespaces. If complete is checked the whole selected robot will be toggled. **TODO what does it mean to toggle the namespace?**
+
 ### Inspect Robot
 #### Measure distance
-This operator calculates the distance between the 
+measure the distance between **TODO between what and what?**
 #### X-Ray view
-This operator enables or disables the X-Ray view for a specified set of objects.
+enable or disable the X-Ray view for a specified set of objects. With X-Ray view you can investigate the inner structure of the robot without hiding objects.
 #### Check robot dictionary
-This operator checks a robot against a set of rules and saves all suspicious objects into a list.
+check a robot against a set of rules and saves all suspicious objects into a list. **TODO is this validating?**
 #### Select error containing objects
-With this operator you can select objects detected by the Check robot dictionary operator and inspect it.
+select objects with errors (detected by the **TODOL**Check robot dictionary operator)
 
 ### Selection(s)
 #### Select Root
-For each currently selected object, this operator selects the root link of the corresponding robot.
+select the root link of the corresponding robot for each selected object.
 #### Select by phobostype
-Selects all objects of a specified phobostype.
+select all objects of a specified phobostype.
 #### Select Robot
-For each currently selected object, this operator selects all objects (including links, visuals, collisions, inertials, sensors and controllers) belonging to the robot the object is part of.
+select all objects (including links, visuals, collisions, inertials, sensors and controllers) which are part of the robot the currently selected object is part of.
 
 ## Object editing
 #### Set phobostype
-This operator sets the chosen phobostype for all selected objects.
+set a specific phobostype for all selected objects.
 #### Partial Rename
-This operator is a simple way to do find&replace operations on your objects names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
+perform a find and replace operation on object names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
 #### Set Objects to Layers
-This operator sorts the selected objects to their corresponding layers. See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers)
-for more information about layers in phobos.
+sorts the selected **TODO selected true?** objects to their corresponding layer (determined by phobostype). See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers) for more information about layers in phobos.
 #### Edit Custom Property
-This operator edits the specified custom property for all selected objects. If the new value is '' it deletes the property. Otherwise
-it sets it to the new value and even creates it if necessary.
+edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
+*****
+*****
+*****
+*****
+*****
+*****
+*****
+*****
+*****
 #### Share meshes
 **Purpose**
 

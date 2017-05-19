@@ -60,12 +60,23 @@
     * [ ] Open TODOs
  * [X] Modeling Troubleshooting.md
     * [X] Empty... Delete it.
- * [ ] Modeling Walkthrough.md
-    * [ ] 
- * [ ] Model Optimization.md
- * [ ] Model Validation.md
- * [ ] Motors.md
+ * [.] Modeling Walkthrough.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+ * [.] Model Optimization.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+ * [.] Model Validation.md
+    * [X] Corrected file
+    * [ ] Check links
+ * [.] Motors.md
+    * [X] Corrected file
+    * [ ] Open TODOs
  * [ ] Operators.md
+    * [ ] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
  * [ ] Phobos GUI.md
  * [ ] Poses.md
  * [ ] Robot Dictionary.md
