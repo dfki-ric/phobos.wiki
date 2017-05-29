@@ -38,44 +38,26 @@ perform a find and replace operation on object names. Be careful using it, becau
 sorts the selected **TODO selected true?** objects to their corresponding layer (determined by phobostype). See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers) for more information about layers in phobos.
 #### Edit Custom Property
 edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
-*****
-*****
-*****
-*****
-*****
-*****
-*****
-*****
-*****
+
 #### Share meshes
-**Purpose**
-
-The selected objects will share the active objects mesh among each other. The overwritten meshes will be lost forever!
-
-**Parameters**
-
-*shared Meshes Name*
-
-This is the new name for the shared mesh to use when exporting it.
-
-**Context Requirements**
-* The active object must not have an already shared mesh
-* The active object has to be a visual or collision object
-* The number of selected visual/collision objects has to be >= 2
+lets the selected objects share the mesh of the active object among each other. The overwritten meshes will be lost forever. The name of the new mesh can be specified. **TODO true?** The sharing is only possible for visual or collision objects and only if the active object does not use a shared mesh itself.
 
 #### Copy Custom Property
-This operator takes the active objects poperties and copies it to all other selected objects. You can choose to purge
-all other custom properties.
+takes the properties of the active object and copies it to all other selected objects. You can choose to purge all other custom properties. **still true?**
+
 #### Undo Share meshes
-Breaks the bond between the shared meshes. The objects will not get there old meshes back, but the meshes can now be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with the mesh export later on!**
+breaks the bond between the shared meshes. The objects will not get there old meshes back, but the meshes can now be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with mesh export later on.**
 
 #### Rename Custom Property
-This operators takes all selected objects and renames a given custom property. You can choose whether you want to override existing properties or not.
-#### Smoothen Surface
-This operator takes all selected objects and applies the shade_smooth blender operator to them.
-#### Edit Object Dictionary
-This operator allows you to edit the active objects custom properties in the blender text editor. You can change the values as you want and even add or delete key-value pairs. If you hit the run script button the custom properties of the **currently** active object will be overwritten. So make sure you have selected the right one!
+takes all selected objects and renames a given custom property. You can choose whether you want to override existing properties or not.
 
+#### Smoothen Surface
+takes all selected objects and applies the smooth shading to them.
+
+#### Edit Object Dictionary
+edits the active objects custom properties in the blender text editor. You can change the values as you want and even add or delete key-value pairs. If you hit the run script button the custom properties of the **currently** active object will be overwritten. So make sure you have selected the right one.
+
+******
 ### Kinematics
 #### Create Link(s)
 This operator creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
@@ -102,7 +84,7 @@ This operator shows you the mass of your selected objects
 #### Set Mass
 This operator iterates over all selected objects and sets the mass specified in the parameters.
 #### Edit Inertia
-This operator takes all selected objects and sets their inertia data to the specified one. It omits non inertial objects 
+This operator takes all selected objects and sets their inertia data to the specified one. It omits non inertial objects
 
 ## Sensors & Controllers
 #### Add/Edit Sensor
