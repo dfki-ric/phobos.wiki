@@ -1,4 +1,4 @@
-#![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
+![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
 
 - [Home](Home)
 
