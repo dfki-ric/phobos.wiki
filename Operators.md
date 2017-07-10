@@ -4,6 +4,7 @@
 ### Robot Model
 #### Update Robot Model
 This operator is deprecated and will be deleted soon. Please do not use it anymore.
+**TODO already deleted?**
 #### Name Robot
 assign a name to a robot. You have to select at least one object parented to the robots root link.
 #### Define kinematic chain
@@ -38,53 +39,55 @@ perform a find and replace operation on object names. Be careful using it, becau
 sorts the selected **TODO selected true?** objects to their corresponding layer (determined by phobostype). See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers) for more information about layers in phobos.
 #### Edit Custom Property
 edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
-
 #### Share meshes
-lets the selected objects share the mesh of the active object among each other. The overwritten meshes will be lost forever. The name of the new mesh can be specified. **TODO true?** The sharing is only possible for visual or collision objects and only if the active object does not use a shared mesh itself.
+shares the mesh of the active object with the selected objects. Be careful with this operator, as the overwritten meshes will be lost forever. You can specify a name for the shared mesh.
+
+**Context Requirements**
+* The active object must not have an already shared mesh
+* The active object has to be a visual or collision object
+* The number of selected visual/collision objects has to be >= 2
+**TODO is this true and needed?**
 
 #### Copy Custom Property
-takes the properties of the active object and copies it to all other selected objects. You can choose to purge all other custom properties. **still true?**
-
+takes the active objects properties and copies it to all other selected objects. You can choose to purge all other custom properties.
 #### Undo Share meshes
-breaks the bond between the shared meshes. The objects will not get there old meshes back, but the meshes can now be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with mesh export later on.**
+breaks the bond between the shared meshes. The objects will not get their old meshes back, but the meshes can be edited and exported individually again. **If you undo a sharing on a source object without undoing it on its adherents you may have problems with the mesh export later on.**
 
 #### Rename Custom Property
 takes all selected objects and renames a given custom property. You can choose whether you want to override existing properties or not.
-
 #### Smoothen Surface
-takes all selected objects and applies the smooth shading to them.
-
+takes all selected objects and applies smooth shading to them.
 #### Edit Object Dictionary
-edits the active objects custom properties in the blender text editor. You can change the values as you want and even add or delete key-value pairs. If you hit the run script button the custom properties of the **currently** active object will be overwritten. So make sure you have selected the right one.
+edit the active objects custom properties in the blender text editor. You can change the values and even add or delete key-value pairs. If you hit the run script button the custom properties of the **currently** active object will be overwritten. So make sure you have selected the right one.
 
 ******
 ### Kinematics
 #### Create Link(s)
-This operator creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
+creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links. **TODO better detail**
 #### Define Joint Constraints
-This operator takes all selected links and applied the defined joint constraints to them. All URDF joint types are supported.
+takes all selected links and applies the defined joint constraints to them. All URDF joint types are supported.
 #### Create Inertial Object(s)
-This operator takes all selected links and creates their inertial objects. You can choose to calculate them automatically or manually.
+takes all selected links and creates their inertial objects. You can choose to calculate them automatically or manually.
 #### Attach Motor
-This operator attaches the specified motor to all selected links. PID and DC motors are supported.
+attaches the specified motor to all selected links.
 #### Create Collision Object(s)
-This operator creates collision objects for all selected visuals. You can choose from a set of different primitives or to use visuals mesh. If you use the mesh option you can either copy the mesh for further editing or use the shared mesh option.
+creates collision objects for all selected visuals. You can choose from a set of different primitives or use visuals mesh. If you use the mesh option you can either copy the mesh for further editing or use the shared mesh.
 #### Set Geometry Type(s)
-This operator takes all selected objects and sets their geometry types. It omits all objects that are no visual or collision objects.
+takes all selected objects and sets their geometry types. All objects that are no visual or collision objects are omitted.
 #### Set Origin to COM
-This operator sets all selected objects origins to their centre of mass.
+sets all selected objects origins to their centre of mass.
 #### Set Collision Group
-This operator sets the collision groups for all selected collision objects. You can change the groups by just changing the bitmask visible in the operators properties menu.
+sets the collision groups for all selected collision objects. You can change the groups by just changing the bitmask visible in the operators properties menu.
 #### Mimic Joint
 
 ### Masses & Inertia
 #### Show Mass
-This operator shows you the mass of your selected objects
+shows the mass of your selected objects.
 #### Sync Masses
 #### Set Mass
-This operator iterates over all selected objects and sets the mass specified in the parameters.
+sets the specified mass for all selected objects.
 #### Edit Inertia
-This operator takes all selected objects and sets their inertia data to the specified one. It omits non inertial objects
+takes all selected objects and sets their inertia data. Non inertial objects are omitted.
 
 ## Sensors & Controllers
 #### Add/Edit Sensor
@@ -93,7 +96,7 @@ This operator takes all selected objects and sets their inertia data to the spec
 ## Export & Import
 ### Model Export Settings
 #### path
-This is where the model's destined export path is specified.
+The directory in which the model will be saved. By checking the respective box in the selection dialog it is possible to use a relative path.
 #### relative path
 Selecting this check box will cause the specified export path to be interpreted as a relative path; otherwise the path will be interpreted as an absolute one.
 #### decimal places
@@ -117,19 +120,31 @@ Exports the selected robot to the specified path using the export setting select
 #### Import Robot Model
 This operator allows for browsing for either a MARS scene or a URDF file and importing the model specified inside it.
 
-### Baking
-#### Bake Robot Model
-This operator bakes the currently selected robot. It takes all visuals, simplifies their meshes and exports a single stl file to the export folder. It also creates a info.bake containing some information for the Import Robot Bake operator.
-#### Create Robot Lib Instance
-This operator creates an instance of a previous imported robot bake at the 3D-Cursors location.
-#### Import Robot Bake
-This operator imports a robot bake into blender. You have to choose the bake.info in the file selector window. From now on you can create an instance of this robot in every blender project unless you delete or move the original robot files. You can find a RobotLib.txt in your phobos installation path if you want to change the filepath manually.
+##### decimals
+This value sets the number of decimal digits used for representing floating point values inside the export files.
 
-### Export Scene
-#### Export SMURF Scene
+##### export textures
+Check this to export the texture data of the meshes.
 
-## Settings
-#### Adjust Logging Settings
+##### selected only
+Check this to limit exporting to selected objects.
 
+### Models export
+Checking one or multiple of the model boxes will result in an export in the respective file format.
+
+### Mesh export
+Selecting one or multiple of the mesh boxes will export the visual meshes in the respective file format.
+
+##### mesh link
+The model or scene export will use this mesh type to link to mesh data.
+
+### Scene export
+Select the appropriate scene format that will be exported.
+
+### Robot data export
+#### Export Model
+Exports the selected robot to the specified path using the export settings.
+#### Import Robot Model
+allows browsing of either a MARS scene or a URDF file and importing the model specified inside it.
 
 For a description of individual operators please refer to our [source documentation](http://rock-simulation.github.io/phobos).

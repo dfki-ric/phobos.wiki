@@ -1,4 +1,4 @@
-Phobos allows to define, set and export poses of robots, i.e. sets of joint positions resulting in a certain posture of the system. Every robot defined in URDF has a *rest pose*, i.e. the posture resulting from all joints resting at their origin.
+Phobos allows to define, set and export poses of robots. Poses are sets of joint positions resulting in a certain posture of the system. Every robot defined in URDF has a *rest pose*, which is the posture resulting from all joints resting at their origin.
 
 In order to define a pose, follow these steps:
  1. Modify a robot's joints into the desired positions.

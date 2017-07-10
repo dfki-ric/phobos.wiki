@@ -13,7 +13,7 @@ While SRDF explicitly excludes pairs of links from colliding, Phobos allows to g
 
 ### Editing Collision Groups
 
-The **Set Collision Group** **TODO operator name still true, make note in code to update wiki** button allows to select multiple layers of objects with which an object can collide. Clicking the respective fields, the bits of the underlying  collision bitmask are flipped which gets exported to SMURF.
+The **Set Collision Group** button allows to select multiple layers of objects with which an object can collide. Clicking the respective fields, the bits of the underlying  collision bitmask are flipped which gets exported to SMURF.
 
 ![edit collision groups](img/collisions/edit_collision_groups.png)
 
