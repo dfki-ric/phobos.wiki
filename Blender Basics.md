@@ -40,7 +40,7 @@ In objects which are children of other objects, i.e. which have a parent, the th
 
 ### matrix_local
 
-The local matrix defines the transformation from the parent world transform to the child world transform. Consequently, if the local matrix of a child is applied to its basis, it would reside at its parent's origin **TODO apply = remove transformation?**. Likewise, if you move an object in relation to its parent, this matrix will get updated.
+The local matrix defines the transformation from the parent world transform to the child world transform. Consequently, if the local matrix of a child is applied to its basis, it would reside at its parent's origin. Likewise, if you move an object in relation to its parent, this matrix will get updated.
 
 ### matrix_world
 
@@ -60,4 +60,4 @@ The parent inverse matrix is set at the time of parenting and *never changes aft
 
 ### Utility function
 
-While Blender does not readily display all these matrices, Phobos has a function for doing so: `utils.blender.printMatrices` **TODO check if still existing and make a note in code to update wiki**, which you can run from Blender's terminal or in a script.
+While Blender does not readily display all these matrices, Phobos has a function for doing so: `phobos.testing.printMatrices`, which you can run from Blender's terminal or in a script.

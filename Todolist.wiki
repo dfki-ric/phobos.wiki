@@ -1,89 +1,112 @@
 = Files =
-* [.] check filelist
- * [o] Baking.md
+* [o] check filelist
+  * [o] Baking.md
     * [X] Corrected file
     * [ ] Write text (currently incomplete)
- * [o] Blender Basics.md
+  * [X] Blender Basics.md
     * [X] Corrected file
-    * [ ] Open TODOs
+    * [X] Open TODOs
     * [X] Check links
- * [o] Collisions.md
+  * [.] Collisions.md
     * [X] Corrected file
-    * [ ] Open TODOs
+    * [ ] Update image
+  * [X] Contributing.md
+    * [X] Corrected file
     * [X] Check links
- * [o] Contributing.md
+  * [.] Export.md
     * [X] Corrected file
+    * [ ] Check new links
+    * [ ] Usecase URDF import, Blender, export tested since version 0.5?
+  * [o] FAQ.md
+    * [X] Corrected file
+    * [X] Additional topics:
+      * [X] Report issues.
+      * [X] Question not listed? Ask us at...
+      * [X] How to install phobos?
+    * [X] Open TODOs
     * [ ] Check links
- * [.] Export.md
+  * [o] Formats.md
     * [X] Corrected file
     * [ ] Open TODOs
-    * [ ] Check links
- * [.] FAQ.md
-    * [X] Corrected file
-    * [ ] Additional topics:
-       * [ ] Report issues.
-       * [ ] Question not listed? Ask us at...
-       * [ ] How to install phobos?
-    * [ ] Open TODOs
-    * [ ] Check links
- * [o] Formats.md
+  * [o] Heightmap.md
     * [X] Corrected file
     * [ ] Open TODOs
- * [o] Heightmap.md
-    * [X] Corrected file
-    * [ ] Open TODOs
- * [.] Home.md
+  * [.] Home.md
     * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Move Introduction stuff to own file (About Phobos)
     * [ ] Check links
- * [.] Import and Export.md
+  * [.] Import and Export.md
     * [ ] Why is this on its own page? Move stuff.
     * [ ] Check links
- * [ ] Import.md
+  * [ ] Import.md
     * [X] Corrected file
     * [ ] Open TODOs
- * [.] Installation.md
+  * [.] Installation.md
     * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Check links
- * [.] Kinematic Skeleton.md
+    * [ ] Check headers of Troubleshooting
+  * [.] Kinematic Skeleton.md
     * [X] Corrected file
     * [ ] Update images with new robot
     * [ ] Open TODOs
     * [ ] Check links
- * [o] Lights.md
+  * [o] Lights.md
     * [X] Corrected file
     * [ ] Empty wiki file... More information needed.
- * [o] Mass-and-Inertia.md
+  * [o] Mass-and-Inertia.md
     * [X] Corrected file
     * [ ] Open TODOs
- * [X] Modeling Troubleshooting.md
+  * [X] Modeling Troubleshooting.md
     * [X] Empty... Delete it.
- * [.] Modeling Walkthrough.md
+  * [.] Modeling Walkthrough.md
     * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Check links
- * [.] Model Optimization.md
+  * [.] Model Optimization.md
     * [X] Corrected file
     * [ ] Open TODOs
- * [.] Model Validation.md
+  * [.] Model Validation.md
     * [X] Corrected file
     * [ ] Check links
- * [.] Motors.md
+  * [.] Motors.md
     * [X] Corrected file
     * [ ] Open TODOs
- * [ ] Operators.md
-    * [ ] Corrected file
+  * [.] Operators.md
+    * [X] Corrected file
     * [ ] Open TODOs
     * [ ] Check links
- * [ ] Phobos GUI.md
- * [ ] Poses.md
- * [ ] Robot Dictionary.md
- * [ ] Scenes.md
- * [ ] Scripting.md
- * [ ] Sensors.md
- * [ ] _Sidebar.md
- * [ ] SMURF Scenes.md
- * [ ] Structure of Robot Models.md
- * [ ] Visuals and Materials.md
+  * [o] Phobos GUI.md
+    * [X] Corrected file
+    * [ ] Check links
+  * [o] Poses.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+  * [o] Robot Dictionary.md
+    * [X] Corrected file
+    * [ ] Check YAML dictionary
+  * [.] Scenes.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+  * [.] Scripting.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+  * [o] Sensors.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+  * [.] _Sidebar.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+    * [ ] Check links
+  * [o] SMURF Scenes.md
+    * [X] Corrected file
+    * [ ] Open TODOs
+  * [.] Structure of Robot Models.md
+    * [X] Corrected file
+    * [ ] Check images
+    * [ ] Check links
+  * [ ] Visuals and Materials.md
+    * [ ] Empty file. Write something?
