@@ -6,7 +6,7 @@ The operator can either place a link at the 3D cursor or place multiple links at
 
 ![addlinks_selected_objects](img/tutorials/basicmodelling/addlinks_selected_objects.png)
 
-The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see **TODOL**[here](Structure%20of%20Robot%20Models#Links, joints, armatures and bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)` **TODO check name** option.
+The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see **TODOL**[here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)`.
 
 If we have arranged our visual objects in a tree already, we could additionally choose `parenting` to also parent the newly created bones to one another.
 
@@ -36,4 +36,4 @@ This will restrict the way the *pose bone* can be rotated in Blender to the same
 
 Finally, after all armatures are placed correct and all *edit bones* are correctly oriented to match the joint axes, we have completed the kinematic model of the robot.
 
-**TODO add link back to walkthrough**
+Back to [Modeling Walkthrough](Modeling%20Walkthrough#kinematic-skeleton). **TODOL**

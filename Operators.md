@@ -2,23 +2,20 @@
 
 ## Model editing
 ### Robot Model
-#### Update Robot Model
-This operator is deprecated and will be deleted soon. Please do not use it anymore.
-**TODO already deleted?**
 #### Name Robot
 assign a name to a robot. You have to select at least one object parented to the robots root link.
 #### Define kinematic chain
 define a kinematic chain containing all selected objects. The active object will be the end of the chain.
 #### Toggle Namespaces
-toggle the selected objects namespaces. If complete is checked the whole selected robot will be toggled. **TODO what does it mean to toggle the namespace?**
+toggle the selected objects namespaces. If complete is checked the whole selected robot will be toggled.
 
 ### Inspect Robot
 #### Measure distance
-measure the distance between **TODO between what and what?**
+measure the distance between two selected objects. The distance is provided in the console.
 #### X-Ray view
 enable or disable the X-Ray view for a specified set of objects. With X-Ray view you can investigate the inner structure of the robot without hiding objects.
-#### Check robot dictionary
-check a robot against a set of rules and saves all suspicious objects into a list. **TODO is this validating?**
+#### Validate
+check a robot against a set of rules and saves all suspicious objects into a list. See also the [Model Validation](Model%20Validation)**TODOL**.
 #### Select error containing objects
 select objects with errors (detected by the **TODOL**Check robot dictionary operator)
 
@@ -35,18 +32,12 @@ select all objects (including links, visuals, collisions, inertials, sensors and
 set a specific phobostype for all selected objects.
 #### Partial Rename
 perform a find and replace operation on object names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
-#### Set Objects to Layers
-sorts the selected **TODO selected true?** objects to their corresponding layer (determined by phobostype). See [Editing a model](https://github.com/rock-simulation/phobos/wiki/Editing%20a%20model#layers) for more information about layers in phobos.
+#### Sort Objects to Layers
+sorts the selected objects to their corresponding layer (determined by phobostype). See [Editing a model](Editing%20a%20model#layers)**TODOL** for more information about layers in Phobos.
 #### Edit Custom Property
 edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
 #### Share meshes
-shares the mesh of the active object with the selected objects. Be careful with this operator, as the overwritten meshes will be lost forever. You can specify a name for the shared mesh.
-
-**Context Requirements**
-* The active object must not have an already shared mesh
-* The active object has to be a visual or collision object
-* The number of selected visual/collision objects has to be >= 2
-**TODO is this true and needed?**
+shares the mesh of the active object with the selected objects. Be careful with this operator, as the overwritten meshes will be lost forever. You can specify a name for the shared mesh. Make sure, that the visual/collision objects does not have an shared mesh already.
 
 #### Copy Custom Property
 takes the active objects properties and copies it to all other selected objects. You can choose to purge all other custom properties.

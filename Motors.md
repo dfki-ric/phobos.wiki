@@ -3,3 +3,4 @@ In Phobos, motors do not have a separate visual representation but are represent
 Every motor in Phobos needs to specify a name, a type, and maximum values for effort and velocity (*maxEffort* / *maxSpeed*). The motor types currently supported by Phobos are *PID* and *DC*, with the former additionally specifying *p*, *i*, and *d* values.
 
 **TODO how to use the operator**
+**TODO add image**

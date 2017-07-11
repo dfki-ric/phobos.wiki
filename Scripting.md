@@ -20,4 +20,4 @@ Blender has a great Python scripting API that Phobos is based on. However, you n
 
 *Blender's python terminal is quite powerful, providing an awesome autocomplete function, so you can easily access all properties of the objects that make up your robot.*
 
-We are using short scripts made for the occasion all the time when editing our models and it can especially speed up repetitive tasks. If you're using a script again and again on your robots, you may even want to build an operator for it and contribute it to Phobos. **TODO link to contribution**
+We are using short scripts made for the occasion all the time when editing our models and it can especially speed up repetitive tasks. If you're using a script again and again on your robots, you may even want to build an operator for it and [contribute](Contribution) **TODOL** it to Phobos.
