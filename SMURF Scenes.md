@@ -1,5 +1,3 @@
-**TODO overlap with Scenes.md. Which is needed?**
-
 SMURF scenes (*.smurfs*) are one step up on the hierarchical letter compared to SMURF files (*.smurf*) themselves. They allow you to arrange multiple SMURFs in a scene, i.e. placing SMURFs and other *entities* in an absolute coordinate system and with defined constraints (effectively defining a joint to the world).
 Phobos allows you to arrange such scenes in Blender and then export them directly, including export of all individual SMURFs if required.
 
@@ -10,7 +8,6 @@ SMURF scenes are made from simulation *entities*. Entities are very vaguely defi
 The best way to create entities in MARS is via EntityFactories. It is possible to create a MARS plugin which creates a number of objects in simulation and combines them to create a new entity "off the record". However, if the same *type* of entity is consistently (re-)used, an EntityFactory should be created.
 The *EntityFactoryInterface* allows a plugin to register an entity type in the *EntityFactoryManager*, which allows the SMURF loader to pass the data for a specific entity to the respective factory class.
 
-**TODO missing graph**
 *Graph of how it works*
 
 ## SMURF scenes

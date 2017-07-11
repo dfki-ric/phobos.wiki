@@ -1,5 +1,4 @@
 ## Sensor Types
-**TODO description of each sensor type?**
 
 ### RaySensor
 - **Selection requirements:**

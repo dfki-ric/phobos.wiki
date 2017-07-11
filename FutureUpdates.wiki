@@ -5,3 +5,28 @@
   * [ ] remove SDF unsupported question
   * [ ] create models for Gazebo: update when SDF is working
   * [ ] Can I use Phobos to edit existing URDF files? (when workflow is updated)
+* [ ] Import.md
+  * [ ] Have MARS scenes left experimental stage? Update text at "MARS scenes"
+  * [ ] Export for MARS scenes not planned? Update text at "MARS scenees"
+* [ ] Github
+  * [ ] Update milestones
+  * [ ] Update code documentation? (see Home.md)
+* [ ] Installation.md
+  * [ ] Made stable zip file available? Update text at "Installation via Zipfile"
+* [ ] Lights.md
+  * [ ] there is no documentation on using lights yet. When will we need one?
+* [ ] Mass and Inertia.md
+  * [ ] Update Inertia calculation (option 2) when it is available
+* [ ] Operators.md
+  * [ ] Add/edit sensor: write text and add it to wiki
+  * [ ] Add controller: write text and add it to wiki
+* [ ] Poses.md
+  * [ ] Poses can't be saved right now... Get it back or delete the page.
+* [ ] Scenes.md
+  * [ ] Update scene editing section as soon as there is more functionality
+* [ ] Sensors.md
+  * [ ] Provide a description of the different sensors, as soon as they are reintegrated
+* [ ] _Sidebar.md
+  * [ ] Make workflow clear and sort the sidebar appropriately
+* [ ] Materials and Visuals
+  * [ ] Missing explanation for the work with materials and visuals

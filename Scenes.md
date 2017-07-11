@@ -74,4 +74,4 @@ Anchoring a robot in place can be useful for debugging a model in simulation, as
 
 We are currently working on fully integrating SMURF scenes in the Phobos workflow. Phobos 0.7 currently allows to specify a custom property called *anchor* with a value *world* in the root link of a robot, resulting in anchoring a robot to the world. Placement of entities in a scene is also supported as long as each entity is a valid SMURF model.
 
-We want to greatly improve this functionality in the near future. **TODO we need a future wiki todo file**
+We want to greatly improve this functionality in the near future.

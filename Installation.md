@@ -11,7 +11,7 @@ Installing Blender on windows is as simple as downloading the installer from [Bl
 ## Phobos installation
 
 ### YAML
-Phobos uses the YAML language for some of its output formats. As Blender uses Python 3, this means that if you want it to use the most current package version, you need to install [python3](https://www.python.org) and the python module [yaml](http://www.yaml.org) on your machine. Most of the major distributions offer packages for yaml (on Ubuntu: `python3-yaml`). You can also use [pip](https://pypi.python.org/pypi/pip) to install `yaml`. However, we distribute the yaml package with Phobos (under its own license) **TODO still true?**.
+Phobos uses the YAML language for some of its output formats. As Blender uses Python 3, this means that if you want it to use the most current package version, you need to install [python3](https://www.python.org) and the python module [yaml](http://www.yaml.org) on your machine. Most of the major distributions offer packages for yaml (on Ubuntu: `python3-yaml`). You can also use [pip](https://pypi.python.org/pypi/pip) to install `yaml`. However, we distribute the yaml package with Phobos (under its own license).
 
 ### Getting Phobos
 
@@ -27,7 +27,7 @@ Phobos provides an install script to add Phobos to Blender, which is especially 
 Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting this file.
 
 ### Installation via zip file (any platform)
-Blender allows to directly install add-ons from zip files, however the zip file you can download from GitHub has all its contents in a subfolder called 'phobos' while Blender expects no such subfolder. You can therefore download the zip, extract it and zip everything within the extracted 'phobos' folder and use this new file for installation. We may provide a zip file with a stable version for download in the future. **TODO make this come true**
+Blender allows to directly install add-ons from zip files, however the zip file you can download from GitHub has all its contents in a subfolder called 'phobos' while Blender expects no such subfolder. You can therefore download the zip, extract it and zip everything within the extracted 'phobos' folder and use this new file for installation. We may provide a zip file with a stable version for download in the future.
 
 To install the add-on in Blender, open *File->User Preferences->Addons* and hit *Install from zip file*.
 
@@ -44,9 +44,3 @@ If everything worked fine you can now find the Phobos toolbar as a tab in the le
 ![Phobos toolbar](img/installation/toolbar.png)
 
 *The Phobos tab in the toolbar of Blender*
-
-**TODO this should be placed in Troubleshooting section and linked here**
-### Troubleshooting
-
-#### If you started the install script before yaml was installed...
-Go to `~/.config/blender/BLENDERVERSION/scripts/addons/phobos/` and delete the file `yamlpath.conf`. Then you can re-run the install script and everything should work.

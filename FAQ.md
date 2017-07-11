@@ -12,6 +12,15 @@ We once created one only to find that it was outdated a month later since we wer
 ### Why Phobos?
 Phobos is mainly developed as a tool accompanying the [MARS simulation](https://github.com/rock-simulation/mars) software. While 'MARS' itself is an acronym, Phobos was named after one of the moons of planet Mars, shamelessly exploiting the ambiguity of the name.
 
+## Installation
+### I can't start Phobos because there is a bug. What did I do wrong?
+To run the current stable Phobos version it is important, that you check out the master branch of Phobos. The develop branch is regularly updated as we continue to integrate new features and fix bugs. If there are major fixes, we will update the master branch to have a stable version of Phobos running at every time.
+
+Therefore, please check, whether you have checked out the right git branch. If the bug still shows up, consider reporting an [issue](#i-have-found-a-bug-or-an-issue-what-can-i-do)**TODOL**.
+
+### What can I do when I started the install script before yaml was installed?
+Go to `~/.config/blender/BLENDERVERSION/scripts/addons/phobos/` and delete the file `yamlpath.conf`. Then you can re-run the install script and everything should work.
+
 ## Model Formats
 
 ### Why can't I import SMURF?
