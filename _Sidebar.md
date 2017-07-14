@@ -33,14 +33,10 @@
 - [List of Operators](Operators)
 
 ## Import and Export
-- [Overview: Import and Export](Import%20and%20Export)
+- [Importing](Import)
 - [Importing from CAD](Import#CAD)
-- [Importing URDF](Import#URDF)
 - [Importing MARS Scenes](Import#MARS%20Scenes)
-- [Exporting URDF](Export#URDF)
-- [Exporting SRDF](Export#SRDF)
-- [Exporting SMURF](Export#SMURF)
-- [Exporting SMURF Scenes](Export#SMURFs)
+- [Export](Export)
 
 ## Scripting
 - [Overview: Scripting in Blender/Phobos](Scripting)
