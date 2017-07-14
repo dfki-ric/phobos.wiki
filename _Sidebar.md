@@ -1,33 +1,20 @@
-#![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
+![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
 
 **TODOL all**
 - [Home](Home)
 
 ## Getting Started
 - [Installation](Installation)
-- [FAQ](FAQ)
-
-## Concepts & Reference
-- [Structure of Robot Models in Phobos](Structure%20of%20Robot%20Models)
-- [Internal Robot Representation](Robot%20Dictionary)
-- [Formats](Formats)
-- [Blender Basics](Blender%20Basics)
-- [Phobos GUI](Phobos%20GUI)
-- [List of Operators](Operators)
-
-## Modeling
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
-- [Troubleshooting](Modeling%20Troubleshooting)
+- [FAQ](FAQ)
 
 ### Editing Robot Models
 - [Kinematic Skeleton](Kinematic%20Skeleton)
-- [Visuals and Materials](Visuals%20and%20Materials)
 - [Collisions](Collisions)
 - [Mass and Inertia](Mass%20and%20Inertia)
 - [Motors](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
-- [Groups and Chains](Groups%20and%20Chains)
 - [Model Optimization](Model%20Optimization)
 - [Model Validation](Model%20Validation)
 
@@ -36,6 +23,14 @@
 - [Robot Poses](Poses)
 - [Robot Baking](Baking)
 - [Heightmaps](Heightmap)
+
+## Concepts & Reference
+- [Structure of Robot Models in Phobos](Structure%20of%20Robot%20Models)
+- [Internal Robot Representation](Robot%20Dictionary)
+- [Formats](Formats)
+- [Blender Basics](Blender%20Basics)
+- [Phobos GUI](Phobos%20GUI)
+- [List of Operators](Operators)
 
 ## Import and Export
 - [Overview: Import and Export](Import%20and%20Export)
