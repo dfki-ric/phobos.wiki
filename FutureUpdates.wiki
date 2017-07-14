@@ -30,3 +30,5 @@
   * [ ] Make workflow clear and sort the sidebar appropriately
 * [ ] Materials and Visuals
   * [ ] Missing explanation for the work with materials and visuals
+* [ ] Export
+  * [ ] add detailed description for the different file types

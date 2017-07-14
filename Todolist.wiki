@@ -1,7 +1,7 @@
 = Files =
 * [o] check filelist
   * [o] Baking.md
-    * [ ] Corrected file
+    * [X] Corrected file
     * [ ] Write text (currently incomplete)
   * [X] Blender Basics.md
     * [X] Corrected file
