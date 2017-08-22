@@ -20,3 +20,5 @@ The **Set Collision Group** button allows to select multiple layers of objects w
 Phobos uses Blender's existing functionality to define collision groups for physics simulation. Thus, its operator simply displays the collision 'layers' that can be found in the *physics* tab of the Properties GUI area:
 
 ![edit collision groups](img/collisions/physics_collision_groups.png)
+
+**TODO make this a warning** Although 20 collision layers are supported by Blender, the MARS simulation environment only supports 16. Thus, only the first 16 Blender layers serve this purpose, while any objects using one of the last 4 layers consequently do not use collision bitmasks. When checking the model for errors this will be presented as a reminder if necessary.
