@@ -57,3 +57,8 @@ The parent inverse matrix is set at the time of parenting and *never changes aft
 ### Utility function
 
 While Blender does not readily display all these matrices, Phobos has a function for doing so: `utils.blender.printMatrices`, which you can run from Blender's terminal or in a script.
+
+
+## Blender's handling of object centers
+
+Blender sports two options to automatically center the origin of a mesh to its shape, *Origin to Geometry* and *Origin to Center of Mass*. One has to be careful to use both options to determine the actual center of mass of a robot part. *Origin to Geometry* calculates the average of all vertices of a mesh, meaning that a mesh that is dense on one side and sparse on the other would have a bias of the calculated center not based in physics. Thus is only works well for objects with a uniform vertex distribution or simple, regular shapes such as boxes or spheres. *Origin to Center of Mass* assumes the mesh to be a hollow shell and calculates the center of mass as the weighted (by face area) average of all face center points, which is physically accurate for hollow shells, however a solid object of the same shape as a hollow shell does not necessarily have the same center of mass.
