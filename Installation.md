@@ -11,27 +11,44 @@ Please notice that you have to have *glibc* installed on your system to run Blen
 Installing Blender on windows is as simple as downloading the installer from [Blender's website](http://www.blender.org) and run it. Alternatively, you can download a zip file.
 
 ## Phobos installation
+In order to install Phobos successfully on your system, please follow these instructions word by word.
+
+### Python 3
+As Blender uses Python 3, this means that if you want it to use the most current package version, you need to install [python3](https://www.python.org/). The installation is pretty straightforward. A guide for different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
 
 ### YAML
-Phobos uses the YAML language for some of its output formats. As Blender uses Python 3, this means that if you want it to use the most current package version, you need to install [python3](https://www.python.org) and the python module [yaml](http://www.yaml.org) on your machine. Most of the major distributions offer packages for yaml (on Ubuntu: `python3-yaml`). You can also use [pip](https://pypi.python.org/pypi/pip) to install `yaml`. However, we distribute the yaml package with Phobos (under its own license).
+Phobos uses the [YAML](http://www.yaml.org) language for some of its output formats and therefore needs the python module `yaml`.
+The easiest way to install is using [pip](https://pypi.python.org/pypi/pip).
+
+#### Linux
+Run these commands from the commandline to install both `pip` and `yaml`.
+```
+    sudo apt-get install python-pip
+    sudo pip3 install PyYaml
+```
+
+#### Windows
+For Windows `pip` installation follow the instructions [here](https://pip.pypa.io/en/stable/installing/).
+Afterwards, use this command in the commandline to install `yaml`:
+```
+   pip3 install PyYaml
+```
 
 ### Getting Phobos
 
 To get Phobos, you can clone its [git repository](https://github.com/rock-simulation/phobos) by running:
 
-    `git clone https://github.com/rock-simulation/phobos.git`
+`git clone https://github.com/rock-simulation/phobos.git`
 
 Alternatively, you can download the sources as a zip file from GitHub.
 
-### Installation via installscript (Linux & Mac)
-Phobos provides an install script to add Phobos to Blender, which is especially handy for developers who need to update the add-on for testing changes. Simply run the shell script *install_phobos.sh* in Phobos's folder and follow the instructions.
+After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `install_phobos.py` in the top level directory. Do so by using these commands from a commandline:
+```
+   python3 install_phobos.py
+```
+The installation file will automatically check the required `yaml` installation and configure the Phobos installation.
 
 Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting said file.
-
-### Installation via zip file (any platform)
-Blender allows to directly install add-ons from zip files, however the zip file you can download from GitHub has all its contents in a subfolder called 'phobos' while Blender expects no such subfolder. You can therefore download the zip, extract it and zip everything within the extracted 'phobos' folder and use this new file for installation. We may provide a zip file with a stable version for download in the future.
-
-To install the add-on in Blender, open *File->User Preferences->Addons* and hit *Install from zip file*.
 
 ### Activating Phobos in Blender
 
@@ -45,7 +62,7 @@ If everything worked fine you can now find the Phobos toolbar as a tab in the le
 
 ![Phobos toolbar](img/installation/toolbar.png)
 
-###Troubleshooting
+### Troubleshooting
 
-####If you started the install script before yaml was installed...
+#### If you started the install script before yaml was installed...
 Go to `~/.config/blender/BLENDERVERSION/scripts/addons/phobos/` and delete the file `yamlpath.conf`. Then you can re-run the install script and everything should work.
