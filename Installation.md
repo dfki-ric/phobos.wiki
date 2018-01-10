@@ -46,6 +46,7 @@ After downloading (and eventually uncompressing the archive file) to a local fol
 ```
    python3 install_phobos.py
 ```
+Under Windows you need to replace `python3` with `python`.
 The installation file will automatically check the required `yaml` installation and configure the Phobos installation.
 
 Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting said file.
