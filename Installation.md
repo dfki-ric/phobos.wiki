@@ -70,16 +70,21 @@ If everything worked fine you can now find the Phobos toolbar as a tab in the le
 
 ![Phobos toolbar](img/installation/toolbar.png)
 
-### Updating
+### Updating <a name="Updating"></a>
 To update your current installation you just need to pull changes for the release you are working on and run the installation script again:
 ```
 git pull
 python3 install_phobos.py
 ```
-However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. In that case, you should move to a newer release (replace `NEWERVERSION` with the newest release number):
+However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. Consider [switching to a different release](#SwitchingRelease) then.
+
+### Switching to a different release <a name="SwitchingRelease">
+To switch to a new release, you need to first update your local copy of Phobos and then checkout the respective release branch (`NEWERVERSION`, eg. `0.7` or `1.1`):
 ```
+git fetch
 git checkout release-NEWERVERSION
 ```
+After you switched to the different release follow the instructions in [updating](#Updating).
 
 ### Troubleshooting
 
