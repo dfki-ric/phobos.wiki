@@ -78,7 +78,7 @@ python3 install_phobos.py
 ```
 However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. Consider [switching to a different release](#SwitchingRelease) then.
 
-### Switching to a different release <a name="SwitchingRelease">
+### Switching to a different release <a name="SwitchingRelease"></a>
 To switch to a new release, you need to first update your local copy of Phobos and then checkout the respective release branch (`NEWERVERSION`, eg. `0.7` or `1.1`):
 ```
 git fetch
