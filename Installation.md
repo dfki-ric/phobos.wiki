@@ -37,10 +37,17 @@ Afterwards, use this command in the commandline to install `yaml`:
 ### Getting Phobos
 
 To get Phobos, you can clone its [git repository](https://github.com/rock-simulation/phobos) by running:
+```
+git clone https://github.com/rock-simulation/phobos.git
 
-`git clone https://github.com/rock-simulation/phobos.git`
+```
+Then checkout the release version you want to use (in this example version 0.7.*):
+```
+git checkout release-0.7
+```
+In case you want to switch to a different release version use the same syntax to switch to the respective release branch.
+Alternatively, you can download the individual release version as a zip file from GitHub.
 
-Alternatively, you can download the sources as a zip file from GitHub.
 
 After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `install_phobos.py` in the top level directory. Do so by using these commands from a commandline:
 ```
@@ -62,6 +69,17 @@ To activate Phobos in Blender, go to *Files->User Preferences->Addons* and searc
 If everything worked fine you can now find the Phobos toolbar as a tab in the left toolbar panel if you're running Blender >= 2.71, otherwise the Blender GUI elements will be added to the toolbar itself. If you don't see the panel, hit **T**.
 
 ![Phobos toolbar](img/installation/toolbar.png)
+
+### Updating
+To update your current installation you just need to pull changes for the release you are working on and run the installation script again:
+```
+git pull
+python3 install_phobos.py
+```
+However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. In that case, you should move to a newer release (replace `NEWERVERSION` with the newest release number):
+```
+git checkout release-NEWERVERSION
+```
 
 ### Troubleshooting
 
