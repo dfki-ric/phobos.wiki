@@ -18,6 +18,9 @@
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
 - [Troubleshooting](Modeling%20Troubleshooting)
 
+## Materials
+- [Phobos Shader](Shader)
+
 ### Editing Robot Models
 - [Kinematic Skeleton](Kinematic%20Skeleton)
 - [Visuals and Materials](Visuals%20and%20Materials)
