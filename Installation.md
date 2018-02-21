@@ -49,11 +49,11 @@ In case you want to switch to a different release version use the same syntax to
 Alternatively, you can download the individual release version as a zip file from GitHub.
 
 
-After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `install_phobos.py` in the top level directory. Do so by using these commands from a commandline:
+After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `setup.py` in the top level directory. Do so by using these commands from a commandline:
 ```
-   python3 install_phobos.py
+   python3 setup.py
 ```
-Under Windows you need to make sure that you run Python version 3. `py -3 install_phobos.py` should work. Otherwise, check this [ressource](https://docs.python.org/3.3/using/windows.html#getting-started).
+Under Windows you need to make sure that you run Python version 3. `py -3 setup.py` should work. Otherwise, check this [ressource](https://docs.python.org/3.3/using/windows.html#getting-started).
 The installation file will automatically check the required `yaml` installation and configure the Phobos installation.
 
 Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting said file.
@@ -74,7 +74,7 @@ If everything worked fine you can now find the Phobos toolbar as a tab in the le
 To update your current installation you just need to pull changes for the release you are working on and run the installation script again:
 ```
 git pull
-python3 install_phobos.py
+python3 setup.py
 ```
 However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. Consider [switching to a different release](#SwitchingRelease) then.
 
