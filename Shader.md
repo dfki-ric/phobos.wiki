@@ -12,6 +12,11 @@ Phobos shader graphs can be created just like any Cycles material. Open the node
 
 It is important to note that some nodes, like the uniform or varying node offer to change the data type for a subset of its sockets. If you do so all connections from that sockets are deleted and you have to reconnect the sockets manually. The same is true for the Custom Node whenever you switch the function type.
 
+# Validate and fix shader graph
+In the node editors T-Bar you will find a new Panel labeled Phobos Tools containing two operators to validate and fix the currently active graph. The validation checks for mismatching data types between connected sockets and lists the found errors as warnings in the log.
+
+The other operator tries to fix any found mismatches by trying to put a custom node in between the mismatching sockets to convert the given data type to the needed one. That is only possible if phobos is provided with a custom node with the function fromDataType_to_toDataType. If we have a mismatch from vec2 to vec3 for example the fixing only works when there is a function called vec2_to_vec3 that gets a vec2 to and writes to a vec3.
+
 # Export shader graph
 To export shaders from phobos they have to be attached to a exported material in your blender file. For that the *Export Shaders* option of the material has to be activated and the shader graph objects have to be assigned to the *Vertex Shader* or *Fragment Shader* custom property. Please note that due to a bug in the current release of blender 2.79 this fields get erased every time you load the blender file. If this bug is not fixed in the near future that mechanism might be revised and reverted to the old name string method for shader identification.
 
