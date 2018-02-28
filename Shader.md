@@ -49,7 +49,7 @@ uniforms:
 This definition contains more information than phobos would need to create the Custom Node since it will be the same file that MARS will parse to create the GLSL shader code. Most important for phobos are the following fields:
 
 + name: The name of the function
-+ type: Has to be *BOTH*. This should provide a distinction between functions for vertex and fragment shaders that is not implemented yet. BOTH makes the function available in vertex and fragment shaders.
++ type: Has to be one of *BOTH*, *VERTEX* or *FRAGMENT*. This provides a distinction between functions for vertex and fragment shaders. BOTH makes the function available in vertex and fragment shaders, VERTEX only in vertex shaders and FRAGMENT only in fragment shaders.
 + params: Here you define the input and output sockets for the function. The index is important for mars to determine which parameter is at which position in the function call when exporting to GLSL.
 
 The other fields are information for MARS on which varyings and uniforms that particular function needs to work correctly. The source field is optional and defines the name of the functions source file. If none is provided MARS will assume the name plus the *.c* suffix as file name.
