@@ -114,13 +114,13 @@ Selecting this option will sort the files generated during export into according
 ##### export meshes
 If this check box is selected, the selected model's mesh objects will be exported into a separate *meshes* subdirectory. The files' format is set accordingly to which option was selected (see below). The selected format is displayed below the option check boxes.
 ##### use .bobj format
-Selecting this check box causes the model's mesh objects to be exported in .bobj format, if the *export meshes* option was selected as well.
+Selecting this check box causes the model's mesh objects to be exported in .bobj format, if the *Export Meshes* option was selected as well.
 ##### use .obj format
-Selecting this check box causes the model's mesh objects to be exported in .obj format, if the *export meshes* option was selected as well.
+Selecting this check box causes the model's mesh objects to be exported in .obj format, if the *Export Meshes* option was selected as well.
 ##### use .stl format
-Selecting this check box causes the model's mesh objects to be exported in .stl format, if the *export meshes* option was selected as well.
+Selecting this check box causes the model's mesh objects to be exported in .stl format, if the *Export Meshes* option was selected as well.
 ##### use .dae format
-Selecting this check box causes the model's mesh objects to be exported in .dae format, if the *export meshes* option was selected as well.
+Selecting this check box causes the model's mesh objects to be exported in .dae format, if the *Export Meshes* option was selected as well.
 #### Robot data export
 #### Export Robot Model
 Exports the selected robot to the specified path using the export setting selections. Only those parts of the robot that are currently selected will be exported.

@@ -1,10 +1,10 @@
 # Model Validation
 
 The internal dictionary Phobos creates to process a Blender model can become quite large, just as the models themselves
-can become quite complicated. To avoid errors and simplify building models, we have introduced a way to check models for validy
+can become quite complicated. To avoid errors and simplify building models, we have introduced a way to check models for validity
 before exporting them to URDF or SMURF. Since SMURF as an output format is very generic and we wanted to maintain this flexibility
 in Blender, it is possible for the user to extend the functionality we have implemented, which is why we introduced a flexible
-way to define what exactly makes a model valid using YAML files read by Phobos. Whe following defines the default document as of
+way to define what exactly makes a model valid using YAML files read by Phobos. The following defines the default document as of
 Phobos 0.6:
 
 ```yml
@@ -130,7 +130,7 @@ DictConstraints:
 ```
 
 The document's overall structure is that of a YAML dictionary, just as the internal model used by Phobos is a Python dictionary. The root element has
-to be ModelConstraints to tell Phobos this is part of the modelConstraints when parsing the yml files. The given key-value structure is the
+to be ModelConstraints to tell Phobos this is part of the model constraints when parsing the yml files. The given key-value structure is the
 same as the model dictionary in Phoboy, with a few exceptions:
 
 - $forElem: Whenever you are at a point in your structure where you have a collection of similar objects, you use this keyword to tell Phobos that
@@ -147,5 +147,5 @@ value of a specific node just use this tag with the nodes name as NAME. The subn
 The node you want to depend on has to be in the same level as the tag.
 
 
-- leafs: If you reach a leaf in your structure (so a single variable), two tags are used: *required* and *default*, defining whether a variable is
+- leaves: If you reach a leaf in your structure (so a single variable), two tags are used: *required* and *default*, defining whether a variable is
 optional or has to be in the dictionary and which value will be used as a default respectively.
