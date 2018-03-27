@@ -32,7 +32,18 @@ Installing Blender on Windows is as simple as downloading the installer from [Bl
 Simply download the zipped version of Blender from [Blender's website](http://www.blender.org) and run the unzipped executable.
 
 ### Python
-Blender ships with its own Python 3 environment and different versions of Blender use different versions of Python. However, it does not include a number of libraries Phobos requires, which is why Phobos extends Blender's Python path with the system dist-packages. For compatibility, as Blender 2.79 ships with either Python 3.5 or 3.6, you will need to have one of them installed on your system. Note that you can install the required version alongside your existing one (make sure your *python* or *python3* command still points to the version you might need in other contexts). A guide for installing Python on different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
+Blender ships with its own Python 3 environment and different versions of Blender use different versions of Python. However, it does not include a number of libraries Phobos requires, which is why Phobos extends Blender's Python path with the system dist-packages. For compatibility, as Blender 2.79 ships with either Python 3.5 or 3.6, you will need to have one of them installed on your system.
+
+To find out which version of Python is running in Blender, switch to the scripting environment:
+
+![switch_to_scripting](img/blender/switch_to_scripting.png)
+
+and check the Python version in the console:
+
+![switch_to_scripting](img/blender/python_version.png)
+
+Note that you can install the required version alongside your existing one (make sure your *python* or *python3* command afterwards still points to the version you might need in other contexts).
+A guide for installing Python on different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
 
 ### PyYAML
 Phobos uses the [YAML](http://www.yaml.org) language for some of its output formats and therefore needs the python module `yaml`,
@@ -51,9 +62,8 @@ Run these commands from the commandline to install both `pip` and `yaml`.
 #### Windows
 For Windows `pip` installation follow the instructions [here](https://pip.pypa.io/en/stable/installing/).
 Afterwards, use this command in the commandline to install `yaml`:
-```
-   pip3 install PyYaml
-```
+
+    $ pip3 install PyYaml
 
 #### Mac
 TODO
@@ -108,8 +118,3 @@ git fetch
 git checkout release-NEWERVERSION
 ```
 After you switched to the different release follow the instructions in [updating](#Updating).
-
-### Troubleshooting
-
-#### If you started the install script before yaml was installed...
-Go to `~/.config/blender/BLENDERVERSION/scripts/addons/phobos/` and delete the file `yamlpath.conf`. Then you can re-run the install script and everything should work.
