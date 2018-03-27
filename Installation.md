@@ -1,29 +1,52 @@
-## Blender installation
+## Versions and Branching
 
-### Linux
-On Linux, Blender can be installed via package manager. In Ubuntu, `sudo apt-get install Blender` does the trick. However, you may want to check the default version of Blender for your linux version, as these can sometimes be quite outdated. Phobos has been developed for Blender versions >= 2.69 and works best with >= 2.71. As some functionality might not work properly on earlier versions, it might be necessary that you get the latest Blender version yourself, either as a tarball from [Blender's website](http://www.blender.org) or from a custom package repository with the latest Blender build if available.
+Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use.
+Instead, choose the latest `release` version, which we continue to support with bug fixes after its release.
 
-Please notice that you have to have *glibc* installed on your system to run Blender properly.
+## Dependencies
 
-### Windows & Mac
-Installing Blender on windows is as simple as downloading the installer from [Blender's website](http://www.blender.org) and run it. Alternatively, you can download a zip file.
+### Blender
 
-## Phobos installation
-In order to install Phobos successfully on your system, please follow these instructions word by word.
+As of release 0.8 of Phobos, we only support Blender 2.79(a). This means it will not function properly any more for older Blender versions and might not function with later versions; Blender 2.8 is expected to include major changes that will not be compatible with Phobos.
 
-### Python 3
-As Blender uses Python 3, this means that if you want it to use the most current package version, you need to install [python3](https://www.python.org/). The installation is pretty straightforward. A guide for different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
+#### (Ubuntu) Linux
+On Linux, Blender can be installed via apt-get:
 
-### YAML
-Phobos uses the [YAML](http://www.yaml.org) language for some of its output formats and therefore needs the python module `yaml`.
+    $ sudo apt-get install blender
+
+However, this only works if your Linux distribution provides the correct version of Blender that is required for Phobos. If your system's default is outdated, you can add a custom ppa by Thomas Schiex:
+
+    $ sudo add-apt-repository ppa:thomas-schiex/blender
+    $ sudo apt-get update
+
+If Phobos has not yet been adapted to the latest version of Blender, your best option is to install it locally. This is also a viable solution if you wish to avoid custom repositories, keep a system installation with a different version or install several versions of Blender in parallel. To do so, simply download and unzip a tarball from [Blender's website](http://www.blender.org).
+
+Please note that *glibc* needs to be installed on your system to run Blender properly.
+
+#### Windows
+
+Installing Blender on Windows is as simple as downloading the installer from [Blender's website](http://www.blender.org) and run it. Alternatively and similarly to Linux, you can download a zipped binary and directly run the unzipped executable.
+
+#### Mac
+
+Simply download the zipped version of Blender from [Blender's website](http://www.blender.org) and run the unzipped executable.
+
+### Python
+Blender ships with its own Python 3 environment and different versions of Blender use different versions of Python. However, it does not include a number of libraries Phobos requires, which is why Phobos extends Blender's Python path with the system dist-packages. For compatibility, as Blender 2.79 ships with either Python 3.5 or 3.6, you will need to have one of them installed on your system. Note that you can install the required version alongside your existing one (make sure your *python* or *python3* command still points to the version you might need in other contexts). A guide for installing Python on different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
+
+### PyYAML
+Phobos uses the [YAML](http://www.yaml.org) language for some of its output formats and therefore needs the python module `yaml`,
 The easiest way to install is using [pip](https://pypi.python.org/pypi/pip).
+With multiple Python versions installed on your system, you need to make sure to run the correct variant of pip, which might be referred to on your system as `pip3`, `pip-3.5` or some other expression, depending on your platform.
+
+The following works if the latest version of Python3 is compatible with the version shipped with Blender.
 
 #### Linux
 Run these commands from the commandline to install both `pip` and `yaml`.
-```
-    sudo apt-get install python-pip
-    sudo pip3 install PyYaml
-```
+
+    $ sudo apt-get install python-pip
+    $ sudo pip3 install PyYaml
+
 
 #### Windows
 For Windows `pip` installation follow the instructions [here](https://pip.pypa.io/en/stable/installing/).
@@ -32,34 +55,31 @@ Afterwards, use this command in the commandline to install `yaml`:
    pip3 install PyYaml
 ```
 
+#### Mac
+TODO
+
 ### Getting Phobos
 
-To get Phobos, you can clone its [git repository](https://github.com/rock-simulation/phobos) by running:
-```
-git clone https://github.com/rock-simulation/phobos.git
+To get Phobos, clone its [git repository on GitHub](https://github.com/rock-simulation/phobos):
 
-```
-Then checkout the release version you want to use (in this example version 0.7.*):
-```
-git checkout release-0.7
-```
-In case you want to switch to a different release version use the same syntax to switch to the respective release branch.
-Alternatively, you can download the individual release version as a zip file from GitHub.
+    $ git clone https://github.com/rock-simulation/phobos.git
 
+Then checkout the release version you want to use (in this example version 0.8):
 
-After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `setup.py` in the top level directory. Do so by using these commands from a commandline:
-```
-   python3 setup.py
-```
-Under Windows you need to make sure that you run Python version 3. `py -3 setup.py` should work. Otherwise, check this [ressource](https://docs.python.org/3.3/using/windows.html#getting-started).
+    $ git checkout release-0.7
+
+In case you want to switch to a different release version use the same syntax to switch to the respective release branch. Alternatively, you can download the individual release version as a zip file from GitHub.
+
+After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `setup.py` in the top level directory:
+
+    $ python3 setup.py
+
+or, depending on your system's Python configuration:
+
+    $ python3.5 setup.py
+
+On Windows you need to make sure that you run Python version 3. `py -3 setup.py` should work. Otherwise, check this [ressource](https://docs.python.org/3.3/using/windows.html#getting-started).
 The installation file will automatically check the required `yaml` installation and configure the Phobos installation.
-
-Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting this file.
-
-### Installation via zip file (any platform)
-Blender allows to directly install add-ons from zip files, however the zip file you can download from GitHub has all its contents in a subfolder called 'phobos' while Blender expects no such subfolder. You can therefore download the zip, extract it and zip everything within the extracted 'phobos' folder and use this new file for installation. We may provide a zip file with a stable version for download in the future.
-
-To install the add-on in Blender, open *File->User Preferences->Addons* and hit *Install from zip file*.
 
 ### Activating Phobos in Blender
 
