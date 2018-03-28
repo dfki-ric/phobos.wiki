@@ -7,9 +7,6 @@
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
 - [FAQ](FAQ)
 
-## Materials
-- [Phobos Shader](Shader)
-
 ### Editing Robot Models
 - [Kinematic Skeleton](Kinematic%20Skeleton)
 - [Collisions](Collisions)
