@@ -88,19 +88,19 @@ The concept of WYSIWYG using Blender's object hierarchy also extends to *visual*
 
 To differentiate between objects we define as *visual* and *collision*, Phobos adds a new property to Blender objects named *phobostype* ('link', 'visual', 'collision' ...) When working with Phobos, it's important that each object has a correctly defined *phobostype*.
 
-Visual and [collision](collisions.md)**TODOL** objects are much simpler than links and joints. They are mere 3D-objects containing meshes. Like they were meant to in Blender, you can assign colored and textured materials to visual objects. You can also assign materials to collision objects if you wish, which often makes it easier to identify which visuals they relate to.
+Visual and [collision](collisions.md) objects are much simpler than links and joints. They are mere 3D-objects containing meshes. Like they were meant to in Blender, you can assign colored and textured materials to visual objects. You can also assign materials to collision objects if you wish, which often makes it easier to identify which visuals they relate to.
 
 There still remain some important details, though. While you can create cubes and spheres etc. in Blender, Blender only keeps track of their geometrical shape upon creation and then forgets about it: all such objects are essentially meshes built from vertices. In order to write the correct geometry type to URDF when exporting your robot, we need to assign custom properties to the objects defining their type. This is specified in the custom property `geometry/type`, which holds strings naming the geometry types in URDF ('box', 'sphere'...).
 
 ## Inertial Data
 
-URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia) **TODOL** section.
+URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia)  section.
 
 ## Motors
 
 Motor specification always relates to an existing joint in Phobos and is thus stored together with that joint's data in a *link* object. Remember that each *link* object contains the information on its parent *joint*.
 
-![Joint and Motor Data](img/blender/joint_motor_data.png)**TODOL**
+![Joint and Motor Data](img/blender/joint_motor_data.png)
 
 *Joint and motor data is stored in link objects using bone constraints (right) and custom properties (middle) with 'joint/' and 'motor/' prefixes.*
 

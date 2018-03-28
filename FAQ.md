@@ -1,10 +1,10 @@
 ## General
 
 ### How do I install Phobos?
-Just follow the instructions in the [Wiki](Installation) **TODOL**.
+Just follow the instructions in the [Wiki](Installation) .
 
 ### Where do I get started?
-We recommend first reading up on **TODOL**[Blender](Blender%20Basics) and then follow our **TODOL**[walkthrough of the modelling process](Modelling%20Walkthrough) with Phobos. You can read up on topics in depth when you're confronted with them along the way.
+We recommend first reading up on [Blender](Blender%20Basics) and then follow our [walkthrough of the modelling process](Modelling%20Walkthrough) with Phobos. You can read up on topics in depth when you're confronted with them along the way.
 
 ### Reading tutorials is sometimes difficult to follow, don't you guys have video tutorials?
 We once created one only to find that it was outdated a month later since we were changing a lot of things both in the implementation and the user interface. We feel like Phobos 0.8 may be a good base to build video tutorials on, but this is still open to discussion. So unfortunately there won't be any videos for a while to come.
@@ -16,7 +16,7 @@ Phobos is mainly developed as a tool accompanying the [MARS simulation](https://
 ### I can't start Phobos because there is a bug. What did I do wrong?
 To run the current stable Phobos version it is important, that you check out the master branch of Phobos. The develop branch is regularly updated as we continue to integrate new features and fix bugs. If there are major fixes, we will update the master branch to have a stable version of Phobos running at every time.
 
-Therefore, please check, whether you have checked out the right git branch. If the bug still shows up, consider reporting an [issue](#i-have-found-a-bug-or-an-issue-what-can-i-do)**TODOL**.
+Therefore, please check, whether you have checked out the right git branch. If the bug still shows up, consider reporting an [issue](#i-have-found-a-bug-or-an-issue-what-can-i-do).
 
 ### What can I do when I started the install script before yaml was installed?
 Go to `~/.config/blender/BLENDERVERSION/scripts/addons/phobos/` and delete the file `yamlpath.conf`. Then you can re-run the install script and everything should work.

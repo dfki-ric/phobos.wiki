@@ -15,9 +15,9 @@ measure the distance between two selected objects. The distance is provided in t
 #### X-Ray view
 enable or disable the X-Ray view for a specified set of objects. With X-Ray view you can investigate the inner structure of the robot without hiding objects.
 #### Validate
-check a robot against a set of rules and saves all suspicious objects into a list. See also the [Model Validation](Model%20Validation)**TODOL**.
+check a robot against a set of rules and saves all suspicious objects into a list. See also the [Model Validation](Model%20Validation).
 #### Select error containing objects
-select objects with errors (detected by the **TODOL**Check robot dictionary operator)
+select objects with errors (detected by the Check robot dictionary operator)
 
 ### Selection(s)
 #### Select Root
@@ -33,7 +33,7 @@ set a specific phobostype for all selected objects.
 #### Partial Rename
 perform a find and replace operation on object names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
 #### Sort Objects to Layers
-sorts the selected objects to their corresponding layer (determined by phobostype). See [Editing a model](Editing%20a%20model#layers)**TODOL** for more information about layers in Phobos.
+sorts the selected objects to their corresponding layer (determined by phobostype). See [Editing a model](Editing%20a%20model#layers) for more information about layers in Phobos.
 #### Edit Custom Property
 edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
 #### Share meshes
