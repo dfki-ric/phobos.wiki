@@ -13,7 +13,6 @@ While *bones* allow to directly store relevant information such as joint constra
 
 A complete robot model is thus composed of several layers of information, containing numerous kinds of objects, like so:
 
-**TODO Check image**
 ![Decomposition of the different elements from which Phobos models are composed in Blender.](img/phobos_elements.png)
 
 *Decomposition of the different elements from which Phobos models are composed in Blender. These elements can be arranged in Blender on different layers, thus avoiding confusion or obstruction of view when editing very complex models.*
@@ -72,17 +71,14 @@ The **Define Joint Constraint(s)** operator allows to choose the type of joint a
 The concept of WYSIWYG using Blender's object hierarchy also extends to *visual* and *collision* objects, which in URDF define how a model looks like in a visualization and how it behaves colliding with other objects or itself. These objects are defined as children of *links* in URDF and thus in Phobos, they are Blender objects parented to *links*. Each link can contain multiple visual and/or collision objects, as illustrated in the following figures.
 
 ![Simple bone with two visuals](img/bone_2heads.png)
-**TODO Check image**
 
 *An armature with one bone representing a link and two attached visual objects (we used Blender's mascot Suzanne here). The dashed lines indicate parent-child relationships.*
 
 ![Simple bone with two visuals](img/bone_2heads_collisions.png)
-**TODO Check image**
 
 *The same link as above, this time with the attached collision objects.*
 
 ![Simple bone with two visuals](img/bone_2heads_mixed.png)
-**TODO Check image**
 
 *Overlaying both object types illustrates how Blender simplifies approximating the actual robot with a reasonably detailed collision model.*
 

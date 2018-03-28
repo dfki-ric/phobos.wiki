@@ -54,7 +54,7 @@ edit the active objects custom properties in the blender text editor. You can ch
 ******
 ### Kinematics
 #### Create Link(s)
-creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links. **TODO better detail**
+creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
 #### Define Joint Constraints
 takes all selected links and applies the defined joint constraints to them. All URDF joint types are supported.
 #### Create Inertial Object(s)

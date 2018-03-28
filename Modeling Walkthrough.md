@@ -34,7 +34,6 @@ One of the nice features of virtually all CAD software is that you can export a 
 
 For the purposes of this tutorial, we're going to use the example robot distributed with Phobos:
 
-**TODO update image**
 ![testwalker_import](img/tutorials/basicmodelling/testwalker_start.png)
 
 Once we have our visuals, we have to let Phobos know that they are *visual* objects by assigning the proper *phobostype*. Select all visual objects and run *Set phobostype*  from the Phobos toolbar, choosing *visual* as the type to be assigned.
@@ -56,12 +55,10 @@ This topic is covered on its own page: [Kinematic Skeleton](Kinematic%20Skeleton
 
 However, we also want to have objects representing collision in our model. This is done with Phobos' `Create Collision Object(s)` operator. We start by selecting the *visual* of our robot's head, then execute the operator. Choosing the option 'box' for 'coll_type' and ending the operator will automatically place a box with the same dimensions as the visual on the layer for collision objects:
 
-**TODO update image**
 ![testwalker_collision_head](img/tutorials/basicmodelling/testwalker_collision_head.png)
 
 We can also select multiple objects and create automatically correctly oriented collision objects for them, for instance we could choose to represent the cylindric shapes of the body and legs with collision boxes for some reason
 
-**TODO update image**
 ![testwalker_more_collisions](img/tutorials/basicmodelling/testwalker_more_collisions.png)
 
 though 'cylinder' would surely be a more appropriate type here. Anyway, we can add the collision objects as necessary for our purposes and directly visually check if they are appropriately sized with respect to the visuals. Of course, the operator only allows to automate the process for simple shapes. If you have more complicated visuals, you should consider approximating them with a number of collision objects that you can create yourself, rotate and scale at will and parent (`BONE_RELATIVE`!) to the link as you please. Just make sure to enter the `geometry/type` properly in the custom properties of your custom collision objects (or use the aforementioned operator) and change the *phobostype* to 'collision'.
@@ -102,5 +99,5 @@ See the [Model Optimization](Model%20Optimization) for information on how to mod
 Selecting a robot and using the *Check Robot Dictionary* button in the *Inspect Robot* panel produces an output containing information regarding erroneous and missing data in the model. More information about model validity can be found at [Model Validation](Model Validation).
 
  ## Compiling Materials
- 
+
 +See the [Visuals and Materials](Visuals%20and%20Materials) page to learn about materials in Phobos.
