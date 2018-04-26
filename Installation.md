@@ -99,7 +99,7 @@ To activate Phobos in Blender, go to *Files -> User Preferences -> Addons* and s
 
 *Find Phobos in Blender's user preferences*
 
-If everything worked fine you can now find the Phobos toolbar as a tab in the left toolbar panel if you're running Blender >= 2.71, otherwise the Blender GUI elements will be added to the toolbar itself. If you don't see the panel, hit **T**.
+If everything worked fine you can now find the Phobos toolbar as a tab in the left toolbar panel. If you don't see the panel, hit **T**.
 
 ![Phobos toolbar](img/installation/toolbar.png)
 
