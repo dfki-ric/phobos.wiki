@@ -1,6 +1,13 @@
 **Welcome to the Phobos Wiki!**
 
-Phobos is an open-source add-on for Blender which simplifies creating and editing robot models and environments to be used in different simulation frameworks  (such as the [MARS simulation](https://github.com/rock-simulation/MARS)). Specifically, Phobos allows the user to create URDF files as well as _SMURF_ robot descriptions in a visual, interactive user interface, providing a number of import and export options. See the list of [supported formats](Formats).
+Phobos is an open-source add-on for Blender which allows WYSIWYG editing of robot models and environments for robotics research and applications.simplifies creating and editing robot models and environments. By supporting various description formats, Phobos provides input to a multitude of software, including popular robotics frameworks and simulation tools.
+
+### Mission Statement <a name="mission"></a>
+Creating adequate simulation models of a robot is a difficult task that especially in the world of open-source and research oftentimes comes down to editing complex custom description text files in cumbersome formats by hand. This is not only error-prone, slow and boring, it also forces the robotics researcher or enthusiast to give up any visual context and painstakingly re-iterate mechanical design using a text editor. While there are some remedies for this problem such as macro languages for robot definition or plugins for CAD-software allowing to export the structure of a robot, none of these allow the user to intuitively create robot models from scratch or customize the models for use in specialized applications such as collision planning or simulation. This is a gap that Phobos aims to fill and we hope that many users out there will find it useful for their needs.
+
+
+
+See the list of [supported formats](Formats).
 
 Check out the Phobos [milestones](https://github.com/rock-simulation/phobos/milestones) if you're interested in its further development. We try to keep them up to date, but there may always be short-term changes. Currently we mainly develop Phobos to fit our own project needs, which sometimes arise on short notice.
 
