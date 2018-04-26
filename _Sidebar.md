@@ -4,6 +4,7 @@
 
 ## Getting Started
 - [Installation](Installation)
+- [First Steps](First%20Steps)
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
 - [FAQ](FAQ)
 
