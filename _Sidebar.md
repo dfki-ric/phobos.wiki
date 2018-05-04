@@ -10,6 +10,7 @@
 
 ### Editing Robot Models
 - [Kinematic Skeleton](Kinematic%20Skeleton)
+- [Visuals and Materials](Visuals%20and%20Materials)
 - [Collisions](Collisions)
 - [Mass and Inertia](Mass%20and%20Inertia)
 - [Motors](Motors)
