@@ -15,7 +15,7 @@
 - [Motors](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
-- [Model Optimization](Model%20Optimization)
+- [Performance Optimization](Performance%20Optimization)
 - [Model Validation](Model%20Validation)
 
 ## Scenes

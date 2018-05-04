@@ -92,7 +92,7 @@ Lights may be added either to a link of the robot or directly to the scene (for 
 See [Groups and Chains](Groups%20and%20Chains) page for details on groups and kinematic chains in Phobos.
 
 ## Optimizing a Model
-See the [Model Optimization](Model%20Optimization) for information on how to modify your model to save disc space.
+See the [Performance Optimization](Performance%20Optimization) for information on how to modify your model to save disc space.
 
 ## Validating a Model
 
