@@ -14,7 +14,7 @@ it a habit of paying attention to the logging output.
 
 ### Log File
 You can specify a log file to which Phobos will write its logs. This gets never deleted by Phobos
-and can get quite bloated over time, to if you use a log file you should check its size from time to
+and can get quite bloated over time, so if you use a log file you should check its size from time to
 time and clear it as needed.
 
 ### Terminal Output

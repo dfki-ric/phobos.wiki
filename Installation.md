@@ -109,12 +109,13 @@ To update your current installation you just need to pull changes for the releas
 git pull
 python3 setup.py
 ```
-However, it might be, that you are using a release which is not maintained anymore, which will not receive bugfixes or updates. In that case updating will not change anything. Consider [switching to a different release](#SwitchingRelease) then.
+This method only works, however, if you are using a release that is still maintained, i.e. receives bugfixes or updates. If this is not the case and you have no specific reason to keep your current release, consider [switching to a different release](#SwitchingRelease).
 
 ### Switching to a different release <a name="SwitchingRelease"></a>
 To switch to a new release, you need to first update your local copy of Phobos and then checkout the respective release branch (`NEWERVERSION`, eg. `0.7` or `1.1`):
 ```
 git fetch
 git checkout release-NEWERVERSION
+python3 setup.py
 ```
 After you switched to the different release follow the instructions in [updating](#Updating).
