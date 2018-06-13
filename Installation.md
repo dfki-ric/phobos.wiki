@@ -1,13 +1,13 @@
 ## Versions and Branching
 
-Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use.
-Instead, choose the latest `release` version, which we continue to support with bug fixes after its release.
+Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use. If you need the latest features and want to use `master`, we kindly ask you to [submit issues](https://github.com/rock-simulation/phobos/issues/new) if you encounter problems.
+If you prefer a stable version, choose the latest `release` version, which we continue to support with bug fixes.
 
 ## Dependencies
 
 ### Blender
 
-As of release 0.8 of Phobos, we only support Blender 2.79(a). This means it will not function properly any more for older Blender versions and might not function with later versions; Blender 2.8 is expected to include major changes that will not be compatible with Phobos.
+As of release 0.8 of Phobos, we only support Blender 2.79. This means it will not function properly any more for older Blender versions and might not function with later versions; Blender 2.8 is expected to include major changes that will not be compatible with Phobos.
 
 #### (Ubuntu) Linux
 On Linux, Blender can be installed via apt-get:
@@ -19,13 +19,15 @@ However, this only works if your Linux distribution provides the correct version
     $ sudo add-apt-repository ppa:thomas-schiex/blender
     $ sudo apt-get update
 
-If Phobos has not yet been adapted to the latest version of Blender, your best option is to install it locally. This is also a viable solution if you wish to avoid custom repositories, keep a system installation with a different version or install several versions of Blender in parallel. To do so, simply download and unzip a tarball from [Blender's website](http://www.blender.org).
+If none of the above methods work to acquire the correct version of Blender, it is easy install it locally. This is also a viable solution if you wish to avoid custom repositories, keep a system installation with a different version or install several versions of Blender in parallel. To do so, simply download a tarball from [Blender's website](http://www.blender.org).
 
 Please note that *glibc* needs to be installed on your system to run Blender properly.
 
 #### Windows
 
 Installing Blender on Windows is as simple as downloading the installer from [Blender's website](http://www.blender.org) and run it. Alternatively and similarly to Linux, you can download a zipped binary and directly run the unzipped executable.
+
+Please note that Phobos has not been extensively tested on Windows.
 
 #### Mac
 
@@ -66,7 +68,7 @@ Afterwards, use this command in the commandline to install `yaml`:
     $ pip3 install PyYaml
 
 #### Mac
-TODO
+Use your favorite package manager or pip to install python-yaml.
 
 ### Getting Phobos
 
