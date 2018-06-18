@@ -1,6 +1,6 @@
 ## Versions and Branching
 
-Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use. If you need the latest features and want to use `master`, we kindly ask you to [submit issues](https://github.com/rock-simulation/phobos/issues/new) if you encounter problems.
+Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use. If you need the latest features and want to use `master`, we kindly ask you to [submit issues](https://github.com/dfki-ric/phobos/issues/new) if you encounter problems.
 If you prefer a stable version, choose the latest `release` version, which we continue to support with bug fixes.
 
 ## Dependencies
@@ -72,9 +72,9 @@ Use your favorite package manager or pip to install python-yaml.
 
 ### Getting Phobos
 
-To get Phobos, clone its [git repository on GitHub](https://github.com/rock-simulation/phobos):
+To get Phobos, clone its [git repository on GitHub](https://github.com/dfki-ric/phobos):
 
-    $ git clone https://github.com/rock-simulation/phobos.git
+    $ git clone https://github.com/dfki-ric/phobos.git
 
 Then checkout the release version you want to use (in this example version 0.8):
 

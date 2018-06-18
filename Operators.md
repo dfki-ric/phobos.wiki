@@ -138,4 +138,4 @@ Exports the selected robot to the specified path using the export settings.
 #### Import Robot Model
 allows browsing of either a MARS scene or a URDF file and importing the model specified inside it.
 
-For a description of individual operators please refer to our [source documentation](http://rock-simulation.github.io/phobos).
+For a description of individual operators please refer to our [source documentation](http://dfki-ric.github.io/phobos).

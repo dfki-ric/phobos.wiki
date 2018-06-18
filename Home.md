@@ -8,4 +8,4 @@ Creating adequate simulation models of a robot is a difficult task that especial
 ### About this Wiki
 This documentation is still far from extensive. There are probably a lot of difficulties for Blender beginners that we have overlooked and there are certainly features in Phobos that we have not covered at all or at least not comprehensively enough. We therefore appreciate if you contact us about issues you have with Phobos. Either the documentation might not be sufficient or you have stumbled upon a bug - both cases are something we would like to know.
 
-Note that you can find the code documentation on our [GitHub Page](http://rock-simulation.github.io/phobos/).
+Note that you can find the code documentation on our [GitHub Page](http://dfki-ric.github.io/phobos/).

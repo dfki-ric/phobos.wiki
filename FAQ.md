@@ -48,4 +48,4 @@ We use existing Blender data structures and interfaces where possible and try to
 We tried our best to make the Wiki as complete as possible. If you stumble upon some piece of information that is missing, or have any improvements in mind, please contact us in form of an issue (see question below). That way, we can update the Wiki as well as answer your question.
 
 ### I have found a bug or an issue. What can I do?
-Find out how to best submit an issue on the [contribution page](https://github.com/rock-simulation/phobos/blob/master/CONTRIBUTING.md).
+Find out how to best submit an issue on the [contribution page](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md).
