@@ -1,3 +1,9 @@
+   
+> **Note**: The following page and linked pages are currently (June 2018) not up-to-date with
+>     the latest ``master`` or ``release`` branch. We apologize for this inconvenience, but we
+>     had to postpone updating the documentation until we have reached a point where are sure it
+>     is going to stay valid for longer than two weeks.
+
 ## Overview
 
 In this walkthrough we will take a look at how to build a complete robot model with Phobos, all the way from creating the kinematic and visual layout, over adding collision bodies and motors to finalize the model by adding sensors and optimizing memory consumption. We will of course need a working [installation](Installation) of Blender and Phobos. Also, if you are completely new to Blender, make sure to have a look at the [Blender Basics](Blender%20Basics) so you don't get lost along the way.
