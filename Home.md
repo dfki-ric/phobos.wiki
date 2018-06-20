@@ -1,3 +1,9 @@
+> *IMPORTANT NOTE* (June 20, 2018)
+>
+> As we are currently working towards our next major release next month, a lot of changes have been introduced to internal functions, the way operators work and thus also to the design of the GUI in the latest versions of Phobos.
+> It has thus been next to impossible to keep the documentation in this Wiki up-to-date and a lot of the information found here is not applicable any more to the current version or even the latest release.
+> We are slowly updating everything along with the next release and ask for your patience in the meanwhile.
+
 ### Welcome to the Phobos Wiki!
 
 Phobos is an open-source add-on for Blender which allows WYSIWYG editing of robot models and environments for robotics research and applications. By supporting various description formats, Phobos provides input to a multitude of software, including popular robotics frameworks and simulation tools.
