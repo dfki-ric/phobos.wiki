@@ -59,5 +59,8 @@ that can be found in the *Physics* tab of the Properties GUI area:
 
 ![Collision groups in Blender](img/collisions/physics_collision_groups.png)
 
-**TODO make this a warning** 
-Although 20 collision layers are supported by Blender, the MARS simulation environment only supports 16. Thus, only the first 16 Blender layers serve this purpose, while any objects using one of the last 4 layers consequently do not use collision bitmasks. When checking the model for errors this will be presented as a reminder if necessary.
+> Although 20 collision layers are supported by Blender, the MARS simulation
+> environment only supports 16. Thus, only the first 16 Blender layers serve this
+> purpose, while any objects using one of the last 4 layers consequently do not
+> use collision bitmasks. When exporting the model this will be presented as
+> a waring if applicable.
