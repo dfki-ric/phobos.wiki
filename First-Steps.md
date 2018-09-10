@@ -78,3 +78,6 @@ the Phobos resources or add new icons and much more.
 
 Especially the YAML files should be useful for anyone looking to add own
 defaults.
+
+> We recommend you set this to a folder in your OS specific user configuration folder.
+> E.g. for Linux you should add a `phobos` directory in the `~/.config` folder.
