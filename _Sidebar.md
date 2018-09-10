@@ -35,8 +35,8 @@
 - [List of Operators](Operators)
 
 ## Import and Export
-- [Importing](Import)
-- [Importing from CAD](Import#CAD)
+- [Importing Models](Import#models)
+- [Importing CAD](Import#cad)
 - [Importing MARS Scenes](Import#mars-scenes)
 - [Export](Export)
 
