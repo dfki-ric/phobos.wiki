@@ -47,7 +47,7 @@ are always more use-cases, topics and examples to be covered!
 Note that you can find the code documentation on our [GitHub Page](http://dfki-ric.github.io/phobos/).
 
 ## Next steps
- * [Install Phobos](Installation)
+ * [Install Phobos](Installation).
  * Learn how to [configure Phobos](First-Steps).
  * Read the [introduction to Phobos and Blender](About).
  * Watch the [video tutorial](Video-Tutorial).
