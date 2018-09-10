@@ -23,6 +23,7 @@ This will place the Phobos model from a different Blender file in the current
 scene.
 
 ![Importing from a model library](img/first-steps/model-library.png)
+
 *The model library allows easy import of existing Phobos models to the current
 scene.*
 
