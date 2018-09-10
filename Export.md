@@ -19,7 +19,7 @@ export the meshes every time you export the robot. However, after changing the
 mesh type (which is used to write the file names in the robot description
 formats) you should definitely update the mesh files.
 
-[Exporting a robot model.](img/export/exportmodel_basics.png)
+![Exporting a robot model.](img/export/exportmodel_basics.png)
 *Exporting a robot to URDF, SDF and YAML at the same time. The small boxes
 below allow special adjustments for the SDF and OBJ export.*
 
