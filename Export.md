@@ -23,6 +23,16 @@ formats) you should definitely update the mesh files.
 *Exporting a robot to URDF, SDF and YAML at the same time. The small boxes
 below allow special adjustments for the SDF and OBJ export.*
 
+> Make sure you check the logs for errors or warnings in your model!
+
+After the export is finished you can find the exported files in the specified
+export folder. The formats are split into subfolders (such as
+`exportfolder/sdf` or `exportfolder/urdf`) and the mesh formats are placed in
+subfolders within the `exportfolder/meshes` directory.
+
+Depending on your export format, files may also have been written to somewhere
+else (e.g. the Gazebo model folder).
+
 ## Custom property handling in SMURF
 
 When exporting a model to SMURF, it is not intrinsically obvious what to do
