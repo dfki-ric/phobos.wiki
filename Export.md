@@ -74,8 +74,9 @@ always be given a name and it might be that some joint axes are defined
 explicitly which were previously defined implicitly via the orientation of the
 joint.
 
-However, this can be resolved by using a git maintained export directory and
-checking the changes in your model before commiting.
+However, this can be resolved by using a git maintained [export
+directory](About#phobos-and-git) and checking the changes in your model before
+commiting.
 
 Our standard use case is to create a robot in Blender and then export it in
 URDF, thus using URDF mostly downstream from Blender. We have tried our best to
@@ -85,17 +86,33 @@ will try to take care of them.
 
 ### Mesh filenames
 
-If the custom property `filename` exists in a visual or collision object and the object is of `geometry/type` mesh, then that filename is written to the URDF output, but the mesh is not exported even if the other meshes are. The reason for this behavior is that is allows to import an existing URDF, make some changes and export it without overwriting existing meshes - consequently filenames of meshes are written in this custom property upon import. Thus, if your particular desire is to edit the actual mesh and you would like to do so *in situ*, you have to delete this custom property before exporting your model.
+If the custom property `filename` exists in a visual or collision object and
+the object is of `geometry/type` mesh, then that filename is written to the
+URDF output, but the mesh is not exported even if the other meshes are. The
+reason for this behavior is that it allows to import an existing URDF, make
+some changes and export it without overwriting existing meshes - consequently
+filenames of meshes are written in this custom property upon import. Thus, if
+your particular desire is to edit the actual mesh and you would like to do so
+*in situ*, you have to delete this custom property before exporting your model.
 
 ### Object prefixes (URDF) <a name="objectprefixes"></a>
 
-It is perfectly acceptable in URDF to give a link, a joint and a sensor all the same name, 'camera' for instance. URDF does not run into conflicts here as objects of different types exist in their mutual exclusive type spaces. When trying to represent all these objects in Blender, the obvious problem occurs that suddenly several objects may be supposed to have the same name. Blender quite creatively deals with this by attaching '.xyz' to the name of an object whose designated name already existed when it is created ('xyz' being a running number). To avoid such rather awkward names (which would be exported, of course), duplicate objects receive a prefix upon import, for instance the camera sensor in the above example would be called 'sensor:camera'. Upon export, any prefixed in the shape of '*:' are sliced from the rest of the name. If you're not importing a model, this is something you have to do manually. Alternatively, it might be a good idea to avoid duplicate names alltogether.
-
-### Joint names
-
-Similar to the [object prefixes](#objectprefixes), links and joints present a naming problem in the sense that they are two objects in URDF derived from one object in Blender. It is entirely possible to export them with the same name, however if you wish to have different names, you can explicitly specify them as type-specific custom properties, i.e. `joint/name` and `link/name`.
-
+It is perfectly acceptable in URDF to give a link, a joint and a sensor all the
+same name, 'camera' for instance. URDF does not run into conflicts here as
+objects of different types exist in their mutual exclusive type spaces. When
+trying to represent all these objects in Blender, the obvious problem occurs
+that suddenly several objects may be supposed to have the same name. Blender
+quite creatively deals with this by attaching `.xyz` to the name of an object
+whose designated name already existed when it is created (`xyz` being a running
+number). To avoid such rather awkward names (which would be exported, of
+course), duplicate objects receive a custom property `phobostype/name` to
+contain the object name. For instance a collision object would have
+`collision/name`. On export this name will supersede the Blender object name if
+applicable. You do not need to deal with this kind of management if you always
+use the *Change object name* button in the *Phobos Object Information* panel.
 
 ### Exporting capsules
 
-While not supported as a basic object type by URDF, capsules may be desired to be used as collision objects. During export, a capsule will be treated as a cylinder plus two spheres, named 'name_cylinder', 'name_sphere1' and 'name_sphere2'. Additionally, the capsule's data will be added to the *capsules* list inside the 'model_collision.yml' file. In this way, a program loading the URDF file can either treat the capsule as the three basic objects specified in the URDF file, or use the additional SMURF information to import a true capsule if it supports this.
+> Currently, we have no capsule support in Phobos. The old code is still there,
+> but needs to be adapted to the new structure and internal representation of
+> Phobos.
