@@ -21,4 +21,4 @@ button or via the *Phobos Property Information* Panel. The latter also shows
 some information about the geometry (like length and radius of a cylinder for
 example).
 
-![Geometry information](img/geometries/geometry_propinfo.png)
+![Geometry information](img/geometries/geometries_propinfo.png)
