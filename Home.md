@@ -48,9 +48,10 @@ Note that you can find the code documentation on our [GitHub Page](http://dfki-r
 
 ## Next steps
  * [Install Phobos](Installation)
- * [Read the introduction to Phobos and Blender](About)
- * [Watch the video tutorial](Video-Tutorial)**TODOL**
- * [Read the walkthrough on how to build a robot](Modeling-Walkthrough)
+ * Learn how to [configure Phobos](First-Steps).
+ * Read the [introduction to Phobos and Blender](About).
+ * Watch the [video tutorial](Video-Tutorial).
+ * Read the [walkthrough on how to build a robot](Modeling-Walkthrough).
  * Check the [FAQ](FAQ) for some special questions.
  * Looking for something specific? Check the page index on the right side.
  * Having issues? Check the [troubleshooting section](Troubleshooting).
