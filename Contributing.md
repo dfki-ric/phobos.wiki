@@ -1,9 +1,19 @@
-<<<<<<< HEAD
-Check out the [contribution page](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md) to learn how to best contribute to Phobos.
-=======
-If you would like to contribute to Phobos, it's best if you first familiarize yourself with the [Blender Basics](Blender%20Basics) in general, as we rely on its functionality a lot in our code. For instance, some operations such as importing or creating new meshes use the same operators that a user can access from Blender's GUI.
+If you would like to contribute to Phobos, it's best if you first familiarize
+yourself with the [Blender Basics](Blender-Basics) in general, as we rely on
+its functionality a lot in our code. For instance, some operations such as
+importing or creating new meshes use the same operators that a user can access
+from Blender's GUI.
 
-It's also important that you have a fairly good understanding of both [URDF](http://wiki.ros.org/urdf) and [SMURF](https://github.com/rock-simulation/smurf_parser), which are the data formats we use as input and output. You can play around with Phobos a bit and check out the code of the operators you use to get an idea of how we handle the related data in Blender.
+It's also important that you have a fairly good understanding of
+[URDF](http://wiki.ros.org/urdf) and any other format you might want to work
+with. You can play around with Phobos a bit and check out the code of the
+operators you use to get an idea of how we handle the related data in Blender.
 
-Even before you start implementing new features on your fork of Phobos and send us pull requests, please feel free to create [issues](https://github.com/rock-simulation/phobos/issues) to report bugs or propose new features, or jump in the ongoing discussions.
->>>>>>> phobosV1
+Even before you start implementing new features on your fork of Phobos and send
+us pull requests, please feel free to create
+[issues](https://github.com/rock-simulation/phobos/issues) to report bugs or
+propose new features, or jump in the ongoing discussions.
+
+Check out the [contribution
+page](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md) to learn
+how to best contribute to Phobos.
