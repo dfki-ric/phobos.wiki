@@ -1,12 +1,27 @@
 # Exporting a robot model
 
-<<<<<<< HEAD
-Model data can be exported with Phobos in a number of [formats](Formats). The most important being YAML, URDF, SMURF.
-=======
-Model data can be exported with Phobos in a number of **TODOL**[formats](Formats). The most important being YAML, URDF, SMURF.
->>>>>>> phobosV1
+Model data can be exported with Phobos in a number of [formats](Formats). The
+most important being YAML, URDF, SDF and SMURF.
 
-When finished with editing, you can export the model by selecting a single part of the robot (found in 'General tools') and hitting the **select robot** button and then click on the **Export Robot Model** button on the very bottom of the tools panel on the left. Make sure to check the options that you need, that is, whether or not the meshes should be exported and if yes, in which format. It is not necessary to export the meshes every time you export the robot. However, after changing the mesh type (which is used to write the file names into URDF) you should definitely update the mesh files.
+When finished with editing, you can export either the full model or specific parts.
+
+> Exporting only a subset of the model might lead to unexpected behaviour, as
+> the model hierarchy needs to be considered. To make this easier, use the
+> [export configurations](Export-Configurations).
+
+If you want to export only the selected parts (instead of the whole model in
+the Blender scene), check the *Selected only* box in the *Export* panel of
+Phobos.
+
+Make sure to check the options that you need, that is, whether or not the
+meshes should be exported and if yes, in which format. It is not necessary to
+export the meshes every time you export the robot. However, after changing the
+mesh type (which is used to write the file names in the robot description
+formats) you should definitely update the mesh files.
+
+[Exporting a robot model.](img/export/exportmodel_basics.png)
+*Exporting a robot to URDF, SDF and YAML at the same time. The small boxes
+below allow special adjustments for the SDF and OBJ export.*
 
 ## Custom property handling
 
