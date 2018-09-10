@@ -2,10 +2,10 @@
 
 **TODOL all**
 - [Home](Home)
+- [About](About)
 
 ## Getting Started
 - [Installation](Installation)
-- [About](About)
 - [First Steps](First%20Steps)
 - [Video-Tutorial](Video-Tutorial)
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
@@ -24,7 +24,6 @@
 ## Scenes
 - [Structure of Scenes](Scenes)
 - [Robot Poses](Poses)
-- [Robot Baking](Baking)
 - [Heightmaps](Heightmap)
 
 ## Concepts & Reference
