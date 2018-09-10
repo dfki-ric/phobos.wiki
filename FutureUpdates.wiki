@@ -1,10 +1,6 @@
 = Updates to Wiki in the future =
 
-* [ ] FAQ.md
-  * [ ] Tutorial video should be added to the question on videos
-  * [ ] remove SDF unsupported question
-  * [ ] create models for Gazebo: update when SDF is working
-  * [ ] Can I use Phobos to edit existing URDF files? (when workflow is updated)
+* [ ] Add the tutorial videos to the respective page
 * [ ] Import.md
   * [ ] Have MARS scenes left experimental stage? Update text at "MARS scenes"
   * [ ] Export for MARS scenes not planned? Update text at "MARS scenees"
