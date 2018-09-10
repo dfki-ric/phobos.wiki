@@ -2,7 +2,11 @@
 
 Phobos is developed to be able to export robot models in the SMURF format. SMURF can however only store a single robot, but its principle of hierarchically combining files can be extended to describe scenes. Enter SMURF scenes (or SMURFS), a scene format building on the definition of SMURF by grouping objects in a scene as *entities*.
 
+<<<<<<< HEAD
 Such entities can be anything from a heightmap representing the ground to a light source or a SMURF-defined robot. Thus, SMURF scenes allow to use existing SMURF models and combine them in a scene by defining a position and orientation for each model, as well as an *anchor*, specifying where and how a model is "anchored" (it could be fixed to the world or free to move around), and a *pose* defining the configuration of the joints of a model (see [Poses](Poses)).
+=======
+Such entities can be anything from a heightmap representing the ground to a light source or a SMURF-defined robot. Thus, SMURF scenes allow to use existing SMURF models and combine them in a scene by defining a position and orientation for each model, as well as an *anchor*, specifying where and how a model is "anchored" (it could be fixed to the world or free to move around), and a *pose* defining the configuration of the joints of a model (see [Poses](Poses)**TODOL**).
+>>>>>>> phobosV1
 
 ### SMURF Scenes structure
 

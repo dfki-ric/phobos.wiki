@@ -1,5 +1,10 @@
 ## About Phobos
+<<<<<<< HEAD
 s.
+=======
+### Overview <a name="overview"></a>
+Creating adequate simulation models of a robot is a difficult task that especially in the world of open-source and research oftentimes comes down to editing complex custom data (XML) files manually. This is not only error-prone and slow, it also forces the robotics researcher or enthusiast to give up any visual context and painstakingly re-iterate construction using a text editor. While there are some remedies for this problem such as macro languages (e.g. XACRO) for robot definition or plugins for CAD-software allowing to export the structure of a robot, none of these allow the user to intuitively create robot models from scratch or customize the models used for construction for use in simulation with ease. This is a gap that Phobos is supposed to fill and we hope that many users out there will find it useful for their needs.
+>>>>>>> phobosV1
 
 ### Phobos, MARS and SMURF
 

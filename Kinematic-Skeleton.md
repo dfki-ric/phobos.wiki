@@ -1,4 +1,8 @@
+<<<<<<< HEAD:Kinematic-Skeleton.md
 Links and joints are handled as Blender *armatures* and *bones* in Phobos, as explained [here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones). It is possible to position the 3D cursor at a specific location (**LMB** or 3D Cursor values displayed in the transform panel to the right of the 3D view), create a Blender *armature* and set the *phobostype* to 'link'. It's however easier to use Phobos' `Create Link(s)` operator for that.
+=======
+Links and joints are handled as Blender *armatures* and *bones* in Phobos, as explained **TODOL**[here](Structure%20of%20Robot%20Models#Links, joints, armatures and bones). It is possible to position the 3D cursor at a specific location (**LMB** or 3D Cursor values displayed in the transform panel to the right of the 3D view), create a Blender *armature* and set the *phobostype* to 'link'. It's however easier to use Phobos' `Create Link(s)` operator for that.
+>>>>>>> phobosV1:Kinematic Skeleton.md
 
 ![addlinks_3dcursor](img/tutorials/basicmodelling/addlinks_3dcursor.png)
 
@@ -6,7 +10,11 @@ The operator can either place a link at the 3D cursor or place multiple links at
 
 ![addlinks_selected_objects](img/tutorials/basicmodelling/addlinks_selected_objects.png)
 
+<<<<<<< HEAD:Kinematic-Skeleton.md
 The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see [here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)`.
+=======
+The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see **TODOL**[here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)`.
+>>>>>>> phobosV1:Kinematic Skeleton.md
 
 If we have arranged our visual objects in a tree already, we could additionally choose `parenting` to also parent the newly created bones to one another.
 
@@ -36,4 +44,8 @@ This will restrict the way the *pose bone* can be rotated in Blender to the same
 
 Finally, after all armatures are placed correct and all *edit bones* are correctly oriented to match the joint axes, we have completed the kinematic model of the robot.
 
+<<<<<<< HEAD:Kinematic-Skeleton.md
 Back to [Modeling Walkthrough](Modeling%20Walkthrough#kinematic-skeleton). 
+=======
+Back to [Modeling Walkthrough](Modeling%20Walkthrough#kinematic-skeleton). **TODOL**
+>>>>>>> phobosV1:Kinematic Skeleton.md

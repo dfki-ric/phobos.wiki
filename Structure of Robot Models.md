@@ -13,6 +13,7 @@ While *bones* allow to directly store relevant information such as joint constra
 
 A complete robot model is thus composed of several layers of information, containing numerous kinds of objects, like so:
 
+**TODO Check image**
 ![Decomposition of the different elements from which Phobos models are composed in Blender.](img/phobos_elements.png)
 
 *Decomposition of the different elements from which Phobos models are composed in Blender. These elements can be arranged in Blender on different layers, thus avoiding confusion or obstruction of view when editing very complex models.*
@@ -71,32 +72,39 @@ The **Define Joint Constraint(s)** operator allows to choose the type of joint a
 The concept of WYSIWYG using Blender's object hierarchy also extends to *visual* and *collision* objects, which in URDF define how a model looks like in a visualization and how it behaves colliding with other objects or itself. These objects are defined as children of *links* in URDF and thus in Phobos, they are Blender objects parented to *links*. Each link can contain multiple visual and/or collision objects, as illustrated in the following figures.
 
 ![Simple bone with two visuals](img/bone_2heads.png)
+**TODO Check image**
 
 *An armature with one bone representing a link and two attached visual objects (we used Blender's mascot Suzanne here). The dashed lines indicate parent-child relationships.*
 
 ![Simple bone with two visuals](img/bone_2heads_collisions.png)
+**TODO Check image**
 
 *The same link as above, this time with the attached collision objects.*
 
 ![Simple bone with two visuals](img/bone_2heads_mixed.png)
+**TODO Check image**
 
 *Overlaying both object types illustrates how Blender simplifies approximating the actual robot with a reasonably detailed collision model.*
 
 To differentiate between objects we define as *visual* and *collision*, Phobos adds a new property to Blender objects named *phobostype* ('link', 'visual', 'collision' ...) When working with Phobos, it's important that each object has a correctly defined *phobostype*.
 
-Visual and [collision](collisions.md) objects are much simpler than links and joints. They are mere 3D-objects containing meshes. Like they were meant to in Blender, you can assign colored and textured materials to visual objects. You can also assign materials to collision objects if you wish, which often makes it easier to identify which visuals they relate to.
+Visual and [collision](collisions.md)**TODOL** objects are much simpler than links and joints. They are mere 3D-objects containing meshes. Like they were meant to in Blender, you can assign colored and textured materials to visual objects. You can also assign materials to collision objects if you wish, which often makes it easier to identify which visuals they relate to.
 
 There still remain some important details, though. While you can create cubes and spheres etc. in Blender, Blender only keeps track of their geometrical shape upon creation and then forgets about it: all such objects are essentially meshes built from vertices. In order to write the correct geometry type to URDF when exporting your robot, we need to assign custom properties to the objects defining their type. This is specified in the custom property `geometry/type`, which holds strings naming the geometry types in URDF ('box', 'sphere'...).
 
 ## Inertial Data
 
+<<<<<<< HEAD
 URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia)  section.
+=======
+URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia) **TODOL** section.
+>>>>>>> phobosV1
 
 ## Motors
 
 Motor specification always relates to an existing joint in Phobos and is thus stored together with that joint's data in a *link* object. Remember that each *link* object contains the information on its parent *joint*.
 
-![Joint and Motor Data](img/blender/joint_motor_data.png)
+![Joint and Motor Data](img/blender/joint_motor_data.png)**TODOL**
 
 *Joint and motor data is stored in link objects using bone constraints (right) and custom properties (middle) with 'joint/' and 'motor/' prefixes.*
 

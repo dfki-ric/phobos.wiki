@@ -19,11 +19,15 @@ URDF | .urdf | x | x | XML format to describe robot kinematics
 SMURF | .smurf |  | x | consists of URDF and YAML extensions
 MARS scene | .scn/.scene | x |  | the original scene format of the MARS simulation
 SDF | .sdf |  |  | SDF is planned to be supported in the future
+<<<<<<< HEAD
+=======
+**TODO update list**
+>>>>>>> phobosV1
 
 ### Scenes
 
 Format | Extensions | Import | Export | Info
 ------ | ---------- | ------ | ------ | ------
 SMURFs | .bobj | x |  | custom binary version of .obj, uses in MARS
-MARS scene | .stl | x | x | often the best option to export from CAD
+MARS scene | .stl | x | x | often the best option to export from CAD **TODO Mars scene is stl?**
 SDF | .sdf |  |  | SDF is planned to be supported in the future

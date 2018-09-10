@@ -15,9 +15,15 @@ measure the distance between two selected objects. The distance is provided in t
 #### X-Ray view
 enable or disable the X-Ray view for a specified set of objects. With X-Ray view you can investigate the inner structure of the robot without hiding objects.
 #### Validate
+<<<<<<< HEAD
 check a robot against a set of rules and saves all suspicious objects into a list. See also the [Model Validation](Model%20Validation).
 #### Select error containing objects
 select objects with errors (detected by the Check robot dictionary operator)
+=======
+check a robot against a set of rules and saves all suspicious objects into a list. See also the [Model Validation](Model%20Validation)**TODOL**.
+#### Select error containing objects
+select objects with errors (detected by the **TODOL**Check robot dictionary operator)
+>>>>>>> phobosV1
 
 ### Selection(s)
 #### Select Root
@@ -33,7 +39,11 @@ set a specific phobostype for all selected objects.
 #### Partial Rename
 perform a find and replace operation on object names. Be careful using it, because it doesn't respect namespaces and other naming conventions.
 #### Sort Objects to Layers
+<<<<<<< HEAD
 sorts the selected objects to their corresponding layer (determined by phobostype). See [Editing a model](Editing%20a%20model#layers) for more information about layers in Phobos.
+=======
+sorts the selected objects to their corresponding layer (determined by phobostype). See [Editing a model](Editing%20a%20model#layers)**TODOL** for more information about layers in Phobos.
+>>>>>>> phobosV1
 #### Edit Custom Property
 edit the specified custom property for all selected objects. If the new value is empty the property is deleted. Otherwise the new value is set accordingly (and the property added if not existent).
 #### Share meshes
@@ -54,7 +64,11 @@ edit the active objects custom properties in the blender text editor. You can ch
 ******
 ### Kinematics
 #### Create Link(s)
+<<<<<<< HEAD
 creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links.
+=======
+creates links at the 3D cursors location or at the selected objects positions. You can choose to parent the newly created links with the selected objects and parent links. **TODO better detail**
+>>>>>>> phobosV1
 #### Define Joint Constraints
 takes all selected links and applies the defined joint constraints to them. All URDF joint types are supported.
 #### Create Inertial Object(s)
@@ -66,19 +80,26 @@ creates collision objects for all selected visuals. You can choose from a set of
 #### Set Geometry Type(s)
 takes all selected objects and sets their geometry types. All objects that are no visual or collision objects are omitted.
 #### Set Origin to COM
+<<<<<<< HEAD
 sets all selected objects origins to their centre of mass.
+=======
+sets all selected objects origins to their centre of mass. **Does this result in errors with the parenting?**
+>>>>>>> phobosV1
 #### Set Collision Group
 sets the collision groups for all selected collision objects. You can change the groups by just changing the bitmask visible in the operators properties menu.
 #### Mimic Joint
+**TODO write text**
 
 ### Masses & Inertia
 #### Show Mass
 shows the mass of your selected objects.
 #### Sync Masses
+**TODO write text**
 #### Set Mass
 sets the specified mass for all selected objects.
 #### Edit Inertia
 takes all selected objects and sets their inertia data. Non inertial objects are omitted.
+<<<<<<< HEAD
 
 ## Sensors & Controllers
 #### Add/Edit Sensor
@@ -126,6 +147,29 @@ Checking one or multiple of the model boxes will result in an export in the resp
 ### Mesh export
 Selecting one or multiple of the mesh boxes will export the visual meshes in the respective file format.
 
+=======
+
+## Export & Import
+### Model Export Settings
+##### path
+The directory in which the model will be saved. By checking the respective box in the selection dialog it is possible to use a relative path.
+
+##### decimals
+This value sets the number of decimal digits used for representing floating point values inside the export files.
+
+##### export textures
+Check this to export the texture data of the meshes.
+
+##### selected only
+Check this to limit exporting to selected objects.
+
+### Models export
+Checking one or multiple of the model boxes will result in an export in the respective file format.
+
+### Mesh export
+Selecting one or multiple of the mesh boxes will export the visual meshes in the respective file format.
+
+>>>>>>> phobosV1
 ##### mesh link
 The model or scene export will use this mesh type to link to mesh data.
 
@@ -136,6 +180,10 @@ Select the appropriate scene format that will be exported.
 #### Export Model
 Exports the selected robot to the specified path using the export settings.
 #### Import Robot Model
+<<<<<<< HEAD
 allows browsing of either a MARS scene or a URDF file and importing the model specified inside it.
+=======
+allows browsing of either a MARS scene or a URDF file and importing the model specified inside it. **TODOL which imports are available right now?**
+>>>>>>> phobosV1
 
 For a description of individual operators please refer to our [source documentation](http://dfki-ric.github.io/phobos).

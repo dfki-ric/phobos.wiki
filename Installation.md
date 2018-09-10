@@ -1,7 +1,11 @@
+<<<<<<< HEAD
 ## Versions and Branching
 
 Development of Phobos takes place on the `master` branch. While we try to keep it stable, please be aware that this is a *bleeding edge* version of Phobos, which we do not recommend for production use. If you need the latest features and want to use `master`, we kindly ask you to [submit issues](https://github.com/dfki-ric/phobos/issues/new) if you encounter problems.
 If you prefer a stable version, choose the latest `release` version, which we continue to support with bug fixes.
+=======
+## Blender installation
+>>>>>>> phobosV1
 
 ## Dependencies
 
@@ -76,13 +80,21 @@ To get Phobos, clone its [git repository on GitHub](https://github.com/dfki-ric/
 
     $ git clone https://github.com/dfki-ric/phobos.git
 
+<<<<<<< HEAD
 Then checkout the release version you want to use (in this example version 0.8):
+=======
+`git clone https://github.com/rock-simulation/phobos.git`
+>>>>>>> phobosV1
 
     $ git checkout release-0.7
 
 In case you want to switch to a different release version use the same syntax to switch to the respective release branch. Alternatively, you can download the individual release version as a zip file from GitHub.
 
+<<<<<<< HEAD
 After downloading (and eventually uncompressing the archive file) to a local folder on your computer, you need to run the Python file `setup.py` in the top level directory:
+=======
+Please note: The install script will ask you to enter the version of Blender you'd like to use Phobos with. This is important as you might have several versions installed on your system (e.g. for backwards-compatibility) and they use different folders for add-ons. As your answers are saved in a file called `installconfig.txt`, installing Phobos to a different Blender version requires changing or deleting this file.
+>>>>>>> phobosV1
 
     $ python3 setup.py
 
@@ -105,6 +117,7 @@ If everything worked fine you can now find the Phobos toolbar as a tab in the le
 
 ![Phobos toolbar](img/installation/toolbar.png)
 
+<<<<<<< HEAD
 ### Updating <a name="Updating"></a>
 To update your current installation you just need to pull changes for the release you are working on and run the installation script again:
 ```
@@ -121,3 +134,6 @@ git checkout release-NEWERVERSION
 python3 setup.py
 ```
 After you switched to the different release follow the instructions in [updating](#Updating).
+=======
+*The Phobos tab in the toolbar of Blender*
+>>>>>>> phobosV1
