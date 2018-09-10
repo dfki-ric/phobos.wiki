@@ -14,6 +14,6 @@ us pull requests, please feel free to create
 [issues](https://github.com/rock-simulation/phobos/issues) to report bugs or
 propose new features, or jump in the ongoing discussions.
 
-Check out the [contribution
-page](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md) to learn
-how to best contribute to Phobos.
+After checking on these pages and getting prepared, you are ready to dive into
+[contribution to
+Phobos](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md).
