@@ -23,22 +23,63 @@ formats) you should definitely update the mesh files.
 *Exporting a robot to URDF, SDF and YAML at the same time. The small boxes
 below allow special adjustments for the SDF and OBJ export.*
 
-## Custom property handling
+## Custom property handling in SMURF
 
-When exporting a model to SMURF, it is not intrinsically obvious what to do with all the custom properties defined in the model's objects. This is why we introduced a _category system_ in the names of custom properties.
+When exporting a model to SMURF, it is not intrinsically obvious what to do
+with all the custom properties defined in the model's objects. This is why we
+introduced a _category system_ in the names of custom properties.
 
-Generally speaking, custom properties with **simple names** such as 'level' or 'left_side' are simply ignored by the export operator. This is so you may define custom properties to be used only in Blender, for instance in custom-made scripts. There are a few exceptions to this rule, like the predefined `phobostype` property, which is used throughout Phobos' code, or some properties that we have not yet changed for reasons of backwards-compatibility (such as `mass`). However, in general, plain simple properties are simply annotations to objects in Blender only.
+Generally speaking, custom properties with **simple names** such as 'level' or
+'left_side' are simply ignored by the export operator. This is so you may
+define custom properties to be used only in Blender, for instance in
+custom-made scripts. There are a few exceptions to this rule, like the
+predefined `phobostype` property. However, in general, plain simple properties
+are simply annotations to objects in Blender only, which will end up in the
+internal export dictionary of Phobos.
 
-The second category of custom properties is **type-specific** information. The simplest example occurs in armature objects representing links. As the object represents multiple output objects, type-specific information is encoded with a corresponding prefix. For instance, joint-specific information such as the maximum effort and velocity of the joint get encoded as `joint/maxeffort` and `joint/maxvelocity` respectively. This information will only be written to the joint, but not to the link. Similarly, attaching a motor to a joint works by creating the motor's properties as custom properties of the armature with the prefix `motor/`. Similarly, adding a custom property `material/...` to a material of a visual object will result in that property being written to the material data of the SMURF model.  Finally, there is **custom information**. Any custom property named in the format `category/property` where category is not one of the phobostypes associated with an object, will get written to a custom YAML file of the SMURF output named *'category.yml'*. This file will contain a list of dictionaries called 'category', with every dictionary having 2+n items: *name* and *type* of the object, as well as n entries named after the specified properties, containing the respective values. Thus, custom properties of the same category defined in any object of a robot model will end up in the same YAML file.
+The second category of custom properties is **type-specific** information. The
+simplest example occurs in armature objects representing links. As the object
+represents multiple output objects, type-specific information is encoded with
+a corresponding prefix. For instance, joint-specific information such as the
+maximum effort and velocity of the joint get encoded as `joint/maxeffort` and
+`joint/maxvelocity` respectively. This information will only be written to the
+joint, but not to the link.
+
+Similarly, adding a custom property `material/...` to a material of a visual
+object will result in that property being written to the material data of the
+SMURF model.
+
+Finally, there is **custom information**. Any custom property named in the
+format `category/property` where category is not one of the phobostypes
+associated with an object, will get written to a custom YAML file of the SMURF
+output named *'category.yml'*. This file will contain a list of dictionaries
+called 'category', with every dictionary having 2+n items: *name* and *type* of
+the object, as well as n entries named after the specified properties,
+containing the respective values. Thus, custom properties of the same category
+defined in any object of a robot model will end up in the same YAML file.
 
 ## Quirks
 
-As always when dealing with complicated constructs, there are numerous special cases that need to be covered, at least for providing some form of workaround to avoid problems.
+As always when dealing with complicated constructs, there are numerous special
+cases that need to be covered, at least for providing some form of workaround
+to avoid problems.
 
 ### URDF formatting and naming
 
-A common use case for Phobos in the ROS world might be to import an existing URDF, edit the model, and export it again. This works in principle, but you will find that Phobos will make a number of changes to your URDF file, as it is essentially digested upon import and created completely from scratch (i.e. from the Blender scene) upon export. As of version 0.5, we have not tested this use case extensively and there may be some changes that you don't want in your model. To name but two, visual and collision elements will always be given a name and it might be that some joint axes are defined explicitly which were previously defined implicitly via the orientation of the joint.
-We have not invested a lot of time in dealing with such inconsistencies as for the moment, our standard use case is to create a robot in Blender and then export it in URDF, thus using URDF mostly downstream from Blender. Please report any issues arising from using Phobos to edit existing URDF files and we will try to take care of them.
+A common use case for Phobos in the ROS world might be to import an existing
+URDF, edit the model, and export it again. This works in principle, but you
+will find that Phobos will make a number of changes to your URDF file, as it is
+essentially digested upon import and created completely from scratch (i.e. from
+the Blender scene) upon export. As of version 0.5, we have not tested this use
+case extensively and there may be some changes that you don't want in your
+model. To name but two, visual and collision elements will always be given
+a name and it might be that some joint axes are defined explicitly which were
+previously defined implicitly via the orientation of the joint. We have not
+invested a lot of time in dealing with such inconsistencies as for the moment,
+our standard use case is to create a robot in Blender and then export it in
+URDF, thus using URDF mostly downstream from Blender. Please report any issues
+arising from using Phobos to edit existing URDF files and we will try to take
+care of them.
 
 ### Mesh filenames
 
