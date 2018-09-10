@@ -29,7 +29,7 @@ found here.
 **M**ouse **B**utton), the **LMB** only moves the *world cursor*, which will
 come in handy later.
 
-> **Note**: if you have installed Phobos with its preset, the GUI is already
+> **Note**: If you have installed Phobos with its preset, the GUI is already
 > adjusted. The cube is deleted and you have a better starting point without
 > too many Blender screens overwhelming you.
 
@@ -64,8 +64,8 @@ necessarily have the same center of mass.
 
 ## Blender Transformation Matrices
 
-The following is only important if you want to dive deeper into understanding
-Blender or the code of Phobos and use it for your own scripts.
+> The following is only important if you want to dive deeper into understanding
+> Blender or the code of Phobos and use it for your own scripts.
 
 In Blender, every object possesses four different transformation matrices to
 save its current location, rotation and scale in space. These are:
