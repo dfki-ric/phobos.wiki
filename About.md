@@ -1,3 +1,19 @@
+### Phobos and git
+
+Although Phobos does not directly present git powers to everyone using it,
+Phobos provides many useful features that make it a git winning tool. If you
+put the export folder of your Phobos Blender model under git surveillance, you can
+make use of these things amongst others:
+
+- diffing different export versions (URDF, SDF, SMURF) against each other
+- use branches for different configurations
+- edit the README.md from within Blender
+
+> **Warning**: Blender files are binary and thus cannot be diffed by git. It
+> has been good practice to keep the blender file in the master branch (growing
+> on and on) and only switching to different export branches to have the
+> different model versions ready to checkout.
+
 ### Phobos and MARS
 
 Phobos was originally developed to create models for MARS, a realtime physics

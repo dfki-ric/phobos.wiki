@@ -43,11 +43,9 @@ represents multiple output objects, type-specific information is encoded with
 a corresponding prefix. For instance, joint-specific information such as the
 maximum effort and velocity of the joint get encoded as `joint/maxeffort` and
 `joint/maxvelocity` respectively. This information will only be written to the
-joint, but not to the link.
-
-Similarly, adding a custom property `material/...` to a material of a visual
-object will result in that property being written to the material data of the
-SMURF model.
+joint, but not to the link. Similarly, adding a custom property `material/...`
+to a material of a visual object will result in that property being written to
+the material data of the SMURF model.
 
 Finally, there is **custom information**. Any custom property named in the
 format `category/property` where category is not one of the phobostypes
@@ -70,16 +68,20 @@ A common use case for Phobos in the ROS world might be to import an existing
 URDF, edit the model, and export it again. This works in principle, but you
 will find that Phobos will make a number of changes to your URDF file, as it is
 essentially digested upon import and created completely from scratch (i.e. from
-the Blender scene) upon export. As of version 0.5, we have not tested this use
-case extensively and there may be some changes that you don't want in your
-model. To name but two, visual and collision elements will always be given
-a name and it might be that some joint axes are defined explicitly which were
-previously defined implicitly via the orientation of the joint. We have not
-invested a lot of time in dealing with such inconsistencies as for the moment,
-our standard use case is to create a robot in Blender and then export it in
-URDF, thus using URDF mostly downstream from Blender. Please report any issues
-arising from using Phobos to edit existing URDF files and we will try to take
-care of them.
+the Blender scene) upon export. This means there may be some changes that you
+don't want in your model. To name but two, visual and collision elements will
+always be given a name and it might be that some joint axes are defined
+explicitly which were previously defined implicitly via the orientation of the
+joint.
+
+However, this can be resolved by using a git maintained export directory and
+checking the changes in your model before commiting.
+
+Our standard use case is to create a robot in Blender and then export it in
+URDF, thus using URDF mostly downstream from Blender. We have tried our best to
+eliminate the inconsistencies, but presumably we are still not finished. Please
+report any issues arising from using Phobos to edit existing URDF files and we
+will try to take care of them.
 
 ### Mesh filenames
 
