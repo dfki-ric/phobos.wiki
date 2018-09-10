@@ -6,20 +6,20 @@
 
 ## Getting Started
 - [Installation](Installation)
-- [First Steps](First%20Steps)
+- [First Steps](First-Steps)
 - [Video-Tutorial](Video-Tutorial)
-- [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
+- [Walkthrough: How to Build a Robot](Modeling-Walkthrough)
 - [FAQ](FAQ)
 
 ### Editing Robot Models
-- [Kinematic Skeleton](Kinematic%20Skeleton)
+- [Kinematic Skeleton](Kinematic-Skeleton)
 - [Collisions](Collisions)
-- [Mass and Inertia](Mass%20and%20Inertia)
+- [Mass and Inertia](Mass-and-Inertia)
 - [Motors](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
-- [Model Optimization](Model%20Optimization)
-- [Model Validation](Model%20Validation)
+- [Model Optimization](Model-Optimization)
+- [Model Validation](Model-Validation)
 
 ## Scenes
 - [Structure of Scenes](Scenes)
@@ -27,17 +27,17 @@
 - [Heightmaps](Heightmap)
 
 ## Concepts & Reference
-- [Structure of Robot Models in Phobos](Structure%20of%20Robot%20Models)
-- [Internal Robot Representation](Robot%20Dictionary)
+- [Structure of Robot Models in Phobos](Structure-of-Robot-Models)
+- [Internal Robot Representation](Robot-Dictionary)
 - [Formats](Formats)
-- [Blender Basics](Blender%20Basics)
-- [Phobos GUI](Phobos%20GUI)
+- [Blender Basics](Blender-Basics)
+- [Phobos GUI](Phobos-GUI)
 - [List of Operators](Operators)
 
 ## Import and Export
 - [Importing](Import)
 - [Importing from CAD](Import#CAD)
-- [Importing MARS Scenes](Import#MARS%20Scenes)
+- [Importing MARS Scenes](Import#mars-scenes)
 - [Export](Export)
 
 ## Scripting
