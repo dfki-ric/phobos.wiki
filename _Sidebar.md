@@ -1,18 +1,11 @@
-<<<<<<< HEAD
 ![Phobos](https://github.com/dfki-ric/phobos/wiki/img/phobos_logo_small.png)
-=======
-![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
->>>>>>> phobosV1
 
 **TODOL all**
 - [Home](Home)
 
 ## Getting Started
 - [Installation](Installation)
-<<<<<<< HEAD
 - [First Steps](First%20Steps)
-=======
->>>>>>> phobosV1
 - [Walkthrough: How to Build a Robot](Modeling%20Walkthrough)
 - [FAQ](FAQ)
 
@@ -23,11 +16,7 @@
 - [Motors](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
-<<<<<<< HEAD
-- [Performance Optimization](Performance%20Optimization)
-=======
 - [Model Optimization](Model%20Optimization)
->>>>>>> phobosV1
 - [Model Validation](Model%20Validation)
 
 ## Scenes
