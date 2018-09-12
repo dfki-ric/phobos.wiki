@@ -16,6 +16,8 @@ with the orientation of the selected visuals:
 
 ![addlinks_selected_objects](img/kinematicskeleton/addlink_selected_objects.png)
 
+*Adding a link with selected objects enables other options to choose from.*
+
 <<<<<<< HEAD:Kinematic-Skeleton.md
 The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see [here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)`.
 =======
