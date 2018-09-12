@@ -8,7 +8,7 @@ issues](https://github.com/dfki-ric/phobos/issues/new) if you encounter
 problems. If you prefer a stable version, choose the latest `release` version,
 which we continue to support with bug fixes.
 
-![Git structure of Phobos](img/installation/phobos_gitsructure.png)
+![Git structure of Phobos](img/installation/phobos_gitstructure.png)
 *The basic structure of the Phobos repository.*
 
 ## Dependencies
