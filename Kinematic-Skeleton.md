@@ -5,7 +5,7 @@ location (**LMB** or 3D Cursor values displayed in the transform panel to the
 right of the 3D view), create a Blender *armature* and set the *phobostype* to
 'link'. It's however easier to use Phobos' `Create Link(s)` operator for that.
 
-![addlinks_3dcursor](img/kinematicskeleton/addlinks_3dcursor.png)
+![addlinks_3dcursor](img/kinematicskeleton/addlink_3dcursor.png)
 
 *Adding a link at the 3D cursor position*
 
@@ -14,7 +14,7 @@ at the origins of selected visual objects (choose `selected objects` for
 'location' in the operator menu). This will place links in the position and
 with the orientation of the selected visuals:
 
-![addlinks_selected_objects](img/kinematicskeleton/addlinks_selected_objects.png)
+![addlinks_selected_objects](img/kinematicskeleton/addlink_selected_objects.png)
 
 <<<<<<< HEAD:Kinematic-Skeleton.md
 The problem here is that not all links are placed sensibly. As they not only represent the reference frames for links, but also the positions of joints between the links (see [here](Structure%20of%20Robot%20Models#links-joints-armatures-and-bones)), it is not always helpful to directly parent the objects to the newly created links using the `parent object(s)`.
