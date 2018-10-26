@@ -15,20 +15,21 @@
 - [Kinematic Skeleton](Kinematic-Skeleton)
 - [Collisions](Collisions)
 - [Mass and Inertia](Mass-and-Inertia)
-- [Motors](Motors)
+- [Motors and Controllers](Motors)
 - [Sensors](Sensors)
 - [Lights](Lights)
 - [Model Optimization](Model-Optimization)
 - [Model Validation](Model-Validation)
 
 ## Scenes
-- [Structure of Scenes](Scenes)
+- [SMURF and SMURFS](smurf)
 - [Robot Poses](Poses)
 - [Heightmaps](Heightmap)
 
 ## Concepts & Reference
 - [Structure of Robot Models in Phobos](Structure-of-Robot-Models)
 - [Internal Robot Representation](Robot-Dictionary)
+- [Adding Default Definitions](DefaultAnnotations)
 - [Formats](Formats)
 - [Blender Basics](Blender-Basics)
 - [Phobos GUI](Phobos-GUI)
