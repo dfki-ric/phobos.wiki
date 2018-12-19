@@ -1,116 +1,173 @@
 = Files =
-* [o] check filelist
-  * [o] Baking.md
-    * [X] Corrected file
-    * [ ] Write text (currently incomplete)
-  * [X] Blender Basics.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [X] Check links
-  * [.] Collisions.md
-    * [X] Corrected file
-    * [ ] Update image
-  * [X] Contributing.md
-    * [X] Corrected file
-    * [X] Check links
-  * [.] Export.md
-    * [X] Corrected file
-    * [ ] Check new links
-    * [ ] Usecase URDF import, Blender, export tested since version 0.5?
-  * [O] FAQ.md
-    * [X] Corrected file
-    * [X] Additional topics:
-      * [X] Report issues.
-      * [X] Question not listed? Ask us at...
-      * [X] How to install phobos?
-    * [X] Open TODOs
-    * [ ] Check links
-  * [.] Formats.md
-    * [X] Corrected file
-    * [ ] Update format list and check twice
-  * [X] Heightmap.md
-    * [X] Corrected file
-    * [X] Open TODOs
-  * [O] Home.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [X] Move Introduction stuff to own file (About Phobos)
-    * [ ] Check links
-  * [X] Import and Export.md
-    * [X] Why is this on its own page? Move stuff.
-    * [X] Delete file
-  * [X] Import.md
-    * [X] Corrected file
-    * [X] Open TODOs
-  * [X] Installation.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [X] Check links
-  * [o] Kinematic Skeleton.md
-    * [X] Corrected file
-    * [ ] Update images with new robot
-    * [X] Open TODOs
-    * [ ] Check links
-  * [X] Lights.md
-    * [X] Corrected file
-  * [X] Mass-and-Inertia.md
-    * [X] Corrected file
-    * [X] Open TODOs
-  * [X] Modeling Troubleshooting.md
-    * [X] Empty... Delete it.
-  * [.] Modeling Walkthrough.md
-    * [X] Corrected file
-    * [ ] Update images
-    * [ ] Check links
-  * [X] Model Optimization.md
-    * [X] Corrected file
-    * [X] Open TODOs
-  * [.] Model Validation.md
-    * [X] Corrected file
-    * [ ] Check links
-  * [.] Motors.md
-    * [X] Corrected file
-    * [ ] Add image and operator explanation
-  * [.] Operators.md
-    * [X] Corrected file
-    * [ ] Write more detail about create links
-    * [ ] Write text about mimic joint
-    * [ ] Write text about syncing masses
-    * [ ] Check links
-  * [o] Phobos GUI.md
-    * [X] Corrected file
-    * [ ] Check links
-  * [o] Poses.md
-    * [X] Corrected file
-    * [ ] Check images
-  * [.] Robot Dictionary.md
-    * [X] Corrected file
-    * [ ] Check links
-  * [o] Scenes.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [ ] Check links
-  * [o] Scripting.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [ ] Check images
-    * [ ] Check links
-  * [X] Sensors.md
-    * [X] Corrected file
-    * [X] Open TODOs
-  * [o] _Sidebar.md
-    * [X] Corrected file
-    * [X] Open TODOs
-    * [ ] Check links
-  * [o] SMURF Scenes.md
-    * [X] Corrected file
-    * [ ] Combine with Scenes.md
-    * [ ] Create graph of how EntityFactories are used
-    * [X] Open TODOs
-  * [.] Structure of Robot Models.md
-    * [X] Corrected file
-    * [ ] Check images
-    * [ ] Check links
-  * [X] Visuals and Materials.md
-    * [X] Empty file. Write something?
-    * [X] File removed. Create one when materials are included properly
+== Baking.md ==
+  * [✓] Corrected file
+  * [✓] removed file, as empty
+
+== Blender-Basics.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== Collisions.md ==
+  * [ ] Corrected file
+  * [ ] Update image
+
+== Contributing.md ==
+  * [ ] Corrected file
+  * [ ] Check links
+
+== DefaultAnnotations.md ==
+  * [ ] Check file
+
+== Export.md ==
+  * [ ] Corrected file
+  * [ ] Check new links
+  * [ ] Usecase URDF import, Blender, export tested since version 0.5?
+
+== FAQ.md ==
+  * [ ] Corrected file
+  * [ ] Additional topics:
+    * [ ] Report issues.
+    * [ ] Question not listed? Ask us at...
+    * [ ] How to install phobos?
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== First-Steps.md ==
+  * [ ] check file
+
+== _Footer ==
+  * [ ] check file
+
+== Formats.md ==
+  * [ ] Corrected file
+  * [ ] Update format list and check twice
+
+== Geometries.md ==
+  * [ ] check file
+  * [ ] check links
+
+== Heightmap.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+
+== Groups-and-Chains.md ==
+  * [ ] check file
+  * [ ] check links
+
+== Heightmaps ==
+  * [ ] check file
+  * [ ] check links
+
+== Home.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Move Introduction stuff to own file (About Phobos)
+  * [ ] Check links
+
+== Import.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+
+== Installation.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== Kinematic-Skeleton.md ==
+  * [ ] Corrected file
+  * [ ] Update images with new robot
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== Lights.md ==
+  * [ ] Corrected file
+
+== Mass-and-Inertia.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+
+== Modeling-Walkthrough.md ==
+  * [ ] Corrected file
+  * [ ] Update images
+  * [ ] Check links
+
+== Model-Validation.md ==
+  * [ ] Corrected file
+  * [ ] Check links
+
+== Motors.md ==
+  * [ ] Corrected file
+  * [ ] Add image and operator explanation
+
+== Operators.md ==
+  * [ ] Corrected file
+  * [ ] Write more detail about create links
+  * [ ] Write text about mimic joint
+  * [ ] Write text about syncing masses
+  * [ ] Check links
+
+== Performance-Optimization ==
+  * [ ] check file
+  * [ ] check links
+
+== Phobos GUI.md ==
+  * [ ] Corrected file
+  * [ ] Check links
+
+== Phobos-habitat.md ==
+  * [✓] Updated file
+  * [✓] links tested
+  * [ ] create mindmap of other programs, with Phobos centered
+
+== Poses.md ==
+  * [ ] Corrected file
+  * [ ] Check images
+
+== Robot Dictionary.md ==
+  * [ ] Corrected file
+  * [ ] Check links
+
+== Scenes.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== Scripting.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Check images
+  * [ ] Check links
+
+== Sensors.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+
+== _Sidebar.md ==
+  * [ ] Corrected file
+  * [ ] Open TODOs
+  * [ ] Check links
+
+== SMURF-Scenes.md ==
+  * [ ] Corrected file
+  * [ ] Combine with Scenes.md
+  * [ ] Create graph of how EntityFactories are used
+  * [ ] Open TODOs
+
+== Structure-of-Robot-Models.md ==
+  * [ ] Corrected file
+  * [ ] Check images
+  * [ ] Check links
+
+== Troubleshooting.md ==
+  * [ ] check file
+  * [ ] check links
+
+== Video-Tutorial.md ==
+  * [ ] check file
+  * [ ] insert youtube video
+  * [ ] check links
+
+== Workflow.md ==
+  * [ ] check file
+  * [ ] check links
