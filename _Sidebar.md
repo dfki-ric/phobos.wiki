@@ -1,6 +1,5 @@
 ![Phobos](img/phobos_logo_small.png)
 
-**TODOL all**
 - [Home](Home)
 - [Phobos' habitat](Phobos-habitat)
 
