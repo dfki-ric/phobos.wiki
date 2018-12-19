@@ -28,7 +28,7 @@
 ## Concepts & Reference
 - [Structure of Robot Models in Phobos](Structure-of-Robot-Models)
 - [Internal Robot Representation](Robot-Dictionary)
-- [Adding Default Definitions](DefaultAnnotations)
+- [Adding custom definitions](Adding-custom-definitions)
 - [Formats](Formats)
 - [Blender Basics](Blender-Basics)
 - [Phobos GUI](Phobos-GUI)
