@@ -1,6 +1,6 @@
 <!-- Fully checked on 19/12/18 -->
 
-## Getting Started
+## Getting Started with Blender
 
 ### Blender Documentation
 
