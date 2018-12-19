@@ -1,6 +1,9 @@
 = Files =
 == Adding-custom-definitions.md ==
-  * [ ] Check file
+  * [✓] Check file
+  * [✓] Check links
+  * [ ] Add parsing flowchart
+  * [ ] Add object screenshot
 
 == Blender-Basics.md ==
   * [✓] Corrected file
