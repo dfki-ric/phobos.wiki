@@ -1,3 +1,20 @@
+<!-- Fully checked on 19/12/18 -->
+
+### Blender
+
+[Blender](https://www.blender.org) is a feature-rich, mature open-source 3D
+modelling and animation software that comes with an extensive and flexible
+Python scripting API. Using this API, it is possible to script almost any
+feature available from the GUI, thus allowing to automate repetitive tasks or
+simplify complex editing procedures.
+
+Phobos is built upon a set of scripts which were originally created to use the
+power of Blender for modelling MARS scenes, i.e. the original scene format used
+in the MARS simulation. With the decision to switch our kinematics
+representation to URDF and embed it in a new hierarchical format to store all
+other relevant information, we also decided to harness the power of Blender and
+create a fully-fledged add-on with its own GUI for Blender.
+
 ### Phobos and git
 
 Although Phobos does not directly present git powers to everyone using it,
@@ -72,18 +89,3 @@ features and custom scripts, that have reached a complexity, Phobos can not
 functionality (links, visuals, collisions, sensors, inertias etc.) is
 implemented. More can be included if there is sufficient interest from
 the community to support further development.
-
-### Blender
-
-[Blender](https://www.blender.org) is a feature-rich, mature open-source 3D
-modelling and animation software that comes with an extensive and flexible
-Python scripting API. Using this API, it is possible to script almost any
-feature available from the GUI, thus allowing to automate repetitive tasks or
-simplify complex editing procedures.
-
-Phobos is built upon a set of scripts which were originally created to use the
-power of Blender for modelling MARS scenes, i.e. the original scene format used
-in the MARS simulation. With the decision to switch our kinematics
-representation to URDF and embed it in a new hierarchical format to store all
-other relevant information, we also decided to harness the power of Blender and
-create a fully-fledged add-on with its own GUI for Blender.

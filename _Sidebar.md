@@ -1,8 +1,8 @@
-![Phobos](https://github.com/dfki-ric/phobos/wiki/img/phobos_logo_small.png)
+![Phobos](img/phobos_logo_small.png)
 
 **TODOL all**
 - [Home](Home)
-- [About](About)
+- [Phobos' habitat](Phobos-habitat)
 
 ## Getting Started
 - [Installation](Installation)
