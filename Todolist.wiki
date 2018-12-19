@@ -1,4 +1,7 @@
 = Files =
+== Adding-custom-definitions.md ==
+  * [ ] Check file
+
 == Blender-Basics.md ==
   * [✓] Corrected file
   * [✓] Check links
@@ -10,9 +13,6 @@
 == Contributing.md ==
   * [ ] Corrected file
   * [ ] Check links
-
-== DefaultAnnotations.md ==
-  * [ ] Check file
 
 == Export.md ==
   * [ ] Corrected file
