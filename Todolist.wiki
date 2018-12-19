@@ -1,12 +1,7 @@
 = Files =
-== Baking.md ==
-  * [✓] Corrected file
-  * [✓] removed file, as empty
-
 == Blender-Basics.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Check links
 
 == Collisions.md ==
   * [ ] Corrected file

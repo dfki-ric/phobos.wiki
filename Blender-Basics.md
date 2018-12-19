@@ -1,3 +1,5 @@
+<!-- Fully checked on 19/12/18 -->
+
 ## Getting Started
 
 ### Blender Documentation
@@ -14,6 +16,9 @@ Don't worry, Blender is a really powerful piece of software and can seem
 daunting for a beginner, but the functions you really need to know to use it
 for your robot modelling purposes are comparably limited.
 
+> Remember, that Phobos 1.0 uses Blender 2.79. This is important when searching
+> for documentation, as there have been some great changes in Blender 2.8. These
+> will be incorporated in the next Phobos release.
 
 ### Blender's Startup Scene
 
@@ -108,8 +113,9 @@ scene.
 
 The local matrix defines the transformation from the parent world transform to
 the child world transform. Consequently, if the local matrix of a child is
-applied to its basis, it would reside at its parent's origin. Likewise, if you
-move an object in relation to its parent, this matrix will get updated.
+applied to its basis point, this point would then reside at its parent's
+origin. Likewise, if you move an object in relation to its parent, this matrix
+will get updated.
 
 ### matrix_world
 
@@ -142,7 +148,6 @@ derive the parent inverse.
   world
 - *matrix_parent_inverse*: the inverse of the parent's world transform at time
   of parenting
-
 
 ### Utility function
 
