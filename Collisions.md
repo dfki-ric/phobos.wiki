@@ -2,9 +2,12 @@
 
 Collision objects in Phobos are basic meshes of `collision` phobostype. Basically,
 you can use any mesh (be it CAD data or a simple cube) to represent a collision object.
+
 It is important though, that the actual collision **type** is determined by
 *Define Geometry*, which allows you to set a collision box for an ever complex
 mesh or handle a simple sphere as a mesh collision.
+
+![Edit collision groups in Phobos](img/collisions/define_geometry.png)
 
 Collision objects just need two steps to be configured properly: *Set
 Phobostype* (to `collision`) and *Define Geometry* (at your liking).
