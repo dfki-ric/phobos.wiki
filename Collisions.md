@@ -7,7 +7,7 @@ It is important though, that the actual collision **type** is determined by
 *Define Geometry*, which allows you to set a collision box for an ever complex
 mesh or handle a simple sphere as a mesh collision.
 
-![Edit collision groups in Phobos](img/collisions/define_geometry.png)
+![Defining the geometry of a box collision object](img/collisions/define_geometry.png)
 
 Collision objects just need two steps to be configured properly: *Set
 Phobostype* (to `collision`) and *Define Geometry* (at your liking).
