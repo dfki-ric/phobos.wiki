@@ -18,12 +18,12 @@ Additional features include adjustments of the collision groups.
 
 The **Set Collision Group** button allows to select multiple layers of objects
 with which an object can collide. Clicking the respective fields, the bits of
-the underlying  collision bitmask are flipped which gets exported to SMURF.
+the underlying  collision bitmask are flipped.
 
 ![Edit collision groups in Phobos](img/collisions/edit_collision_groups.png)
 
 Phobos uses Blender's existing functionality to define collision groups for
-physics simulation. Thus its operator simply displays the collision 'layers'
+physics simulation. Thus, its operator simply displays the collision 'layers'
 that can be found in the *Physics* tab of the Properties GUI area:
 
 ![Collision groups in Blender](img/collisions/physics_collision_groups.png)
