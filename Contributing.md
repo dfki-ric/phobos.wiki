@@ -15,5 +15,4 @@ us pull requests, please feel free to create
 propose new features, or jump in the ongoing discussions.
 
 After checking on these pages and getting prepared, you are ready to dive into
-[contribution to
-Phobos](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md).
+[contribution to Phobos](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md).

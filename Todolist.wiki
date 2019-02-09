@@ -10,12 +10,12 @@
   * [✓] Check links
 
 == Collisions.md ==
-  * [ ] Corrected file
-  * [ ] Update image
+  * [✓] Corrected file
+  * [✓] Update image
 
 == Contributing.md ==
-  * [ ] Corrected file
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Check links
 
 == Export.md ==
   * [ ] Corrected file
@@ -80,6 +80,7 @@
 
 == Lights.md ==
   * [ ] Corrected file
+  * [ ] Do we need this? Are lights exported?
 
 == Mass-and-Inertia.md ==
   * [ ] Corrected file
@@ -156,6 +157,7 @@
   * [ ] Corrected file
   * [ ] Check images
   * [ ] Check links
+  * [ ] where do we save what information?
 
 == Troubleshooting.md ==
   * [ ] check file
