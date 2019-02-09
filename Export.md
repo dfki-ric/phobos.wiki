@@ -42,12 +42,12 @@ subfolders within the `exportfolder/meshes` directory.
 
 ## Custom property handling in SMURF
 
-When exporting a model to SMURF, it is not intrinsically obvious what to do
+When exporting a model to **SMURF**, it is not intrinsically obvious what to do
 with all the custom properties defined in the model's objects. This is why we
-introduced a _category system_ in the names of custom properties.
+introduced a *category system* in the names of custom properties.
 
-Generally speaking, custom properties with **simple names** such as 'level' or
-'left_side' are simply ignored by the export operator. This is so you may
+Generally speaking, custom properties with **simple names** such as `level` or
+`left_side` are simply ignored by the export operator. This is so you may
 define custom properties to be used only in Blender, for instance in
 custom-made scripts. There are a few exceptions to this rule, like the
 predefined `phobostype` property. However, in general, plain simple properties
@@ -67,8 +67,8 @@ the material data of the SMURF model.
 Finally, there is **custom information**. Any custom property named in the
 format `category/property` where category is not one of the phobostypes
 associated with an object, will get written to a custom YAML file of the SMURF
-output named *'category.yml'*. This file will contain a list of dictionaries
-called 'category', with every dictionary having 2+n items: *name* and *type* of
+output named `category.yml`. This file will contain a list of dictionaries
+called `category`, with every dictionary having 2+n items: *name* and *type* of
 the object, as well as n entries named after the specified properties,
 containing the respective values. Thus, custom properties of the same category
 defined in any object of a robot model will end up in the same YAML file.
@@ -82,7 +82,7 @@ to avoid problems.
 ### URDF formatting and naming
 
 A common use case for Phobos in the ROS world might be to import an existing
-URDF, edit the model, and export it again. This works in principle, but you
+**URDF**, edit the model, and export it again. This works in principle, but you
 will find that Phobos will make a number of changes to your URDF file, as it is
 essentially digested upon import and created completely from scratch (i.e. from
 the Blender scene) upon export. This means there may be some changes that you
@@ -93,20 +93,20 @@ joint.
 
 However, this can be resolved by using a git maintained [export
 directory](About#phobos-and-git) and checking the changes in your model before
-commiting.
+committing.
 
 Our standard use case is to create a robot in Blender and then export it in
-URDF, thus using URDF mostly downstream from Blender. We have tried our best to
-eliminate the inconsistencies, but presumably we are still not finished. Please
-report any issues arising from using Phobos to edit existing URDF files and we
-will try to take care of them.
+**URDF**, thus using URDF mostly downstream from Blender. We have tried our
+best to eliminate the inconsistencies, but presumably we are still not
+finished. Please report any issues arising from using Phobos to edit existing
+URDF files and we will try to take care of them.
 
 ### Mesh filenames
 
 If the custom property `filename` exists in a visual or collision object and
-the object is of `geometry/type` mesh, then that filename is written to the
-URDF output, but the mesh is not exported even if the other meshes are. The
-reason for this behavior is that it allows to import an existing URDF, make
+the object is of `geometry/type` *mesh*, then that filename is written to the
+**URDF** output, but the mesh is not exported even if the other meshes are. The
+reason for this behaviour is that it allows to import an existing URDF, make
 some changes and export it without overwriting existing meshes - consequently
 filenames of meshes are written in this custom property upon import. Thus, if
 your particular desire is to edit the actual mesh and you would like to do so
@@ -114,9 +114,9 @@ your particular desire is to edit the actual mesh and you would like to do so
 
 ### Object prefixes (URDF) <a name="objectprefixes"></a>
 
-It is perfectly acceptable in URDF to give a link, a joint and a sensor all the
-same name, 'camera' for instance. URDF does not run into conflicts here as
-objects of different types exist in their mutual exclusive type spaces. When
+It is perfectly acceptable in **URDF** to give a link, a joint and a sensor all
+the same name, `camera` for instance. **URDF** does not run into conflicts here
+as objects of different types exist in their mutual exclusive type spaces. When
 trying to represent all these objects in Blender, the obvious problem occurs
 that suddenly several objects may be supposed to have the same name. Blender
 quite creatively deals with this by attaching `.xyz` to the name of an object

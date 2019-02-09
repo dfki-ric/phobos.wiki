@@ -18,9 +18,9 @@
   * [✓] Check links
 
 == Export.md ==
-  * [ ] Corrected file
+  * [✓] Corrected file
   * [ ] Check new links
-  * [ ] Usecase URDF import, Blender, export tested since version 0.5?
+  * [ ] remove weird link @ object prefixes
 
 == FAQ.md ==
   * [ ] Corrected file
