@@ -91,6 +91,10 @@
   * [ ] Update images
   * [ ] Check links
 
+== Model-Information.md ==
+  * [ ] write text about this feature
+  * [ ] add images
+
 == Model-Validation.md ==
   * [ ] Corrected file
   * [ ] Check links

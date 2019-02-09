@@ -1,9 +1,10 @@
 # Exporting a robot model
 
 Model data can be exported with Phobos in a number of [formats](Formats). The
-most important being YAML, URDF, SDF and SMURF.
+most important being **YAML**, **URDF**, **SDF** and **SMURF**.
 
-When finished with editing, you can export either the full model or specific parts.
+When finished with editing, you can export either the full model or specific
+parts.
 
 > Exporting only a subset of the model might lead to unexpected behaviour, as
 > the model hierarchy needs to be considered. To make this easier, use the
@@ -19,19 +20,25 @@ export the meshes every time you export the robot. However, after changing the
 mesh type (which is used to write the file names in the robot description
 formats) you should definitely update the mesh files.
 
-![Exporting a robot model.](img/export/exportmodel_basics.png)
-*Exporting a robot to URDF, SDF and YAML at the same time. The small boxes
-below allow special adjustments for the SDF and OBJ export.*
+> Depending on what you choose, new options in the *Export* panel might show
+> up. E.g. only the *SDF* format will allow you to select the mesh type to
+> link for the *SDF* model.
 
-> Make sure you check the logs for errors or warnings in your model!
+![Exporting a robot model.](img/export/exportmodel_basics.png) *Exporting
+a robot to URDF, SDF and YAML at the same time. The small boxes below allow
+special adjustments for the SDF and OBJ export.*
+
+> Make sure you check the logs for errors or warnings in your model! If you
+> have the [model information](Model-Information) feature active, you can
+> choose to display the error messages within Blender.
 
 After the export is finished you can find the exported files in the specified
 export folder. The formats are split into subfolders (such as
 `exportfolder/sdf` or `exportfolder/urdf`) and the mesh formats are placed in
 subfolders within the `exportfolder/meshes` directory.
 
-Depending on your export format, files may also have been written to somewhere
-else (e.g. the Gazebo model folder).
+> Depending on your export format, files may also have been written to somewhere
+> else (e.g. the Gazebo model folder).
 
 ## Custom property handling in SMURF
 
