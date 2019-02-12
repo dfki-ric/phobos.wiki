@@ -19,8 +19,8 @@
 
 == Export.md ==
   * [✓] Corrected file
-  * [ ] Check new links
-  * [ ] remove weird link @ object prefixes
+  * [✓] Check new links
+  * [✓] remove weird link @ object prefixes
 
 == Export-Configurations.md ==
   * [ ] create content

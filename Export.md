@@ -112,7 +112,7 @@ filenames of meshes are written in this custom property upon import. Thus, if
 your particular desire is to edit the actual mesh and you would like to do so
 *in situ*, you have to delete this custom property before exporting your model.
 
-### Object prefixes (URDF) <a name="objectprefixes"></a>
+### Object prefixes (URDF)
 
 It is perfectly acceptable in **URDF** to give a link, a joint and a sensor all
 the same name, `camera` for instance. **URDF** does not run into conflicts here
