@@ -92,8 +92,8 @@ explicitly which were previously defined implicitly via the orientation of the
 joint.
 
 However, this can be resolved by using a git maintained [export
-directory](About#phobos-and-git) and checking the changes in your model before
-committing.
+directory](Phobos-habitat#phobos-and-git) and checking the changes in your
+model before committing.
 
 Our standard use case is to create a robot in Blender and then export it in
 **URDF**, thus using URDF mostly downstream from Blender. We have tried our
