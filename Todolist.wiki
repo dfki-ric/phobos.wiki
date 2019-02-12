@@ -27,13 +27,13 @@
   * [ ] add screenshots
 
 == FAQ.md ==
-  * [ ] Corrected file
-  * [ ] Additional topics:
-    * [ ] Report issues.
-    * [ ] Question not listed? Ask us at...
-    * [ ] How to install phobos?
-  * [ ] Open TODOs
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Additional topics:
+    * [✓] Report issues.
+    * [✓] Question not listed? Ask us at...
+    * [✓] How to install phobos?
+  * [✓] Open TODOs
+  * [✓] Check links
 
 == First-Steps.md ==
   * [ ] check file
