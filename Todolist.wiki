@@ -62,10 +62,9 @@
   * [ ] check links
 
 == Home.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
-  * [ ] Move Introduction stuff to own file (About Phobos)
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Open TODOs
+  * [✓] Check links
 
 == Import.md ==
   * [ ] Corrected file
