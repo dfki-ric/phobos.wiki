@@ -1,3 +1,5 @@
+<!-- Fully checked on 26/02/2019 -->
+
 # Exporting a robot model
 
 Model data can be exported with Phobos in a number of [formats](Formats). The

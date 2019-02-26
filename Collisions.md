@@ -1,3 +1,5 @@
+<!-- Fully checked on 26/02/2019 -->
+
 ## Collision objects in Phobos
 
 Collision objects in Phobos are basic meshes of `collision` phobostype. Basically,

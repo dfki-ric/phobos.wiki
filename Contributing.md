@@ -1,3 +1,5 @@
+<!-- Fully checked on 26/02/2019 -->
+
 If you would like to contribute to Phobos, it's best if you first familiarize
 yourself with the [Blender Basics](Blender-Basics) in general, as we rely on
 its functionality a lot in our code. For instance, some operations such as
