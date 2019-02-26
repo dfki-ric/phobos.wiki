@@ -1,8 +1,9 @@
-> *IMPORTANT NOTE* (September 10, 2018)
->
-> This wiki is under restructure for release 1.0.
-> Expect bugs and ugly formatting.
+<!-- Fully checked on 26/02/2019 -->
+
+> This wiki is under restructure after release 1.0 "Capricious Choutengan".
+> Expect bugs and ugly formatting. We are working on this!
 > To view the old release 0.8 wiki, checkout the `release-0.8` branch from this wiki git.
+> February 2019
 
 **Welcome to the Phobos Wiki!**
 
@@ -11,11 +12,11 @@ simplifies creating and editing robot models and environments to be used in
 different simulation frameworks (such as the [MARS
 simulation](https://github.com/rock-simulation/MARS) or
 [Gazebo](http://gazebosim.org/)). Specifically, Phobos allows the user to
-create URDF files as well as _SMURF_ robot descriptions in a visual,
+create **URDF** or **SDF** files as well as **SMURF** robot descriptions in a visual,
 interactive user interface, providing a number of import and export options.
 See the list of [supported formats](Formats).
 
-### Mission Statement <a name="mission"></a>
+### Mission Statement
 Creating adequate simulation models of a robot is a difficult task that
 especially in the world of open-source and research oftentimes comes down to
 editing complex custom description text files in cumbersome formats by hand.
@@ -44,12 +45,13 @@ Also, if you have the opinion something in the wiki should be more precise,
 less poorly written etc., feel free to help us with the documentation. There
 are always more use-cases, topics and examples to be covered!
 
-Note that you can find the code documentation on our [GitHub Page](http://dfki-ric.github.io/phobos/).
+Note that you can find the code documentation on our [GitHub
+Page](http://dfki-ric.github.io/phobos/).
 
 ## Next steps
  * [Install Phobos](Installation).
  * Learn how to [configure Phobos](First-Steps).
- * Read the [introduction to Phobos and Blender](About).
+ * Read the [introduction to Phobos and Blender](Blender-Basics).
  * Watch the [video tutorial](Video-Tutorial).
  * Read the [walkthrough on how to build a robot](Modeling-Walkthrough).
  * Check the [FAQ](FAQ) for some special questions.
