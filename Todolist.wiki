@@ -36,7 +36,9 @@
   * [✓] Check links
 
 == First-Steps.md ==
-  * [ ] check file
+  * [✓] check file
+  * [✓] update images?
+  * [✓] add image for draw model information in Blender
 
 == _Footer ==
   * [ ] check file
