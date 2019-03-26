@@ -53,7 +53,10 @@ rotating mode around **Y**, you can turn your joint around its axis:
 
 ![testwalker_turn_head](img/tutorials/basicmodelling/testwalker_turn_head.png)
 
-Note that the long axis of pose bones is always their local Y axis. Using the `Define Joint Constraints` operator, it is possible to specify the constraints defined in URDF, which are then assigned to the joint. These constraint settings can also be edited manually in the displayed tab.
+Note that the long axis of pose bones is always their local Y axis. Using the
+`Define Joint(s)` operator, it is possible to specify the constraints defined
+in URDF, which are then assigned to the joint. These constraint settings can
+also be edited manually in the **Bone Constraints** tab of Blender.
 
 ![testwalker_joint_constraints](img/kinematicskeleton/define_joint.png)
 
