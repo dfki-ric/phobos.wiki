@@ -92,10 +92,14 @@
   * [ ] Corrected file
   * [ ] Open TODOs
 
+== Materials.md ==
+  * [ ] Create page
+  * [ ] Add content
+
 == Modeling-Walkthrough.md ==
-  * [ ] Corrected file
-  * [ ] Update images
-  * [ ] Check links
+  * [✓] Corrected file
+  * [ ] Update images with updated robot
+  * [✓] Check links
 
 == Model-Information.md ==
   * [ ] write text about this feature
