@@ -38,17 +38,18 @@ An example of a motor definition file can be seen here:
 
 ```YAML
 motors:
-    motor_name:                       # Name within phobos
+    # Example motors
+    motor_name:                       # Name of the motor within phobos
         general:                      # General parameters of the motor
             type: super_motor         # Internal motor type, maybe used for simulator
-            shape: resource://dc      # Graphical representation
-            size: 0.2                 # Size of the graphical representation
-            categories:               # Categories of the motor
+            shape: resource://dc      # Graphical representation in Phobos
+            size: 0.2                 # Size of the graphical representation in Phobos
+            categories:               # Category in which the motor will be listed
                 - generic
         controller: super_controller  # Controller used for this controller
         maxSpeed: 3.141               # Default value for the max speed
         maxEffort: 50.0               # Default value for the max effort
-        CustomParameter: Foo          # Additional custom parameters
+        CustomParameter: Foo          # Bar
 ```
 
 ### Controller definitions
@@ -57,15 +58,16 @@ An example of a controller definition can be seen here:
 
 ```YAML
 controllers:
-    pid:                            # Name of the controller
-        general:                    # General information for phobos
-            type: PID               # Controller type
-            shape: resource://pid   # Graphical representation
-            size: 0.2               # Size of the graphical representation
-            categories:             # Categories of the controller
+    # generic controllers
+    pid:                              # Name of the controller within Phobos
+        general:                      # General information for phobos
+            type: PID                 # Controller type
+            shape: resource://pid     # Graphical representation in Phobos
+            size: 0.2                 # Size of the graphical representation in Phobos
+            categories:               # Categories in which the controller will be listed
                 - generic
                 - motor
-        p: 20.0                     # Parameters of the controller (in this case PID)
+        p: 20.0                       # Parameters of the PID
         i: 1.0
         d: 0.1
 ```
@@ -106,4 +108,3 @@ sensors:
                     min_angle: 0.
                     max_angle: 0.
 ```
-
