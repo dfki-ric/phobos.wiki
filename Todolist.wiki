@@ -110,8 +110,8 @@
   * [ ] Write new wiki entry for the model validation
 
 == Motors.md ==
-  * [ ] Corrected file
-  * [ ] Add image and operator explanation
+  * [✓] Corrected file
+  * [✓] Add image and operator explanation
 
 == Operators.md ==
   * [ ] Corrected file
