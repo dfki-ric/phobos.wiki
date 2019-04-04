@@ -106,8 +106,8 @@
   * [ ] add images
 
 == Model-Validation.md ==
-  * [ ] Corrected file
-  * [ ] Check links
+  * [✓] Corrected file
+  * [ ] Write new wiki entry for the model validation
 
 == Motors.md ==
   * [ ] Corrected file
