@@ -154,7 +154,7 @@ exceptions:
   name as its value.
 
 
-- `$selection\_\_NAME`: This tag is mostly the same as a switch statement in other
+- `$selection__NAME`: This tag is mostly the same as a switch statement in other
   languages. If you want to change the substructure depending of the value of
   a specific node just use this tag with the nodes name as NAME. The subnodes
   of this tag should be the possible values you want to decide between. The
