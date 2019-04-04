@@ -44,4 +44,4 @@ A similar approach can be taken to add or edit current controller models within
 `~/phobos/config/defaultControllers.yml`.
 
 For further details see the [custom definition
-section](#Adding-custom-definitions) of this wiki.
+section](Adding-custom-definitions) of this wiki.
