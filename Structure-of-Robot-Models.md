@@ -94,11 +94,13 @@ There still remain some important details, though. While you can create cubes an
 
 ## Inertial Data
 
-<<<<<<< HEAD
-URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia)  section.
-=======
-URDF allows to define the mass, center of mass (COM) and inertia tensor (at the COM) of links. To represent this data, Phobos uses *inertial*  helper objects, which contain the data on mass and inertia explicitly and through their transformation store the COM of a link implicitly. Phobos allows to calculate the link inertia information and thus create the *inertial* objects semi-automatically, as described in the [Mass and Inertia](Mass and Inertia) **TODOL** section.
->>>>>>> phobosV1
+URDF allows to define the mass, center of mass (COM) and inertia tensor (at the
+COM) of links. To represent this data, Phobos uses *inertial*  helper objects,
+which contain the data on mass and inertia explicitly and through their
+transformation store the COM of a link implicitly. Phobos allows to calculate
+the link inertia information and thus create the *inertial* objects
+semi-automatically, as described in the [Mass and Inertia](Mass-and-Inertia)
+section.
 
 ## Motors
 
