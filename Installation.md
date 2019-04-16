@@ -112,6 +112,26 @@ Afterwards, use this command in the commandline to install `yaml`:
 
 Use your favorite package manager or pip to install python-yaml.
 
+### Numpy
+
+#### Linux
+
+After installing `pip` (see the [section above](#PyYAML)) you can use it to
+install the numpy package.
+
+    $ sudo pip3 install numpy
+
+#### Windows
+
+After installing `pip` (see the [section above](#PyYAML)) you can use it to
+install the numpy package.
+
+    $ pip3 install numpy
+
+#### Mac
+
+Use your favorite package manager or pip to install the numpy package.
+
 ### Getting Phobos
 
 To get Phobos, clone its [git repository on GitHub](https://github.com/dfki-ric/phobos):
