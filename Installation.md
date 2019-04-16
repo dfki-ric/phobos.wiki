@@ -132,6 +132,8 @@ install the numpy package.
 
 Use your favorite package manager or pip to install the numpy package.
 
+## Phobos
+
 ### Getting Phobos
 
 To get Phobos, clone its [git repository on GitHub](https://github.com/dfki-ric/phobos):
