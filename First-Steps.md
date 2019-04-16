@@ -7,6 +7,9 @@ it to best serve your needs. For this, open the *User Preferences* once again
 *Add-Ons* tab and navigate to *Phobos* (you might need to search for it), then
 expand its preferences menu.
 
+> You can not use '~' in Phobos paths, instead use the Blender button to find
+> the path you need.
+
 ![Phobos Preferences](img/first-steps/user-prefs_basics.png)
 *The User Preferences of Phobos handle the most important file paths and
 logging settings.*
