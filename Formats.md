@@ -26,6 +26,9 @@ SMURF      | .smurf      |        | x      | consists of URDF and YAML extension
 MARS scene | .scn/.scene | x      |        | the original scene format of the MARS simulation |
 SDF        | .sdf        | x      | x      | the main model format of the Gazebo simulation   |
 
+> Phobos exports some more formats like SRDF, YAML, submechanisms etc. However,
+> as these are not widely known or used, these are not listed here.
+
 ### Scenes
 
 Format    | Extensions | Import | Export | Info                                                    |
