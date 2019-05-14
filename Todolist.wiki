@@ -41,27 +41,18 @@
   * [✓] add image for draw model information in Blender
 
 == _Footer ==
-  * [ ] check file
+  * [✓] check file
 
 == Formats.md ==
-  * [ ] Corrected file
-  * [ ] Update format list and check twice
+  * [✓] Corrected file
+  * [✓] Update format list and check twice
 
 == Geometries.md ==
-  * [ ] check file
-  * [ ] check links
+  * [✓] check file
+  * [✓] check links
 
 == Heightmap.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
-
-== Groups-and-Chains.md ==
-  * [ ] check file
-  * [ ] check links
-
-== Heightmaps ==
-  * [ ] check file
-  * [ ] check links
+  * [✓] Corrected file
 
 == Home.md ==
   * [✓] Corrected file
@@ -69,13 +60,11 @@
   * [✓] Check links
 
 == Import.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
+  * [✓] Corrected file
 
 == Installation.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Check links
 
 == Kinematic-Skeleton.md ==
   * [✓] Corrected file
@@ -85,12 +74,12 @@
   * [✓] Check links
 
 == Lights.md ==
-  * [ ] Corrected file
+  * [✓] Corrected file
   * [ ] Do we need this? Are lights exported?
 
 == Mass-and-Inertia.md ==
-  * [ ] Corrected file
-  * [ ] Open TODOs
+  * [✓] Corrected file
+  * [✓] Open TODOs
 
 == Materials.md ==
   * [ ] Create page
@@ -121,12 +110,12 @@
   * [ ] Check links
 
 == Performance-Optimization ==
-  * [ ] check file
-  * [ ] check links
+  * [✓] check file
+  * [✓] check links
 
 == Phobos GUI.md ==
-  * [ ] Corrected file
-  * [ ] Check links
+  * [✓] Corrected file
+  * [✓] Check links
 
 == Phobos-habitat.md ==
   * [✓] Updated file
