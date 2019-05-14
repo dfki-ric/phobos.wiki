@@ -50,7 +50,7 @@ unzipped executable.
 
 Please note that Phobos has not been extensively tested on Windows. If you
 happen to find any bugs, please open an
-[issue](https://github.com/dfki-ric/phobos/issues/new)
+[issue](https://github.com/dfki-ric/phobos/issues/new).
 
 #### Mac
 
@@ -157,7 +157,7 @@ level directory:
 > versions installed on your system (e.g. for backwards-compatibility) and they
 > use different folders for add-ons. As your answers are saved in a file called
 > `python_dist_packages.conf`, installing Phobos to a different Blender version
-> requires changing or deleting this file.
+> requires changing or deleting this file (prior to a reinstall).
 
     $ python3 setup.py
 
@@ -171,10 +171,10 @@ setup.py` should work. Otherwise, check this
 The installation file will automatically check the required `yaml` installation
 and configure the Phobos installation.
 
-> As an alternative, you can use make to install Phobos:
-> `make init` and `make install`
-> This has not yet been tested thoroughly and uses the `python3` command to run
-> `setup.py`, so make sure it worked properly.
+> As an alternative, you can use [GNU make](https://www.gnu.org/software/make/)
+> to install Phobos: `make init` and `make install` This has not yet been
+> tested thoroughly and uses the `python3` command to run `setup.py`, so make
+> sure it worked properly.
 
 We also recommend to install our Phobos GUI preset which contains only the most
 important Blender screens at startup, so you can get startet way faster. Install
