@@ -98,7 +98,7 @@ version shipped with Blender.
 Run these commands from the commandline to install both `pip` and `yaml`.
 
     $ sudo apt-get install python-pip
-    $ sudo pip3 install PyYaml
+    $ pip3 install PyYaml
 
 
 #### Windows
@@ -119,7 +119,7 @@ Use your favorite package manager or pip to install python-yaml.
 After installing `pip` (see the [section above](#PyYAML)) you can use it to
 install the numpy package.
 
-    $ sudo pip3 install numpy
+    $ pip3 install numpy
 
 #### Windows
 
