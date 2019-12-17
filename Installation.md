@@ -36,7 +36,7 @@ If none of the above methods work to acquire the correct version of Blender, it
 is easy install it locally. This is also a viable solution if you wish to avoid
 custom repositories, keep a system installation with a different version or
 install several versions of Blender in parallel. To do so, simply download
-a tarball from [Blender's website](http://www.blender.org).
+a tarball from [Blender's website](http://www.blender.org) and extract it.
 
 Please note that `glibc` needs to be installed on your system to run Blender
 properly.
@@ -61,76 +61,22 @@ website](http://www.blender.org) and run the unzipped executable.
 
 Blender ships with its own Python 3 environment and different versions of
 Blender use different versions of Python. However, it does not include a number
-of libraries Phobos requires, which is why Phobos extends Blender's Python path
-with the system dist-packages. For compatibility, as Blender 2.79 ships with
-either Python 3.5 or 3.6, you will need to have one of them installed on your
-system.
+of libraries Phobos (namely YAML [YAML](http://www.yaml.org)) requires, which is
+why Phobos will install its dependencies when the setup script is run. This script
+requires Python to be installed.
 
-To find out which version of Python is running in Blender, switch to the
-scripting environment:
+Note that you should install a Python version higher than 3. A guide for installing Python on
+different platforms can be found [here](https://wiki.python.org/moin/BeginnersGuide/Download).
 
-![switch_to_scripting](img/blender/switch_to_scripting.png)
+> If you want to find out which version of Python is running in Blender, switch to the
+> scripting environment:
 
-and check the Python version in the console:
+> ![switch_to_scripting](img/blender/switch_to_scripting.png)
 
-![switch_to_scripting](img/blender/python_version.png)
+> and check the Python version in the console:
 
-Note that you can install the required version alongside your existing one
-(make sure your *python* or *python3* command afterwards still points to the
-version you might need in other contexts). A guide for installing Python on
-different platforms can be found
-[here](https://wiki.python.org/moin/BeginnersGuide/Download).
+> ![switch_to_scripting](img/blender/python_version.png)
 
-### PyYAML
-
-Phobos uses the [YAML](http://www.yaml.org) language for some of its output
-formats and therefore needs the python module `yaml`, The easiest way to
-install is using [pip](https://pypi.python.org/pypi/pip). With multiple Python
-versions installed on your system, you need to make sure to run the correct
-variant of pip, which might be referred to on your system as `pip3`, `pip-3.5`
-or some other expression, depending on your platform.
-
-The following works if the latest version of Python3 is compatible with the
-version shipped with Blender.
-
-#### Linux
-
-Run these commands from the commandline to install both `pip` and `yaml`.
-
-    $ sudo apt-get install python-pip
-    $ pip3 install PyYaml
-
-
-#### Windows
-
-For Windows `pip` installation follow the instructions [here](https://pip.pypa.io/en/stable/installing/).
-Afterwards, use this command in the commandline to install `yaml`:
-
-    $ pip3 install PyYaml
-
-#### Mac
-
-Use your favorite package manager or pip to install python-yaml.
-
-### Numpy
-
-#### Linux
-
-After installing `pip` (see the [section above](#PyYAML)) you can use it to
-install the numpy package.
-
-    $ pip3 install numpy
-
-#### Windows
-
-After installing `pip` (see the [section above](#PyYAML)) you can use it to
-install the numpy package.
-
-    $ pip3 install numpy
-
-#### Mac
-
-Use your favorite package manager or pip to install the numpy package.
 
 ## Phobos
 
@@ -176,6 +122,11 @@ and configure the Phobos installation.
 > tested thoroughly and uses the `python3` command to run `setup.py`, so make
 > sure it worked properly.
 
+The script will ask you for the folder Blender has been installed to. This is
+only required once, as the configuration of your installation will be written to
+the `installation.conf` file. Alternatively, you can use the `--blender` option
+of the setup script to provide the folder on the commandline.
+
 We also recommend to install our Phobos GUI preset which contains only the most
 important Blender screens at startup, so you can get startet way faster. Install
 it with the additional parameter for `setup.py`:
@@ -184,6 +135,8 @@ it with the additional parameter for `setup.py`:
 
 > This might overwrite an existing custom preset, so make sure you keep a backup
 > if you customized Blender earlier.
+
+> If in doubt about the options of the `setup.py` script, just run `python3 setup.py -h`.
 
 ### Activating Phobos in Blender
 
