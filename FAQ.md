@@ -11,6 +11,26 @@ We recommend first reading up on [Blender](Blender-Basics) and then follow our
 [walkthrough of the modelling process](Modeling-Walkthrough) with Phobos. You
 can read up on topics in depth when you're confronted with them along the way.
 
+### How do I cite Phobos?
+
+Phobos was published in the Journal of Open Source Software. You can find the
+publication [here](https://doi.org/10.21105/joss.01326). You might also want
+to check out our citing information in the [README](https://github.com/dfki-ric/phobos#citing).
+
+For convenience, here is the BiBTeX entry:
+
+```
+@article{phobos,
+  title={Phobos: A tool for creating complex robot models},
+  author={von Szadkowski, Kai and Reichel, Simon},
+  journal={Journal of Open Source Software},
+  volume={5},
+  number={45},
+  pages={1326},
+  year={2020}
+}
+```
+
 ### Reading tutorials is sometimes difficult to follow, don't you guys have video tutorials?
 
 We have our video tutorials on this [page](Video-Tutorial).
