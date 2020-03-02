@@ -52,7 +52,7 @@ Please note that Phobos has not been extensively tested on Windows. If you
 happen to find any bugs, please open an
 [issue](https://github.com/dfki-ric/phobos/issues/new).
 
-#### Mac
+#### MacOS
 
 Simply download the zipped version of Blender from [Blender's
 website](http://www.blender.org) and run the unzipped executable.
@@ -61,7 +61,7 @@ website](http://www.blender.org) and run the unzipped executable.
 
 Blender ships with its own Python 3 environment and different versions of
 Blender use different versions of Python. However, it does not include a number
-of libraries Phobos (namely YAML [YAML](http://www.yaml.org)) requires, which is
+of libraries Phobos (namely [YAML](http://www.yaml.org)) requires, which is
 why Phobos will install its dependencies when the setup script is run. This script
 requires Python to be installed.
 
@@ -128,7 +128,7 @@ the `installation.conf` file. Alternatively, you can use the `--blender` option
 of the setup script to provide the folder on the commandline.
 
 We also recommend to install our Phobos GUI preset which contains only the most
-important Blender screens at startup, so you can get startet way faster. Install
+important Blender screens at startup, so you can get started way faster. Install
 it with the additional parameter for `setup.py`:
 
     $ python3 setup.py --startup-preset
@@ -137,6 +137,48 @@ it with the additional parameter for `setup.py`:
 > if you customized Blender earlier.
 
 > If in doubt about the options of the `setup.py` script, just run `python3 setup.py -h`.
+
+#### MacOS
+
+Gathering the information where to install Phobos might be a bit tricky on macOS.
+
+Our intended way to install Phobos is with the python installation script, because
+this makes use of the Blender internal python and we do not need to mess with paths.
+
+  - When asked for the Blender installation folder check out the path below. It
+    should contain a subfolder with the Blender version you are using (e.g.
+    2.79). Provide the path below to continue installation.
+    `/Applications/Blender/blender.app/Contents/Resources`
+  - The setup script will install pip and yaml using the internal Blender
+    Python.
+  - it might happen, that the Blender executable will not be found by the
+    script, but for now it is not really needed, so you can ignore this
+    warning. (In case you want to set it, just edit the `installation.conf`
+    file after the setup script finishes and rerun it. Most likely you will
+    find the executable here:
+    `/Applications/Blender/blender.app/Contents/MacOS/blender`)
+
+> A workaround to the automatic installation is to create the 'installation.conf' manually
+> within the Phosos folder containing the following information:
+
+>    dist_package_path
+>    path_where_to_find_blender_addons
+>    python_executable
+>    blender_executable
+>    python_version
+>    blender_version
+
+> *An example and maybe regular MacOS configuration is:*
+
+>    /Applications/Blender/blender.app/Contents/Resources/python/lib/python3.5/site-packages # Python package installation path
+>    /Applications/Blender/blender.app/Contents/Resources # Blender installation path
+>    /Applications/Blender/blender.app/Contents/Resources/2.79/python/bin/python3.5m # python executable
+>    /Applications/Blender/blender.app/Contents/Resources/MacOS/blender # Blender executable
+>    3.5 # Python version
+>    2.79 # Blender version
+
+> Note, however that this might not be supported in the future.
+
 
 ### Activating Phobos in Blender
 
