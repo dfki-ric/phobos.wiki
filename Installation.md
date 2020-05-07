@@ -15,47 +15,10 @@ which we continue to support with bug fixes.
 
 ### Blender
 
-As of release 0.8 of Phobos, we only support Blender 2.79. This means it will
-not function properly any more for older Blender versions and might not
-function with later versions; Blender 2.8 is expected to include major changes
-that will not be compatible with Phobos.
+As of release 1.0 of Phobos, we **only support Blender 2.79b**. This is an older version of Blender that can easily be obtained from [Blender's website](http://www.blender.org) and installed locally by unpacking the zip/tarball. This method will work on any operating system supported by Blender. At the time of writing (May 2020), this is the direct link to the downloads:
+[https://download.blender.org/release/Blender2.79/](https://download.blender.org/release/Blender2.79/)
 
-#### (Ubuntu) Linux
-On Linux, Blender can be installed via apt-get:
-
-    $ sudo apt-get install blender
-
-However, this only works if your Linux distribution provides the correct
-version of Blender that is required for Phobos. If your system's default is
-outdated, you can add a custom ppa by Thomas Schiex:
-
-    $ sudo add-apt-repository ppa:thomas-schiex/blender
-    $ sudo apt-get update
-
-If none of the above methods work to acquire the correct version of Blender, it
-is easy install it locally. This is also a viable solution if you wish to avoid
-custom repositories, keep a system installation with a different version or
-install several versions of Blender in parallel. To do so, simply download
-a tarball from [Blender's website](http://www.blender.org) and extract it.
-
-Please note that `glibc` needs to be installed on your system to run Blender
-properly.
-
-#### Windows
-
-Installing Blender on Windows is as simple as downloading the installer from
-[Blender's website](http://www.blender.org) and run it. Alternatively and
-similarly to Linux, you can download a zipped binary and directly run the
-unzipped executable.
-
-Please note that Phobos has not been extensively tested on Windows. If you
-happen to find any bugs, please open an
-[issue](https://github.com/dfki-ric/phobos/issues/new).
-
-#### MacOS
-
-Simply download the zipped version of Blender from [Blender's
-website](http://www.blender.org) and run the unzipped executable.
+**Blender 2.8 introduced major changes in its scripting API, data management and GUI that are not compatible with Phobos.** If you install Blender using your operating system's package manager, you will most likely obtain a version > 2.8 and thus *not* be able to run Phobos with it. We therefore highly recommend installing Blender locally by downloading the appropriate version (2.79b) from Blender's website as described above.
 
 ### Python
 
