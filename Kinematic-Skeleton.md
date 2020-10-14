@@ -66,7 +66,13 @@ same degree as on the actual robot.
 ## Finalize Kinematic Skeleton
 
 Finally, after all armatures are placed correctly and all *edit bones* are
-oriented to match the joint axes, we have completed the kinematic model of the
-robot.
+oriented to match the joint axes, we should check that the kinematic chain
+is represented correctly in the parent child relations of the armatures.
+So, we should have one armature representing the URDF's root link and the
+different kinematic chains are represented by its children and children of
+children. Additionally, all objects (visuals, collisions, etc.) belonging to
+a link should become children of it. When selecting a link as parent of 
+an object, it is important to use the *bone relative* parenting.
+Finally, we have completed the kinematic model of the robot.
 
 Back to [Modeling Walkthrough](Modeling-Walkthrough#creating-a-kinematic-skeleton).
