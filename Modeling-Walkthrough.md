@@ -87,7 +87,14 @@ meshes.
 > shapes where possible.
 
 To set the URDF geometry type for visuals, you can use the `Define Geometry`
-operator in Phobos' Object editing panel.
+operator in Phobos' Object editing panel. Again you can first select all object
+of the same geometry type and then apply the operator.
+
+In most cases it is a good idea to select all meshes and apply the Blender
+option: `Object->Apply->Rotation & Scale`. This will apply the scaling of
+objects to their mesh information (vertices) and applies the current
+orientation to the mesh as well. After this option all object have zero
+orientation. If this is not desired one can also only apply the `Scale`.
 
 ## Creating a Kinematic Skeleton
 
