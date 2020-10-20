@@ -141,7 +141,11 @@ change the masses.
 In order to automatically create inertial objects for a number of visual or
 collision objects, select the respective links and use the `Create Inertials`
 operator. See [Mass and Inertia](Mass%20and%20Inertia) for more information on
-how Phobos and URDF handle mass and inertia data in your model.
+how Phobos and URDF handle mass and inertia data in your model. However, this
+way all selected objects will get the same mass defined by the operator. <br/>
+Another practical solution is to assign every visual object a custom property
+`mass`, then select all visual objects and use the `Create Inertials` operator
+with the option to derive the masses from the visual objects.
 
 ### Mass
 
@@ -153,6 +157,10 @@ the Object property information panel.
 > **Warning**: Changing the mass or the inertia of an object manually might
 > lead to inconsistent data. Rather use the respective operator to achieve the
 > changes.
+
+If the masses were derived from the visual objects, one can also change the
+mass property of the visual objects and recreate the inertial objects with
+the `Create Inertials` operator.
 
 ## Specifying Motors
 
