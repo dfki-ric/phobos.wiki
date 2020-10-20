@@ -145,7 +145,11 @@ how Phobos and URDF handle mass and inertia data in your model. However, this
 way all selected objects will get the same mass defined by the operator. <br/>
 Another practical solution is to assign every visual object a custom property
 `mass`, then select all visual objects and use the `Create Inertials` operator
-with the option to derive the masses from the visual objects.
+with the option to derive the masses from the visual objects. <br/>
+A simple possibility to create the custom property is to select all visuals
+and use the `Edit` operator found in the `Custom properties` group of the `Model
+Editing` tab of the Phobos UI. After that one can adapt the value of the custom
+poverties of the individual visual objects.
 
 ### Mass
 
