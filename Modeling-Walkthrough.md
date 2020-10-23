@@ -180,11 +180,6 @@ You can add your own motor definitions by following the instructions on the
 
 ## Adding Sensors
 
-There are now some different ways to continue. Some sensors need
-you to select specific objects or to enter some information to work correctly.
-See the [Sensor Types](Sensors) for all information about specific sensors and
-how to add them properly.
-
 The next step is to give our robot some way to feel and recognize the world.
 Adding sensor objects to a robot model is essential and so it is also covered
 in Phobos. If you want to add some sensors to your robot just use the `Add
