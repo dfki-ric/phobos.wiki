@@ -26,17 +26,14 @@ When Blender starts up, it loads a default scene with a single cube, a camera
 and a light. We need none of these, so hit **A** and **DEL** to get rid of
 them. Besides the now empty scene in the middle, there are various toolbars,
 but important is that there is an *object tree* on the top right, an *object
-property panel* on the bottom right and the *tools panel* on the left. **T**
-shows and hides this panel, which is essential, as all Phobos operators are
-found here.
+property panel* on the bottom right and the *tools panel* on the left in
+Blender 2.79 and on the right side of the 3D view in newer Blender versions.
+**T** shows and hides the panel in Blender 2.79 and **N** in newer versions,
+which is essential, as all Phobos operators are found here.
 
 **Newbie tip**: To select an item in Blender, use the **RMB** (**R**ight
 **M**ouse **B**utton), the **LMB** only moves the *world cursor*, which will
 come in handy later.
-
-> **Note**: If you have installed Phobos with its preset, the GUI is already
-> adjusted. The cube is deleted and you have a better starting point without
-> too many Blender screens overwhelming you.
 
 
 ### Context Menu Documentation
