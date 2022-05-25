@@ -149,7 +149,7 @@ with the option to derive the masses from the visual objects. <br/>
 A simple possibility to create the custom property is to select all visuals
 and use the `Edit` operator found in the `Custom properties` group of the `Model
 Editing` tab of the Phobos UI. Afterwards, one can adapt the value of the custom
-poverties of the individual visual objects.
+property of the individual visual objects.
 
 ### Mass
 
