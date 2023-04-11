@@ -10,7 +10,7 @@ simulation](https://github.com/rock-simulation/MARS) or
 [Gazebo](http://gazebosim.org/)). Specifically, Phobos allows the user to
 create **URDF** or **SDF** files as well as **SMURF** robot descriptions in a visual,
 interactive user interface, providing a number of import and export options.
-See the list of [supported formats](Formats).
+See the list of [supported formats](File-format).
 
 ### Mission Statement
 Creating adequate simulation models of a robot is a difficult task that

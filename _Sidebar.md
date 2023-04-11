@@ -1,8 +1,6 @@
 ![Phobos](img/phobos_logo_small.png)
 
 - [Home](Home)
-- [Phobos' habitat](Phobos-habitat)
-- [File Formats](File-formats)
 
 ## Getting Started
 - [Installation](Installation)
@@ -28,10 +26,11 @@
 -->
 
 ## Concepts & Reference
+- [Phobos' habitat](Phobos-habitat)
+- [File Formats](File-formats)
 - [Structure of Robot Models in Phobos (REVIEW)](Structure-of-Robot-Models)
 - [Internal Robot Representation (REVIEW)](Robot-Representation)
 - [Adding custom definitions (REVIEW)](Adding-custom-definitions)
-- [Formats (REVIEW)](Formats)
 - [Blender Basics (REVIEW)](Blender-Basics)
 - [Phobos GUI (REVIEW)](Phobos-GUI)
 - [List of Operators (REVIEW)](Operators)
@@ -39,7 +38,6 @@
 ## Import and Export
 - [Importing Models (REVIEW)](Import#models)
 - [Importing CAD (REVIEW)](Import#cad)
-- [Importing MARS Scenes (REVIEW)](Import#mars-scenes)
 - [Export (REVIEW)](Export)
 
 ## Scripting

@@ -2,7 +2,7 @@
 
 # Exporting a robot model
 
-Model data can be exported with Phobos in a number of [formats](Formats). The
+Model data can be exported with Phobos in a number of [formats](File-format). The
 most important being **YAML**, **URDF**, **SDF** and **SMURF**.
 
 When finished with editing, you can export either the full model or specific

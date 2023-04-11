@@ -73,4 +73,4 @@ information that might be useful.
 Most simulators stick to the loose Z-Up Y-Forward convention.
 However, some simulators may use other conventions when handling OBJs.
 In case you are developing for such a simulator you can adapt those settings here.
-Please see also the [Meshes section under File Formats](File-formats#Meshes) regarding this topic.
+Please see also the [Meshes section under File Formats](File-format#Meshes) regarding this topic.

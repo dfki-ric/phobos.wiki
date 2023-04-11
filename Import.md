@@ -5,7 +5,7 @@ To import existing models into Phobos, there are two approaches:
 ### File import
 
 Phobos is able to import all formats that you can see on the [formats
-page](Formats#robot-models). You can import such a file with the *Import Robot
+page](File-format#Kinematics). You can import such a file with the *Import Robot
 Model* button from the *Import* panel of the Phobos toolbar. This will open
 a file selector, where you can select the file path of your model. Make sure
 you select the right model format (*Entity type*) in the lower left. After
@@ -92,4 +92,3 @@ associated object files, can also be imported without prior unzipping.
 
 An export possibility for MARS scenes is currently neither available nor
 planned.
-

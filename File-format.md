@@ -15,6 +15,15 @@ which allows the simulation of the robot in MARS or any custom-tailored tools.
 
 ---
 ## Kinematics
+Format     | Extensions  | Import | Export | Info                                             |
+-----------|-------------|--------|--------|--------------------------------------------------|
+SMURF      | .smurf      | x      | always | consists of URDF and JSON extensions             |
+URDF       | .urdf       | x      | x      | XML format to describe robot kinematics          |
+SDF        | .sdf        | x      | x      | the main model format of the Gazebo simulation   |
+PDF        | .pdf        |        | x      | the kinematic structure of the robot model       |
+
+> Phobos exports some more formats like SRDF, YAML, submechanisms etc. However,
+> as these are not widely known or used, these are not listed here.
 
 ### SDF
 
@@ -42,6 +51,17 @@ and [SDF](#phobos-and-sdf)).
 
 ---
 ## Meshes
+Format            | Extensions | Import | Export | Info                                     |
+------------------|------------|--------|--------|------------------------------------------|
+Wavefront         | .obj       | x      | x      |                                          |
+STereoLithography | .stl       | x      | x      | often the best option to export from CAD |
+COLLADA           | .dae       | x      | x      | **d**igital **a**ssets **e**xchange      |
+
+> Note, that you can basically import any mesh file, that Blender can import.
+> There are add-ons out there, which might help you with your specific format.
+> The mesh formats above are listed mainly for their export functionality in
+> the model export of Phobos.
+
 Meshes can be exported in different orientations in Blender.
 It is possible to define which axis points up and which forward when forming a right-handed frame.
 Simulators may use different conventions when importing meshes.
