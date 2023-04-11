@@ -23,13 +23,13 @@ put the export folder of your Phobos Blender model under git surveillance, you c
 make use of these things amongst others:
 
 - diffing different export versions (URDF, SDF, SMURF) against each other
-- use branches for different configurations
-- edit the README.md from within Blender
+- use branches for different versions
+# - edit the README.md from within Blender
 
-> **Warning**: Blender files are binary and thus cannot be diffed by git. It
-> has been good practice to keep the blender file in the master branch (growing
-> on and on) and only switching to different export branches to have the
-> different model versions ready to checkout.
+> **Warning**: Blender files and many mesh files are binary and thus cannot be diffed by git. It
+> has been good practice to keep the blender file in the Large File Storage (git-lfs) the same applies for mesh files
+
+You can use `phobos setup_git --help` to make a model directory ready for git.
 
 ### MARS
 
@@ -57,6 +57,12 @@ scenes as well.
 
 ### GAZEBO
 
+GAZEBO is the simulator which is also mainly used in the ROS world.
+Besides URDF Gazebo prefers the usage of SDF files.
+See the [GAZEBO Sim website](https://gazebosim.org/) for further information.
 
 
 ### pyBullet
+
+pyBullet is the python version of the Bullet simulator which deals with URDF and SDF files.
+See the [pyBullet website](https://pybullet.org/) for further information.

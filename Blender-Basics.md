@@ -31,9 +31,9 @@ Blender 2.79 and on the right side of the 3D view in newer Blender versions.
 **T** shows and hides the panel in Blender 2.79 and **N** in newer versions,
 which is essential, as all Phobos operators are found here.
 
-**Newbie tip**: To select an item in Blender, use the **RMB** (**R**ight
-**M**ouse **B**utton), the **LMB** only moves the *world cursor*, which will
-come in handy later.
+You can configre whether you want to select objects with the left or right mouse
+during the first start up of blender or under *Edit->Preferences*.
+Older versions use the right while newer versions use the left mous button by default.
 
 
 ### Context Menu Documentation
@@ -45,7 +45,7 @@ window though, there **RMB** is used to select objects).
 
 ![linktodocs](img/blender/linktodocs.png)
 
-*Let's see what this Y field in Rotation is about, either at the Blender Manual or its Python API reference.*
+*Let's see what this X field of the 3D Cursor is about at the Blender Manual.*
 
 
 ## Blender's handling of object centers
@@ -126,7 +126,7 @@ is displayed in blender.
 The parent inverse matrix is set at the time of parenting and *never changes
 afterwards*, no matter what transformations are applied to the parent or the
 child (in fact, it doesn't even change after a parent-child relationship is
-cancelled and is simply ignored by Blender until the object becomes a child
+canceled and is simply ignored by Blender until the object becomes a child
 again, at which point it is simply overwritten). It is the transformation
 which, if applied to the child, reverses the change of the origin of the
 child's coordinate system that resulted from establishing the parent-child

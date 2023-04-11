@@ -1,9 +1,5 @@
 <!-- Fully checked on 26/02/2019 -->
 
-> This wiki is under restructure after release 1.0 "Capricious Choutengan".
-> Expect bugs and ugly formatting. We are working on this!
-> To view the old release 0.8 wiki, checkout the `release-0.8` branch from this wiki git.
-> February 2019
 
 **Welcome to the Phobos Wiki!**
 
@@ -18,7 +14,7 @@ See the list of [supported formats](Formats).
 
 ### Mission Statement
 Creating adequate simulation models of a robot is a difficult task that
-especially in the world of open-source and research oftentimes comes down to
+especially in the world of open-source and research often comes down to
 editing complex custom description text files in cumbersome formats by hand.
 This is not only error-prone, slow and boring, it also forces the robotics
 researcher or enthusiast to give up any visual context and painstakingly

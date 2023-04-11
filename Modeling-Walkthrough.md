@@ -5,8 +5,8 @@ with Phobos, all the way from creating the kinematic and visual layout, over
 adding collision bodies and motors to finalize the model by adding sensors and
 optimizing memory consumption. We will of course need a working
 [installation](Installation) of Blender and Phobos. Also, if you are completely
-new to Blender, make sure to have a look at the [Blender
-Basics](Blender-Basics) so you don't get lost along the way.
+new to Blender, make sure to have a look at the [Blender Basics](Blender-Basics)
+so you don't get lost along the way.
 
 Once you get the idea of how everything works with Blender and Phobos, you will
 find that there are numerous approaches to putting together a robot. It depends
