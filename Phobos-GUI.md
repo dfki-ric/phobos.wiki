@@ -32,8 +32,6 @@ will show its mass and inertia tensor here. A link summarizes its children
 based on categories (collision, visual objects etc.) and makes them accessible
 with a simple click.
 
-## Phobos Models Toolbar
+## Custom properties panel
 
-This can be found in the *Tools* toolbar on the left of the 3D view. It
-contains useful operators for creating submodels within a robot model,
-importing other robots from your Robot library and more.
+With this you have access to all (custom) properties. You'll find at the end of the *Object* panel.

@@ -28,17 +28,19 @@
 ## Concepts & Reference
 - [Phobos' habitat](Phobos-habitat)
 - [File Formats](File-formats)
-- [Structure of Robot Models in Phobos (REVIEW)](Structure-of-Robot-Models)
-- [Internal Robot Representation (REVIEW)](Robot-Representation)
+- [Structure of Robot Models in Phobos](Structure-of-Robot-Models)
+- [Internal Robot Representation](Robot-Representation)
+<!-- Not supported in v2.0.0, but will be gain in v2.1.0
 - [Adding custom definitions (REVIEW)](Adding-custom-definitions)
-- [Blender Basics (REVIEW)](Blender-Basics)
-- [Phobos GUI (REVIEW)](Phobos-GUI)
-- [List of Operators (REVIEW)](Operators)
+-->
+- [Blender Basics](Blender-Basics)
+- [Phobos GUI](Phobos-GUI)
+- [List of Operators](Operators)
 
 ## Import and Export
 - [Importing Models (REVIEW)](Import#models)
 - [Importing CAD (REVIEW)](Import#cad)
-- [Export (REVIEW)](Export)
+- [Export](Export)
 
 ## Scripting
 - [Overview: Scripting in Blender/Phobos (REVIEW)](Scripting)

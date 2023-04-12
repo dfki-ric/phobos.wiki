@@ -7,12 +7,9 @@ properties. In most setups, the visual objects will represent the actual parts
 of a real robot and thus it is straightforward to weigh those parts and set the
 masses in Blender accordingly.
 
-Now URDF, in which we want to export, does not support masses for visual
-objects. It does not even support masses for collision objects which are, after
-all, a representation of physical objects for simulation purposes. What URDF
-does is demand the specification of one mass value per link, specified in
-a separate *inertial* element, so that masses of several physical objects
-belonging to that link have to be combined. URDF further demands that if there
+Now URDF/SDF do not support masses for visual or collision
+objects. What they do is demand the specification of one mass value per link, specified in a separate *inertial* element, so that masses of several physical objects
+belonging to that link have to be combined. URDF/SDF further demand that if there
 is an inertial object in the link, it also needs to define the resulting
 inertia tensor (as well as optionally a shifted center of mass location).
 Phobos takes care of all this and saves you from calculating all the masses and
@@ -49,7 +46,7 @@ defined inertials. We check the following:
   parser. One could enable such features for modeling, but the same effect can
   be achieved using several inertials.
 - Are the main entries, ixx, iyy, izz, of the inertia positive? This fact
-  originates in the inertia calculation itsself.
+  originates in the inertia calculation it-self.
 - Would the kinetic energy be positive for all velocities with the given
   inertial?
 
@@ -65,7 +62,7 @@ below.
 
 ## Calculate Mass
 
-This is more of a convinience function. The operator returns the overall mass
+This is more of a convenience function. The operator returns the overall mass
 of the robot model.
 
 ## Create Inertials
@@ -75,7 +72,7 @@ parent frame. Simply click on the **Create Inertials** operator within the
 **Model Editing** panel. You can choose to clear existing inertial objects,
 meaning either to delete all current inertials or to keep them, and give the
 operator a mass. If additionally visual or collision objects are selected, you
-can check wether to calculate the inertia from the given mass or not and which
+can check whether to calculate the inertia from the given mass or not and which
 object to use. At last, define a mass and click **OK**. The object is created
 at the corresponding layer.
 
