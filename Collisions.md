@@ -16,6 +16,12 @@ Additional features include adjustments of the collision groups.
 Please note, that when you can represent an objects collision shape reasonably precise with a primitive like box, sphere, cylinder you should always prefer this over a mesh
 collision, as this is way easier to compute for your simulator.
 
+### Primitives
+For some cases, especially when computation time is key, it is a good idea to represent collisions as primitives like box, cylinder, sphere.
+If you still need a mesh collision you can annotate this mesh collision with the primitive information.
+Just create a primitive collision for the mesh collision it represents and parent it to the mesh collision. You can also parent multiple primitives to one mesh collision.
+Those primitives will be written to SMURF.
+
 ### Editing Collision Groups
 
 The **Set Collision Group** button allows to select multiple layers of objects

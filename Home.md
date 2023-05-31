@@ -1,5 +1,7 @@
 <!-- Fully checked on 26/02/2019 -->
 
+>NOTE: We are still in progress of updating this to v2.0.0. Most text has been reviewed, but not yet all images.
+> So rather trust the text than the images, for the time being.
 
 **Welcome to the Phobos Wiki!**
 

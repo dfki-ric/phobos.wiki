@@ -5,17 +5,17 @@
 ## Getting Started
 - [Installation](Installation)
 - [First Steps](First-Steps)
-- [Walkthrough: How to Build a Robot (REVIEW)](Modeling-Walkthrough)
+- [Walkthrough: How to Build a Robot](Modeling-Walkthrough)
 - [FAQ](FAQ)
 
 ### Editing Robot Models
-- [Kinematic Skeleton (REVIEW)](Kinematic-Skeleton)
-- [Collisions (REVIEW)](Collisions)
-- [Mass and Inertia (REVIEW)](Mass-and-Inertia)
-- [Motors (REVIEW)](Motors)
+- [Kinematic Skeleton](Kinematic-Skeleton)
+- [Collisions](Collisions)
+- [Mass and Inertia](Mass-and-Inertia)
+- [Motors](Motors)
 - [Sensors (REVIEW)](Sensors)
-- [Model Optimization (REVIEW)](Model-Optimization)
-<!-- Not supported in v2.0.0, but will be gain in v2.1.0
+- [Model Optimization](Model-Optimization)
+<!-- Not supported in v2.0.0, but will be again in v2.1.0
 - [Lights (REVIEW)](Lights)
 - [Model Validation (REVIEW)](Model-Validation)
 

@@ -31,10 +31,10 @@ We will walk you through the following steps of model editing:
 - [Defining Masses and Inertia](#defining-masses-and-inertia)
 - [Specifying Motors](#specifying-motors)
 - [Adding Sensors](#adding-sensors)
-- [Adding Lights](#adding-lights)
+<!-- - [Adding Lights](#adding-lights)
 - [Defining Groups and Kinematic Chains](#defining-groups-and-kinematic-chains)
 - [Optimizing a Model](#optimizing-a-model)
-- [Validating a Model](#validating-a-model)
+- [Validating a Model](#validating-a-model)-->
 - [Compiling Materials](#compiling-materials)
 
 ## Creating a Visual Robot Representation
@@ -59,7 +59,7 @@ together our robot. See [Importing from CAD](Import#cad).
 ### Finalizing visuals
 
 For the purposes of this tutorial, we're going to use the example robot
-distributed with Phobos:
+distributed with Phobos (models/simple_walker.blend):
 
 ![testwalker_import](img/tutorials/basicmodelling/testwalker_start.png)
 
@@ -192,7 +192,7 @@ selection of specific objects or some other information to work correctly. See
 [Sensor Types](Sensors) for all information about specific sensors and how to
 add them properly.
 
-## Adding Lights
+<!-- ## Adding Lights
 
 Lights may be added either to a link of the robot or directly to the scene (for
 representing external light sources, e.g. the sun). In order to add a light to
@@ -203,18 +203,18 @@ regarding lights in Phobos.
 
 See [Groups and Chains](Groups-and-Chains) page for details on groups and
 kinematic chains in Phobos.
-
+-->
 ## Optimizing a Model
 
 See the [Performance Optimization](Performance-Optimization) for information
 on how to modify your model to save disc space.
-
+<!--
 ## Validating a Model
 
 Selecting a robot and using the *Check Robot Dictionary* button in the *Inspect
 Robot* panel produces an output containing information regarding erroneous and
 missing data in the model. More information about model validity can be found
-at [Model Validation](Model Validation).
+at [Model Validation](Model Validation).-->
 
 ## Compiling Materials
 

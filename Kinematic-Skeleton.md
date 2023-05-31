@@ -25,8 +25,9 @@ between the links (see
 always helpful to directly parent the objects to the newly created links using
 the `parent object(s)`.
 
-If we have arranged our visual objects in a tree already, we could additionally
-choose `parenting` to also parent the newly created bones to one another.
+If we have arranged our visual objects in a tree already, we can directly create
+the links with the tree structure by using `Create Link`. The links will be
+placed at the origins of the visuals.
 
 ![addlinks_selected_objects](img/tutorials/basicmodelling/testwalker_object_tree.png)
 
@@ -37,7 +38,7 @@ segments.
 
 ![addlinks_all_options](img/tutorials/basicmodelling/testwalker_create_links_full_options.png)
 
-Thus this parenting method is best used only if the origins of visuals are
+Thus, this parenting method is best used only if the origins of visuals are
 located in "link space".
 
 It is possible to configure the name segments and prefix to be used for naming
@@ -53,10 +54,10 @@ rotating mode around **Y**, you can turn your joint around its axis:
 
 ![testwalker_turn_head](img/tutorials/basicmodelling/testwalker_turn_head.png)
 
-Note that the long axis of pose bones is always their local Y axis. Using the
-`Define Joint(s)` operator, it is possible to specify the constraints defined
-in URDF, which are then assigned to the joint. These constraint settings can
-also be edited manually in the **Bone Constraints** tab of Blender.
+Using the `Define Joint(s)` operator, it is possible to specify the constraints defined
+in URDF, which are then assigned to the joint. These constraint settings are
+also applied to the **Bone Constraints** of Blender. You should always use `Define Joints`
+instead of defining the constraints via blender.
 
 ![testwalker_joint_constraints](img/kinematicskeleton/define_joint.png)
 
