@@ -87,7 +87,7 @@ meshes.
 > shapes where possible.
 
 To set the URDF geometry type for visuals, you can use the `Define Geometry`
-operator in Phobos' Object editing panel. Again you can first select all object
+operator in Phobos' object editing panel. Again you can first select all object
 of the same geometry type and then apply the operator.
 
 In most cases it is a good idea to select all meshes and apply the Blender
@@ -123,7 +123,8 @@ if they are appropriately sized with respect to the visuals. Of course, the
 operator only allows to automate the process for simple shapes. If you have
 more complicated visuals, you should consider approximating them with a number
 of collision objects that you can create yourself, rotate and scale at will and
-parent (`BONE_RELATIVE`) to the link as you please. Just make sure to set
+parent (with the `Parent Selection` operator in Phobos' object editing panel)
+to the link as you please. Just make sure to set
 the `type` properly in the custom properties of your custom collision
 objects (or use the aforementioned operator) and change the *phobostype* to
 'collision':
