@@ -14,7 +14,7 @@
 - [Mass and Inertia](Mass-and-Inertia)
 - [Motors](Motors)
 - [Sensors (REVIEW)](Sensors)
-- [Model Optimization](Model-Optimization)
+- [Model Optimization](Performance-Optimization)
 <!-- Not supported in v2.0.0, but will be again in v2.1.0
 - [Lights (REVIEW)](Lights)
 - [Model Validation (REVIEW)](Model-Validation)
