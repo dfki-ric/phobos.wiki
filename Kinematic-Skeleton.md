@@ -1,7 +1,7 @@
 Links and joints are handled as Blender *armatures* and *bones* in Phobos, as
 explained [here](Structure-of-Robot-Models#links-joints-armatures-and-bone). It
-is possible to position the 3D cursor at a specific location (**LMB** or 3D
-Cursor values displayed in the transform panel to the right of the 3D view),
+is possible to position the 3D cursor at a specific location (3D
+Cursor values displayed in the view panel to the right of the 3D view),
 create a Blender *armature* and set the *phobostype* to **link**. It's however
 easier to use Phobos' `Create Link(s)` operator for that.
 
