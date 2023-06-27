@@ -42,21 +42,21 @@ Thus, this parenting method is best used only if the origins of visuals are
 located in "link space".
 
 It is possible to configure the name segments and prefix to be used for naming
-the newly created links. Finish the operator by hitting **A**. As you will
+the newly created links. Finish the operator by hitting <kbd>A</kbd>. As you will
 notice, all our newly-created bones are already set to *phobostype* **link**.
 
 ## Constraints
 
 Joints are defined implicitly via the orientation of the links: most joints
 rotate around (or slide along) the long axis of the associated bone. If you
-select a bone, switch to *Pose Mode* and hit **R** twice to enter local
-rotating mode around **Y**, you can turn your joint around its axis:
+select a bone, switch to *Pose Mode* (<kbd>Ctrl</kbd> + <kbd>Tab</kbd>) and hit <kbd>R</kbd> <kbd>Y</kbd> <kbd>Y</kbd> to enter local
+rotating mode along *Y*, you can turn your joint around its axis:
 
 ![testwalker_turn_head](img/tutorials/basicmodelling/testwalker_turn_head.png)
 
 Using the `Define Joint(s)` operator, it is possible to specify the constraints defined
 in URDF, which are then assigned to the joint. These constraint settings are
-also applied to the **Bone Constraints** of Blender. You should always use `Define Joints`
+also applied to the **Bone Constraints** of Blender. You should always use `Define Joint(s)`
 instead of defining the constraints via blender.
 
 ![testwalker_joint_constraints](img/kinematicskeleton/define_joint.png)
