@@ -87,13 +87,13 @@ meshes.
 > shapes where possible.
 
 To set the URDF geometry type for visuals, you can use the `Define Geometry`
-operator in Phobos' object editing panel. Again you can first select all object
+operator in Phobos' object editing panel. Again you can first select all objects
 of the same geometry type and then apply the operator.
 
 In most cases it is a good idea to select all meshes and apply the Blender
 option: `Object->Apply->Rotation & Scale`. This will apply the scaling of
 objects to their mesh information (vertices) and applies the current
-orientation to the mesh as well. After this option all object have zero
+orientation to the mesh as well. After this option all objects have zero
 orientation. If this is not desired one can also only apply the `Scale`.
 
 ## Creating a Kinematic Skeleton
@@ -105,7 +105,7 @@ This topic is covered on its own page: [Kinematic Skeleton](Kinematic-Skeleton).
 However, we also want to have objects representing collision in our model. This
 is done with Phobos' `Create Collision Object(s)` operator. We start by
 selecting the *visual* of our robot's head, then execute the operator. Choosing
-the option **box** as *Collision Type* and ending the operator will automatically
+the option **box** as *Collision Type* will automatically
 place a box with the same dimensions as the visual on the layer for collision
 objects:
 
@@ -155,17 +155,13 @@ property of the individual visual objects.
 ### Mass
 
 In order to change the mass for a link, select the respective *inertial* object
-them and use the `Edit Mass/Inertia` button in the **Masses & Inertia** panel.
+and use the `Edit Mass/Inertia` button in the **Masses & Inertia** panel.
 You can then set the object's mass manually. The mass can also be changed in
 the Object property information panel.
 
 > **Warning**: Changing the mass or the inertia of an object manually might
 > lead to inconsistent data. Rather use the respective operator to achieve the
 > changes.
-
-If the masses were derived from the visual objects, one can also change the
-mass property of the visual objects and recreate the inertial objects with
-the `Create Inertials` operator.
 
 ## Specifying Motors
 
