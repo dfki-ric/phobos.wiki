@@ -161,8 +161,8 @@ the Object property information panel.
 
 In order to add a motor to an existing joint, use the `Add motor` operator from
 the **Hardware** section. At first, you need to select the motor type from the
-list of defined motors and specify some more settings (**1**). After this the
-motor type specific settings can be changed in the respective window (**2**).
+list of defined motor templates. After this the motor type specific settings 
+can be changed.
 
 ![adding motors](img/tutorials/basicmodelling/adding_motor.png)
 
@@ -178,7 +178,7 @@ Sensor` Operator from the Phobos toolbar. You will have a list to choose your
 sensor from. The steps are comparable to adding a motor. You can also define
 your own sensor types.
 
-There are now some different ways to continue. Some sensors require the
+Now there are some different ways to continue. Some sensors require the
 selection of specific objects or some other information to work correctly. See
 [Sensor Types](Sensors) for all information about specific sensors and how to
 add them properly.
