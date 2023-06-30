@@ -16,9 +16,7 @@ Don't worry, Blender is a really powerful piece of software and can seem
 daunting for a beginner, but the functions you really need to know to use it
 for your robot modelling purposes are comparably limited.
 
-> Remember, that Phobos 1.0 uses Blender 2.79. This is important when searching
-> for documentation, as there have been some great changes in Blender 2.8. These
-> will be incorporated in the next Phobos release.
+> Remember, Phobos 2.0 uses Blender 2.8.
 
 ### Blender's Startup Scene
 
@@ -31,9 +29,9 @@ Blender 2.79 and on the right side of the 3D view in newer Blender versions.
 **T** shows and hides the panel in Blender 2.79 and **N** in newer versions,
 which is essential, as all Phobos operators are found here.
 
-You can configre whether you want to select objects with the left or right mouse
+You can configure whether you want to select objects with the left or right mouse
 during the first start up of blender or under *Edit->Preferences*.
-Older versions use the right while newer versions use the left mous button by default.
+Older versions use the right while newer versions use the left mouse button by default.
 
 
 ### Context Menu Documentation
@@ -41,7 +39,7 @@ Older versions use the right while newer versions use the left mous button by de
 The best piece of advice we can give you as a Blender beginner: **RMB** on
 anything you don't understand. Chances are there will be a pop-up menu with
 links to both the user manual and the API documentation (not in the 3D editing
-window though, there **RMB** is used to select objects).
+window though).
 
 ![linktodocs](img/blender/linktodocs.png)
 
@@ -50,8 +48,13 @@ window though, there **RMB** is used to select objects).
 
 ## Blender's handling of object centers
 
-Blender sports two options to automatically center the origin of a mesh to its
-shape, *Origin to Geometry* and *Origin to Center of Mass*. One has to be
+Blender supports two options to automatically center the origin of a mesh to its
+shape:
+
+- *Origin to Geometry* and
+- *Origin to Center of Mass*.
+
+One has to be
 careful to use both options to determine the actual center of mass of a robot
 part. *Origin to Geometry* calculates the average of all vertices of a mesh,
 meaning that a mesh that is dense on one side and sparse on the other would
