@@ -27,7 +27,7 @@ formats) you should definitely update the mesh files.
 
 > Depending on what you choose, new options in the *Export* panel might show
 > up. E.g. the *SDF* format will allow you to select the mesh type to
-> link for the *SDF* model, another option would be the type of export pathes.
+> link for the *SDF* model and the type of export path.
 
 ![Exporting a robot model.](img/export/exportmodel_basics.png) *Exporting
 a robot to URDF, SDF at the same time. The small boxes below allow
