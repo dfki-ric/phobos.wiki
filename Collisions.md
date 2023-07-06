@@ -40,7 +40,7 @@ that can be found in the *Physics* tab of the Properties GUI area:
 > environment only supports 16. Thus, only the first 16 Blender layers serve this
 > purpose, while any objects using one of the last 4 layers consequently do not
 > use collision bitmasks. When exporting the model this will be presented as
-> a waring if applicable.
+> a warning if applicable.
 
 ## Special cases in URDF, MARS, SMURF
 
