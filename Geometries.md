@@ -16,9 +16,7 @@ geometry type for the selected objects.
 ![Setting the geometry type](img/geometries/geometries_toolbar.png)
 *Setting the geometry type of the selected objects*
 
-After the geometry type is set initially, it can still be changed with the same
-button or via the *Phobos Property Information* Panel. The latter also shows
-some information about the geometry (like length and radius of a cylinder for
-example).
+After the geometry type is set initially, it can still be changed with the same button.
+The *Phobos Property Information* Panel shows the current geometry type.
 
 ![Geometry information](img/geometries/geometries_propinfo.png)
