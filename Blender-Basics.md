@@ -16,7 +16,7 @@ Don't worry, Blender is a really powerful piece of software and can seem
 daunting for a beginner, but the functions you really need to know to use it
 for your robot modelling purposes are comparably limited.
 
-> Remember, Phobos 2.0 uses Blender 2.8.
+> Remember, Phobos 2.0 uses Blender 3.3.
 
 ### Blender's Startup Scene
 
