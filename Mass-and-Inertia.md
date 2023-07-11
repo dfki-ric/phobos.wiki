@@ -67,14 +67,15 @@ of the robot model.
 
 ## Create Inertials
 
-To define an inertial object, we first need to select a link which defines the
-parent frame. Simply click on the **Create Inertials** operator within the
+To define an inertial object, we first need a link which defines the parent frame.
+Select the visuals or collisions and parent them to the link with the **Parent Objects** operator.
+Then simply click on the **Create Inertials** operator within the
 **Model Editing** panel. You can choose to clear existing inertial objects,
-meaning either to delete all current inertials or to keep them, and give the
-operator a mass. If additionally visual or collision objects are selected, you
-can check whether to calculate the inertia from the given mass or not and which
-object to use. At last, define a mass and click **OK**. The object is created
-at the corresponding layer.
+meaning either to delete all current inertials or to keep them.
+You can check whether to calculate the inertia from the
+geometry of the selected objects and if you selected both visual and collision objects
+which objects to use. At last, define a mass and click **OK**. The object is created
+at the *interial* layer.
 
 ![Create Inertials](img/mass_and_inertia/inertial_creation_2.png)
 
@@ -85,7 +86,9 @@ reference, simply move the object around.
 ## Edit Mass/Inertia
 
 To edit an inertial object, simply call the **Edit Mass/Inertia** operator. In
-the opening dialog you can than define values for each of the inertial.
+the opening dialog you can then define values for each of the inertial.
+Click *Change mass* or *Change inertia* to enable or disable these options
+and *OK* to apply.
 
 ![Create Inertials](img/mass_and_inertia/inertial_edit.png)
 
