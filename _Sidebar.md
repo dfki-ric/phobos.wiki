@@ -46,14 +46,14 @@
 - [Overview: Scripting in Blender/Phobos (REVIEW)](Scripting)
 
 ## CI
-- [Overview](CI/Home)
-  - [Model Processing Pipeline](CI/Configuration/Overview)
-    - [Model definitions](CI/Configuration/Model-Definitions)
-    - [Pipeline Definition](CI/Configuration/Pipeline-Definition)
-  - [General CI-Test job](CI/Configuration/Testing-CI)
-  - [Pipeline to create PDF-Robot-Visualizations](CI/Configuration/PDF-CI)
-- [FAQ](CI/FAQ)
-- [Troubleshooting](CI/Troubleshooting)
+- [Overview](Home)
+  - [Model Processing Pipeline](Overview)
+    - [Model definitions](Model-Definitions)
+    - [Pipeline Definition](Pipeline-Definition)
+  - [General CI-Test job](Testing-CI)
+  - [Pipeline to create PDF-Robot-Visualizations](PDF-CI)
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
 
 ## Development
 - [Contributing to Phobos](Contributing)

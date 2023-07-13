@@ -5,11 +5,11 @@ For further details see the [Configuration](Configuration) page.
 [TOC]
 
 ## Detailed explanations
-- [Model Processing Pipeline (REVIEW)](CI/Configuration/Overview)
-  - [Model definitions (REVIEW)](CI/Configuration/Model-Definitions)
-  - [Pipeline Definition (REVIEW)](CI/Configuration/Pipeline-Definition)
-- [General CI-Test job (REVIEW)](CI/Configuration/Testing-CI)
-- [Pipeline to create PDF-Robot-Visualizations](CI/Configuration/PDF-CI)
+- [Model Processing Pipeline](Overview)
+  - [Model definitions](Model-Definitions)
+  - [Pipeline Definition](Pipeline-Definition)
+- [General CI-Test job](Testing-CI)
+- [Pipeline to create PDF-Robot-Visualizations](PDF-CI)
 
 ## Overview<a name="overview"></a>
 <img src="https://git.hb.dfki.de/phobos/ci-run/-/raw/master/images/phobos-ci.svg" alt="overview">
