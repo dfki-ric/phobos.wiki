@@ -3,7 +3,7 @@
 When you have [installed](Installation) Phobos and
 [activated](Installation#Activating-Phobos-in-Blender) it, you should configure
 it to best serve your needs. For this, open the *Preferences* once again
-(*Edit->Preferences* or hit **CTRL**+**Alt**+**U**), switch to the
+(*Edit->Preferences*), switch to the
 *Add-Ons* section and navigate to *Phobos* (you might need to search for it), then
 expand its preferences menu.
 
@@ -34,12 +34,10 @@ name/email will be added instead.
 Phobos comes with comprehensive logging functionality notifying you of what is
 currently being processed, warning about possible problems and pointing out
 errors in the model. You should thus make it a habit of paying attention to the
-logging output. The logging output is also visible within Blender if you enable
-*Draw Model Information* in the *Display* panel.
+logging output. The logging output is visible in the terminal or system console.
+To open the system console under windows go to *Window->Toggle System Console*.
 
-![Logging on screen](img/first-steps/logging.png)
-*Some logging messages show up in the lower right corner, when Draw Model
-Information is activated and the messages box is active*
+![Toggle system console](img/first-steps/toggle_console.png)
 
 ### Log File Path
 
