@@ -1,9 +1,7 @@
 <!-- Fully checked on 26/02/2019 -->
 
-> This wiki is under restructure after release 1.0 "Capricious Choutengan".
-> Expect bugs and ugly formatting. We are working on this!
-> To view the old release 0.8 wiki, checkout the `release-0.8` branch from this wiki git.
-> February 2019
+>NOTE: We are still in progress of updating this to v2.0.0. Most text has been reviewed, but not yet all images.
+> So rather trust the text than the images, for the time being.
 
 **Welcome to the Phobos Wiki!**
 
@@ -14,11 +12,11 @@ simulation](https://github.com/rock-simulation/MARS) or
 [Gazebo](http://gazebosim.org/)). Specifically, Phobos allows the user to
 create **URDF** or **SDF** files as well as **SMURF** robot descriptions in a visual,
 interactive user interface, providing a number of import and export options.
-See the list of [supported formats](Formats).
+See the list of [supported formats](File-format).
 
 ### Mission Statement
 Creating adequate simulation models of a robot is a difficult task that
-especially in the world of open-source and research oftentimes comes down to
+especially in the world of open-source and research often comes down to
 editing complex custom description text files in cumbersome formats by hand.
 This is not only error-prone, slow and boring, it also forces the robotics
 researcher or enthusiast to give up any visual context and painstakingly

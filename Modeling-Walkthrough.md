@@ -5,8 +5,8 @@ with Phobos, all the way from creating the kinematic and visual layout, over
 adding collision bodies and motors to finalize the model by adding sensors and
 optimizing memory consumption. We will of course need a working
 [installation](Installation) of Blender and Phobos. Also, if you are completely
-new to Blender, make sure to have a look at the [Blender
-Basics](Blender-Basics) so you don't get lost along the way.
+new to Blender, make sure to have a look at the [Blender Basics](Blender-Basics)
+so you don't get lost along the way.
 
 Once you get the idea of how everything works with Blender and Phobos, you will
 find that there are numerous approaches to putting together a robot. It depends
@@ -31,10 +31,10 @@ We will walk you through the following steps of model editing:
 - [Defining Masses and Inertia](#defining-masses-and-inertia)
 - [Specifying Motors](#specifying-motors)
 - [Adding Sensors](#adding-sensors)
-- [Adding Lights](#adding-lights)
+<!-- - [Adding Lights](#adding-lights)
 - [Defining Groups and Kinematic Chains](#defining-groups-and-kinematic-chains)
 - [Optimizing a Model](#optimizing-a-model)
-- [Validating a Model](#validating-a-model)
+- [Validating a Model](#validating-a-model)-->
 - [Compiling Materials](#compiling-materials)
 
 ## Creating a Visual Robot Representation
@@ -59,7 +59,7 @@ together our robot. See [Importing from CAD](Import#cad).
 ### Finalizing visuals
 
 For the purposes of this tutorial, we're going to use the example robot
-distributed with Phobos:
+distributed with Phobos (models/simple_walker.blend):
 
 ![testwalker_import](img/tutorials/basicmodelling/testwalker_start.png)
 
@@ -87,13 +87,13 @@ meshes.
 > shapes where possible.
 
 To set the URDF geometry type for visuals, you can use the `Define Geometry`
-operator in Phobos' Object editing panel. Again you can first select all object
+operator in Phobos' object editing panel. Again you can first select all objects
 of the same geometry type and then apply the operator.
 
 In most cases it is a good idea to select all meshes and apply the Blender
 option: `Object->Apply->Rotation & Scale`. This will apply the scaling of
 objects to their mesh information (vertices) and applies the current
-orientation to the mesh as well. After this option all object have zero
+orientation to the mesh as well. After this option all objects have zero
 orientation. If this is not desired one can also only apply the `Scale`.
 
 ## Creating a Kinematic Skeleton
@@ -105,7 +105,7 @@ This topic is covered on its own page: [Kinematic Skeleton](Kinematic-Skeleton).
 However, we also want to have objects representing collision in our model. This
 is done with Phobos' `Create Collision Object(s)` operator. We start by
 selecting the *visual* of our robot's head, then execute the operator. Choosing
-the option **box** as *Collision Type* and ending the operator will automatically
+the option **box** as *Collision Type* will automatically
 place a box with the same dimensions as the visual on the layer for collision
 objects:
 
@@ -123,7 +123,8 @@ if they are appropriately sized with respect to the visuals. Of course, the
 operator only allows to automate the process for simple shapes. If you have
 more complicated visuals, you should consider approximating them with a number
 of collision objects that you can create yourself, rotate and scale at will and
-parent (`BONE_RELATIVE`) to the link as you please. Just make sure to set
+parent (with the `Parent Selection` operator in Phobos' object editing panel)
+to the link as you please. Just make sure to set
 the `type` properly in the custom properties of your custom collision
 objects (or use the aforementioned operator) and change the *phobostype* to
 'collision':
@@ -139,22 +140,16 @@ change the masses.
 ### Inertial objects
 
 In order to automatically create inertial objects for a number of visual or
-collision objects, select the respective links and use the `Create Inertials`
+collision objects, select them and use the `Create Inertials`
 operator. See [Mass and Inertia](Mass%20and%20Inertia) for more information on
 how Phobos and URDF handle mass and inertia data in your model. However, this
-way all selected objects will get the same mass defined by the operator. <br/>
-Another practical solution is to assign every visual object a custom property
-`mass`, then select all visual objects and use the `Create Inertials` operator
-with the option to derive the masses from the visual objects. <br/>
-A simple possibility to create the custom property is to select all visuals
-and use the `Edit` operator found in the `Custom properties` group of the `Model
-Editing` tab of the Phobos UI. Afterwards, one can adapt the value of the custom
-property of the individual visual objects.
+way all selected objects will get the same mass defined by the operator.
+In order to edit the mass select an inertial and use the `Edit Mass/Inertia` operator.
 
 ### Mass
 
 In order to change the mass for a link, select the respective *inertial* object
-them and use the `Edit Mass/Inertia` button in the **Masses & Inertia** panel.
+and use the `Edit Mass/Inertia` button in the **Masses & Inertia** panel.
 You can then set the object's mass manually. The mass can also be changed in
 the Object property information panel.
 
@@ -162,16 +157,12 @@ the Object property information panel.
 > lead to inconsistent data. Rather use the respective operator to achieve the
 > changes.
 
-If the masses were derived from the visual objects, one can also change the
-mass property of the visual objects and recreate the inertial objects with
-the `Create Inertials` operator.
-
 ## Specifying Motors
 
 In order to add a motor to an existing joint, use the `Add motor` operator from
 the **Hardware** section. At first, you need to select the motor type from the
-list of defined motors and specify some more settings (**1**). After this the
-motor type specific settings can be changed in the respective window (**2**).
+list of defined motor templates. After this the motor type specific settings 
+can be changed.
 
 ![adding motors](img/tutorials/basicmodelling/adding_motor.png)
 
@@ -187,12 +178,12 @@ Sensor` Operator from the Phobos toolbar. You will have a list to choose your
 sensor from. The steps are comparable to adding a motor. You can also define
 your own sensor types.
 
-There are now some different ways to continue. Some sensors require the
+Now there are some different ways to continue. Some sensors require the
 selection of specific objects or some other information to work correctly. See
 [Sensor Types](Sensors) for all information about specific sensors and how to
 add them properly.
 
-## Adding Lights
+<!-- ## Adding Lights
 
 Lights may be added either to a link of the robot or directly to the scene (for
 representing external light sources, e.g. the sun). In order to add a light to
@@ -203,18 +194,18 @@ regarding lights in Phobos.
 
 See [Groups and Chains](Groups-and-Chains) page for details on groups and
 kinematic chains in Phobos.
-
+-->
 ## Optimizing a Model
 
 See the [Performance Optimization](Performance-Optimization) for information
 on how to modify your model to save disc space.
-
+<!--
 ## Validating a Model
 
 Selecting a robot and using the *Check Robot Dictionary* button in the *Inspect
 Robot* panel produces an output containing information regarding erroneous and
 missing data in the model. More information about model validity can be found
-at [Model Validation](Model Validation).
+at [Model Validation](Model Validation).-->
 
 ## Compiling Materials
 

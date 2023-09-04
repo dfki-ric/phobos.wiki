@@ -1,8 +1,6 @@
-<!-- Fully checked on 26/02/2019 -->
-
 ## Collision objects in Phobos
 
-Collision objects in Phobos are basic meshes of `collision` phobostype. Basically,
+Collision objects in Phobos are basic meshes of phobostype `collision`. Basically,
 you can use any mesh (be it CAD data or a simple cube) to represent a collision object.
 
 It is important though, that the actual collision **type** is determined by
@@ -11,16 +9,24 @@ mesh or handle a simple sphere as a mesh collision.
 
 ![Defining the geometry of a box collision object](img/collisions/define_geometry.png)
 
-Collision objects just need two steps to be configured properly: *Set
-Phobostype* (to `collision`) and *Define Geometry* (at your liking).
+Collision objects just need two steps to be configured properly: *Set Phobostype* (to `collision`) and *Define Geometry* (at your liking).
 
 Additional features include adjustments of the collision groups.
+
+Please note, that when you can represent an objects collision shape reasonably precise with a primitive like box, sphere, cylinder you should always prefer this over a mesh
+collision, as this is way easier to compute for your simulator.
+
+### Primitives
+For some cases, especially when computation time is key, it is a good idea to represent collisions as primitives like box, cylinder, sphere.
+If you still need a mesh collision you can annotate this mesh collision with the primitive information.
+Just create a primitive collision for the mesh collision it represents and parent it to the mesh collision. You can also parent multiple primitives to one mesh collision.
+Those primitives will be written to SMURF.
 
 ### Editing Collision Groups
 
 The **Set Collision Group** button allows to select multiple layers of objects
 with which an object can collide. Clicking the respective fields, the bits of
-the underlying  collision bitmask are flipped.
+the underlying collision bitmask are flipped.
 
 ![Edit collision groups in Phobos](img/collisions/edit_collision_groups.png)
 
@@ -34,7 +40,7 @@ that can be found in the *Physics* tab of the Properties GUI area:
 > environment only supports 16. Thus, only the first 16 Blender layers serve this
 > purpose, while any objects using one of the last 4 layers consequently do not
 > use collision bitmasks. When exporting the model this will be presented as
-> a waring if applicable.
+> a warning if applicable.
 
 ## Special cases in URDF, MARS, SMURF
 
@@ -46,8 +52,9 @@ limbs of a robot that will collide at the joint if turned. For this reason, it
 is in most cases necessary to define which collision objects of a model can
 collide with which other collision objects. In the ROS community, the solution
 for this problem comes in the form of [SRDF](http://wiki.ros.org/srdf) and
-Phobos does support export of this format. However the MARS simulation does not
-currently read SRDF and therefore the same information is by default exported
+Phobos does **currently not** support export of this format due to refactoring,
+it will be re-added in v2.1.0.
+However the MARS simulation does not currently read SRDF and therefore the same information is by default exported
 to SMURF.
 
 > **Important Note:** As a default, Phobos (and MARS, for that matter) assumes
@@ -55,7 +62,7 @@ to SMURF.
 > parent link or child link. If you need such close collisions, consider using
 > additional joints.
 
-## Collision groups in MARS
+## Collision groups in ODE (MARS/GAZEBO)
 
 MARS internally uses *collision bitmasks* to efficiently exclude collisions
 between objects. This makes it easy to assign multiple objects to the same
@@ -67,4 +74,4 @@ collide in the first place, thereby speeding up the simulation by avoiding
 unnecessary collision checks.
 While SRDF explicitly excludes pairs of links from colliding, Phobos allows to
 group together collision properties, effectively recreating the bitmasks used
-in MARS anyways.
+in ODE anyways.

@@ -2,6 +2,9 @@
 
 ## General
 
+### My question is not listed here and I haven't found an answer in this Wiki?
+Feel free to ask the community in [the Github discussions](https://github.com/dfki-ric/phobos/discussions/new?category=q-a).
+
 ### How do I install Phobos?
 Just follow the instructions on [installation](Installation) in this wiki.
 
@@ -32,8 +35,14 @@ For convenience, here is the BiBTeX entry:
 ```
 
 ### Reading tutorials is sometimes difficult to follow, don't you guys have video tutorials?
+Unfortunately not yet. There is currently no video tutorial for phobos v2.0.0.
+We can't yet promise when we'll have time to make new tutorials.
+Probably with v2.1.0 as there some further functionality will be (re-)added.
 
-We have our video tutorials on this [page](Video-Tutorial).
+However, there are currently some good tutorials on phobos v1.0 by the community you can find on Youtube.
+For [installation](Installation) and details please relate to this documentation.
+Nevertheless for the general functionality and working with phobos the tutorials are still quite valid.
+
 
 ### Why "Phobos"?
 Phobos was originally developed as a tool accompanying the [MARS
@@ -49,6 +58,8 @@ First, check your Blender version and see if it matches the one
 in the current [installation instructions](Installation). While you're at it,
 you might want to check if all dependencies are installed.
 
+Please check also whether you have installed the requirements as described in the [installation instructions](Installation) and when working under Windows that you have installed the latest version of [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170) installed.
+
 Next, check the branch you have checked out. If you are on `master`, you might
 have encountered a new bug and consider creating an
 [issue](https://github.com/dfki-ric/phobos/blob/master/CONTRIBUTING.md). If you
@@ -59,17 +70,6 @@ issue.
 
 See [here](#i-have-found-a-bug-or-an-issue-what-can-i-do) for more information
 on what to do with a bug.
-
-### What can I do when I started the install script before yaml was installed?
-
-Try using `make clean` to remove the installation configuration and rerun the
-setup.
-
-If you are on Windows, you might need to delete the configuration files
-manually. They should be found in `~/AppData/Roaming/Blender
-Foundation/Blender/VERSION/scripts` with *VERSION* being the Blender version
-you are using. Delete the phobos folder in there, or remove the Phobos addon
-from within Blenders User Preferences (Addon Tab).
 
 ### Which branch should I check out?
 
@@ -90,23 +90,15 @@ version of Phobos running at every time.
 
 ## Model Formats
 
-### Why can't I import SMURF?
-
-Currently, the only way to create **SMURF** models except for writing them by hand
-is Phobos. Thus, there should always be a Blender (.blend) file available from
-which a **SMURF** model was exported and there hasn't been a need yet for importing
-**SMURF**. If a collaborator gives you a **SMURF** model but you need to change
-essential features, you should really request changes in the original Blender
-model or get the .blend-file to modify it yourself. Note that Blender files are
-binary, thus there is no such thing as merging changes as in git.
-
 ### Is SDF supported?
 
 Yes, we support basic import and export of **SDF** models. Note though, that we
 recommend creating the robot with Phobos and then exporting it to **SDF**, as the
 import does not yet support every single feature of **SDF**.
 
-### Why didn't you guys simply use SDF instead of creating a new format, SMURF?
+However we are happy for any contribution regarding this.
+
+### Why didn't you guys simply use e.g. SDF instead of creating a new format, SMURF?
 
 **SDF** is mostly used in [Gazebo](http://gazebosim.org/), while a number of
 tools and libraries out there use **URDF** for their kinematics definition. We
@@ -117,27 +109,31 @@ model developer to add new (or exotic) model information on the fly, without
 the need to update a whole format specification for a solution, that might be
 so exotic, that it will be needed once at all.
 
+Please see also [File format](File-format) regarding this question.
+
 ## ROS & Gazebo
 
-### Can I use Phobos to edit existing URDF files?
+### Can I use Phobos to edit existing URDF/SDF/SMURF files?
 
-In principle, yes. Phobos allows to import **URDF** files, modify the derived
-robot model and export **URDF** again. This workflow is however not faithful to
-the original **URDF**, meaning that the **URDF** file that is exported will
-look very different from the imported one and some information such as custom
+In principle, yes. Phobos allows to import **URDF**/**SDF**/**SMURF** files, modify the derived
+robot model and export again. This workflow is however not faithful to
+the original **URDF**/**SDF**, meaning that the **URDF**/**SDF** file that is exported might
+look from the imported one and some not so standard information such as custom
 [Gazebo](http://gazebosim.org/) tags will be lost. Phobos was designed as an
-upstream tool that exports model data, but that imports **URDF** only as
+upstream tool that exports model data, but that imports **URDF**/**SDF** only as
 a means to base new models on existing templates.
 
-We have started to implement features mitigating this issue, but we currently
-recommend using Phobos only if you intend to keep the .blend files describing
+However when using **SMURF** almost all information you provide in Blender will be stored and can thereby be reloaded.
+
+Eventhough, we currently still recommend to keep the .blend files describing
 your robot and make all modifications there.
+We plan to get rid of the blend file for proper storing in the future.
 
 ### Can I create models for use with Gazebo?
 
 Yes, you can! We have a basic export for **SDF** files which also allows you to
-export the model to the Gazebo folder directly, if configured properly. Phobos
-also writes the `model.config` file for you.
+export the model to the Gazebo folder directly, if configured properly.
+<!--Phobos also writes the `model.config` file for you.-->
 
 > This works great for SDF models. SDF worlds are not fully supported yet.
 
@@ -161,7 +157,7 @@ question below). That way, we can update the Wiki as well as answer your
 question.
 
 Another option might be to get in contact with us via e-mail. See the [start
-page](https://github.com/dfki-ric/phobos) (Readme file) for the e-mail address
+page](https://github.com/dfki-ric/phobos) (README file) for the e-mail address
 of the current Phobos maintainer.
 
 ### I have found a bug or an issue. What can I do?
@@ -175,6 +171,9 @@ as thoroughly as possible what you did to create the issue and provide
 information on your operating system and Blender version. As soon as we see
 your new thread we will have a look at the issue (which might require more
 information from you) and hopefully everything works out successfully.
+
+Often, python error messages occur due to a faulty use of phobos.
+However, we aim to provide meaningful error messages. If you found a python error message, let us know so we can sort it.
 
 > It is important for us that you regularly check back on your issue, as we
 > might require additional information to fix it.
