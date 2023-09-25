@@ -46,7 +46,7 @@
 ## Scripting
 - [Overview: Scripting in Blender/Phobos (REVIEW)](Scripting)
 
-- [Overview](CI-Home)
+- [Overview](CI-Overview)
   - [Model Processing Pipeline](CI-Configuration-Overview)
     - [Model definitions](CI-Configuration-Model-Definitions)
     - [Pipeline Definition](CI-Configuration-Pipeline-Definition)
