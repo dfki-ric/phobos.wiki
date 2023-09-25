@@ -15,6 +15,7 @@
 - [Motors](Motors)
 - [Sensors (REVIEW)](Sensors)
 - [Model Optimization](Performance-Optimization)
+- [Annotations](Annotations)
 <!-- Not supported in v2.0.0, but will be again in v2.1.0
 - [Lights (REVIEW)](Lights)
 - [Model Validation (REVIEW)](Model-Validation)
