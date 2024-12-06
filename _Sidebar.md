@@ -28,7 +28,7 @@
 
 ## Concepts & Reference
 - [Phobos' habitat](Phobos-habitat)
-- [File Formats](File-formats)
+- [File Formats](File-format)
 - [Structure of Robot Models in Phobos](Structure-of-Robot-Models)
 - [Internal Robot Representation](Robot-Representation)
 <!-- Not supported in v2.0.0, but will be gain in v2.1.0
