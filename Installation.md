@@ -89,4 +89,8 @@ This is also a good moment to configure Phobos properly. Follow the steps [here
 ](First-Steps), to setup the folders, logging etc.
 
 If everything worked fine you can now find the Phobos toolbar on the right side of the
-3D Views.
+3D Views. If the toolbar is hidden click this little arrow in the top right of the 3D View or press <kbd>N</kbd> to show it.
+
+![Phobos toolbar](img/installation/phobos_tab_hidden.png)
+
+*The Phobos tab is hidden behind this arrow*
