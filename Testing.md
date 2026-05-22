@@ -9,4 +9,7 @@ MacOS X Blender 5.0.0:
   ![InstallMessage](img/testing/phobos_install_message.png)
   - after restarting Blender activated phobos in Add-ons window <br/>
   ![InstallSuccess](img/testing/phobos_install_success.png)
-  
+
+Windows Blender 5.1.2:
+- installation:
+  - same process as for MacOS X was successful  
