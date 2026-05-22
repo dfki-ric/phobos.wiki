@@ -7,6 +7,6 @@ MacOS X Blender 5.0.0:
   - dragged phobos.zip into addons window of Blender `Edit->Preferences->Addons`
   - got an "error" with the message to restart Blender
   ![InstallMessage](img/testing/phobos_install_message.png)
-  - after restarting Blender activated phobos in Add-ons window
+  - after restarting Blender activated phobos in Add-ons window <br/>
   ![InstallSuccess](img/testing/phobos_install_success.png)
   
