@@ -19,6 +19,7 @@ MacOS X Blender 4.5.5:
   - create inertials
   - set model name
   - define joints
+  - add motor
   - export smurf / urdf / obj / bobj
 
 Windows Blender 5.1.2:
