@@ -13,6 +13,13 @@ MacOS X Blender 5.0.0:
 MacOS X Blender 4.5.5:
 - installation: works
 - import urdf works fine (fixed setting mars obj default axis in Phobos settings)
+- Create SMURF from stl / cad model tested:
+  - create links at 3c cursor position
+  - set visual types for meshes
+  - create inertials
+  - set model name
+  - define joints
+  - export smurf / urdf / obj / bobj
 
 Windows Blender 5.1.2:
 - installation:
