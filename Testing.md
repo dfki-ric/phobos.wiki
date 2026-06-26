@@ -1,6 +1,6 @@
 Testing
 
-MacOS X Blender 5.0.0:
+MacOS X / Windows / Linux for Blender 5+:
 - installation:
   - cloned phobos master
   - zipped phobos subdirectory: `zip -r phobos.zip phobos`
@@ -21,7 +21,3 @@ MacOS X Blender 4.5.5:
   - define joints
   - add motor
   - export smurf / urdf / obj / bobj
-
-Windows Blender 5.1.2:
-- installation:
-  - same process as for MacOS X was successful 
